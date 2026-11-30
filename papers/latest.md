@@ -1,20 +1,20 @@
-# 📚 일일 논문 다이제스트 — 2026-11-29 (KST)
+# 📚 일일 논문 다이제스트 — 2026-11-30 (KST)
 
-**수집 저널 수**: 3개 · **논문 수**: 11편
+**수집 저널 수**: 3개 · **논문 수**: 10편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
 - [Molecular Psychiatry](#molecular-psychiatry) (1편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
-- [Nature Communications](#nature-communications) (5편)
+- [Nature Communications](#nature-communications) (4편)
 
 ## Molecular Psychiatry
 
-### G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux
-**저자**: Nora Awadallah, Luis Dinamarca, Agustin Robles, Alvaro Caceres, Marisol Quiroz, ChaNyah Wood, Whelton Miller, Angelica Fierro, Jose A. Pino, Gonzalo E. Torres · **게재일**: 2026-11-28 · [원문 링크](https://www.nature.com/articles/s41380-026-03980-y)
+### Novel markers of cognitive impairment and resilience using digital and plasma biomarkers across neurodegeneraxtive diseases
+**저자**: S. Toniolo, S. Zhao, M. Broulidakis, C. Gendarini, D. Sinha, N. Tahira, A. Scholcz, B. Amein, A. Fower, C. van Duijn, S. Thompson, S. Manohar, I. Koychev, M. Husain · **게재일**: 2026-11-29 · [원문 링크](https://www.nature.com/articles/s41380-026-03958-w)
 
-**Abstract (EN)**: Molecular Psychiatry, Published online: 28 November 2026; doi:10.1038/s41380-026-03980-y G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux
+**Abstract (EN)**: Molecular Psychiatry, Published online: 29 November 2026; doi:10.1038/s41380-026-03958-w Novel markers of cognitive impairment and resilience using digital and plasma biomarkers across neurodegeneraxtive diseases
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -61,38 +61,31 @@
 
 ## Nature Communications
 
-### Engineering electrolyte ion solvation structures for next-generation batteries
-**저자**: Hongtao Sun · **게재일**: 2026-11-28 · [원문 링크](https://www.nature.com/articles/s41467-026-79910-x)
+### Genomic characterisation of Mycoplasma genitalium in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers
+**저자**: Francesca Azzato, George Taiaroa, Janath Fernando, Mona L. Taouk, Vesna De Petra, Lenka A. Vodstrcil, Erica L. Plummer, Kerry Raios, Niamh Meagher, Jacqueline Prestedge, Eloise Williams, Leon Caly, Danielle J. Ingle, Benjamin P. Howden, Shivani Pasricha, Catriona S. Bradshaw, Deborah A. Williamson · **게재일**: 2026-11-29 · [원문 링크](https://www.nature.com/articles/s41467-026-79847-1)
 
-**Abstract (EN)**: Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79910-x Battery performance strongly depends on the solvation structures of mobile ions within electrolytes. Here, the author explores how engineering these structures can guide electrolyte design for fast charging, operation across a wide temperature range and high-voltage stability.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### TransRBP unravels m 6 A-RBP interaction and reveals its disease implications
-**저자**: Jianche Liu, Xinlu Zhu, Yao An, Yang Yin, Zhoutong Xu, Aowen Wang, Zexiang Zhou, Jialin He, Lei Xiong, Xiaoyu Li, Xushen Xiong · **게재일**: 2026-11-28 · [원문 링크](https://www.nature.com/articles/s41467-026-79776-z)
-
-**Abstract (EN)**: Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79776-z RNA-binding proteins and m6A modifications are key regulators of RNA fate, but their interplay remains poorly understood. Here, the authors develop TransRBP, a deep-learning framework that predicts m6A-dependent RBP binding and reveals how disease-associated variants can disrupt RNA regulation in disorders including Alzheimer’s disease and cardiomyopathy.
+**Abstract (EN)**: Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79847-1 Gaining deeper understanding of antimicrobial resistant Mycoplasma genitalium has been challenging due to its difficulty growing in laboratory conditions. Here, they developed a new culture-independent sequencing method that enables detailed genetic analysis directly from clinical samples.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### A pervasive but uneven loss of global natural forests under multi-risk exposures
-**저자**: Yansheng Li, Zheng Li, David L. Skole, Zhongbin B. Li, Sergey A. Bartalev, José Marcato Junior, Stanislav Shinkarenko, Yongjun Zhang · **게재일**: 2026-11-28 · [원문 링크](https://www.nature.com/articles/s41467-026-79743-8)
+### CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction
+**저자**: Mengjun Huang, Ming Xiao, Ruilin Liu, Ruijiang Zeng, Wanyang Guo, Yuanqiao Zhao, Huaiyuan Liang, Zhihan Ouyang, Zhuo Xing, Dongzi Peng, Kun Ye, Shuiqing Wu, Yongbao Wei, Xin Jin · **게재일**: 2026-11-29 · [원문 링크](https://www.nature.com/articles/s41467-026-79385-w)
 
-**Abstract (EN)**: Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79743-8 Natural forests face diverse threats worldwide. Li et al. show that natural forest loss is widespread but uneven, with contrasting patterns across regions, forest structures and risk exposures.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9
-**저자**: Jared Cason Head, Hailee McCulloch, Isabella Vasquez, Alyssa Kornegay, Isak David Matis, Stefan Nashawati, Lauren Wolff, Rabia Haque, Alexander Mdzinarishvili, Ulrich Bickel, Indrajit Srivastava, Syed Muhammad Usama · **게재일**: 2026-11-28 · [원문 링크](https://www.nature.com/articles/s41467-026-79739-4)
-
-**Abstract (EN)**: Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79739-4 Near-infrared fluorescence imaging requires fluorophores that combine long wavelength emission with tuneable design. The authors report a scalable route to diverse enneamethine cyanines, enabling previously inaccessible polymethine substitution patterns and yielding SAT-NIR fluorophores with enhanced NIR-II imaging performance
+**Abstract (EN)**: Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79385-w CBX5 lactylation is a driver of corpus cavernosum smooth muscle cell aging in diabetic erectile dysfunction; blocking CBX5 lactylation or FOXO4 signaling can restore erectile function in mice.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Transpiration-driven solvent welding for extendable 3D soft strain sensing modules
-**저자**: Changchao Zhang, Qingsong Fan, Qingqing Dai, Shuai Guo, Songlin Zhang, Bo Li, Jinxing Chen, Meng Zou, Xiang Pi, Shichao Niu, Junqiu Zhang, Chaozong Liu, Zhiwu Han, Swee Ching Tan, Luquan Ren · **게재일**: 2026-11-28 · [원문 링크](https://www.nature.com/articles/s41467-026-79666-4)
+### EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction
+**저자**: Yuwei Zhang, Yuting Cai, Xuran Chen, Yuanyuan Huang, Jun Pan, Yu Wang, Miya Su, Chenxi Tian, Qielan Wu, Shiyu Bai, Pingyong Xu, Wei Jiang, Zhi Zhang, Sicheng Fu, Huimin Zhang, Li Bai · **게재일**: 2026-11-29 · [원문 링크](https://www.nature.com/articles/s41467-026-79778-x)
 
-**Abstract (EN)**: Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79666-4 Authors connect soft strain sensing modules by applying a small amount of toluene that evaporates, enabling polymer interdiffusion and conductive particle penetration to rebuild a continuous interface, supporting durable, extendable three-dimensional sensor layouts for practical devices.
+**Abstract (EN)**: Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79778-x T cells have characteristics of aging in aged individuals. Here the authors show that reduction of etoposide-induced protein 2.4 (EI24) in T cells is associated with aging and frailty, and T cells lacking Ei24 show enhanced characteristics of aging and this is associated with enhanced ER stress and mitochondrial ROS production through increase of IRE1α.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus
+**저자**: Jianing Wang, Hu Dong, Tianci Liu, Suyu Mu, Shuzhen Tan, Lingbo Chen, Manyuan Bai, Dahai Luo, Yun Zhang, Yaozhong Ding, Shiqi Sun, Huichen Guo · **게재일**: 2026-11-29 · [원문 링크](https://www.nature.com/articles/s41467-026-79074-8)
+
+**Abstract (EN)**: Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79074-8 In this work, two potent nanobodies targeting distinct epitopes on the canine parvovirus capsid were engineered into a bispecific antibody. This antibody achieves effective viral clearance in both mouse and canine infection models, offering a promising therapeutic strategy against antigenically diverse CPV variants.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
