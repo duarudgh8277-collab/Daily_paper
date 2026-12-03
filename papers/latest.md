@@ -1,60 +1,122 @@
-# 📚 일일 논문 다이제스트 — 2026-12-03 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-04 (KST)
 
-**수집 저널 수**: 9개 · **논문 수**: 40편
+**수집 저널 수**: 11개 · **논문 수**: 42편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
 - [Nature](#nature) (5편)
+- [Science](#science) (5편)
 - [Nature Genetics](#nature-genetics) (5편)
-- [Nature Neuroscience](#nature-neuroscience) (5편)
-- [Nature Machine Intelligence](#nature-machine-intelligence) (2편)
-- [Nature Methods](#nature-methods) (5편)
-- [Molecular Psychiatry](#molecular-psychiatry) (3편)
+- [Nature Neuroscience](#nature-neuroscience) (4편)
+- [Nature Machine Intelligence](#nature-machine-intelligence) (3편)
+- [Nature Methods](#nature-methods) (2편)
+- [American Journal of Human Genetics](#american-journal-of-human-genetics) (1편)
+- [Molecular Psychiatry](#molecular-psychiatry) (2편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
 - [Nucleic Acids Research](#nucleic-acids-research) (5편)
 
 ## Nature
 
-### Cracked: researchers solve the paradox of eggshells’ strength
-**저자**: Nick Petrić Howe, Benjamin Thompson · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/d41586-026-03931-1)
+### Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
+**저자**: Paola Zacchi, Monica Gostissa, Takafumi Uchida, Clio Salvagno, Fabio Avolio, Stefano Volinia, Ze’ev Ronai, Giovanni Blandino, Claudio Schneider, Giannino Del Sal · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41586-026-11476-6)
 
-**Abstract (EN)**: Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### ‘Ghost’ ships revealed by microphone-toting seabirds
-**게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/d41586-026-03903-5)
-
-**Abstract (EN)**: Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5 Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.
+**Abstract (EN)**: Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Second light
-**저자**: John Gilbey · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/d41586-026-03524-y)
+### A drug to help keep common breast tumours at bay
+**게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/d41586-026-03902-6)
 
-**Abstract (EN)**: Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-y Another round?
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Inverted shock waves turn gas physics upside down
-**저자**: Stefan aus der Wiesche · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/d41586-026-03616-9)
-
-**Abstract (EN)**: Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time.
+**Abstract (EN)**: Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6 The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Ice-age France witnessed various population influxes
-**게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/d41586-026-03289-4)
+### Photochemical isomerization of alkyl pyridines
+**저자**: Colin C. Regli, Camille Pinard, Enrique Arpa, Joyce A. A. Grimm, Daniele Leonori · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41586-026-11500-9)
 
-**Abstract (EN)**: Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4 Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region. This indicates that population movements in Europe were much more dynamic than previously thought.
+**Abstract (EN)**: Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### What is Lean? A guide to the software verifying AI maths breakthroughs
+**저자**: Kaia Glickman · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/d41586-026-03876-5)
+
+**Abstract (EN)**: Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Jon Clardy obituary: virtuosic detective of natural molecules
+**저자**: Ramnik Xavier · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/d41586-026-03893-4)
+
+**Abstract (EN)**: Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Science
+
+### Science must resist casting the public as passive
+**저자**: Elsa Poupardin and Nicolas Brard · **게재일**: 2026-12-03 · [원문 링크](https://www.science.org/doi/abs/10.1126/science.aem2610?af=R)
+
+**Abstract (EN)**: Science, Volume 394, Issue 6828, Page 1067-1068, December 2026.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### A trove of antiviral TRIM family E3 ligases in reptiles
+**저자**: Ian N. Boys, Meghan R. Quinlan, Nels C. Elde · **게재일**: 2026-12-03 · [원문 링크](https://www.science.org/doi/abs/10.1126/science.adz8341?af=R)
+
+**Abstract (EN)**: Science, Volume 394, Issue 6828, Page 1090-1095, December 2026.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia
+**저자**: Xiaolu Mao, Xiaomin Yang, Hongwei Hou, Yun Liang, Ruilin Mao, Liang Chen, Yan Xie, Hong Wu, Jianlong Pei, Yu Xu, Rui Wang, Kongyang Zhu, Haifeng He, Hao Ma, Le Tao, Yuchun Wang, Tianyou Bai, Yang Yang, Jiajing Zheng, Qu Shen, Shaoqing Wen, Li Jin, Guoke Chen, Chuan-Chao Wang · **게재일**: 2026-12-03 · [원문 링크](https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R)
+
+**Abstract (EN)**: Science, Volume 394, Issue 6828, December 2026.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### A universal platform for semiconducting hydrogels and circuits
+**저자**: Xiran Pan, Yiheng Chen, Mo Yang, Yuying Wu, Wenxi Sun, Yuting Zheng, Zhibo Ren, Peiyun Li, Xinyue Wang, Chengyu Wang, Simin Liang, Biqin Yang, Bingqi Wang, Yuda Wu, Xun Lei, Zhiyuan Xiong, Yu-Qing Zheng, Xiaochuan Dai, Zhi Zhang, Jian Pei, Ting Lei · **게재일**: 2026-12-03 · [원문 링크](https://www.science.org/doi/abs/10.1126/science.aec6049?af=R)
+
+**Abstract (EN)**: Science, Volume 394, Issue 6828, Page 1134-1139, December 2026.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex
+**저자**: , , , , , , , , , , , · **게재일**: 2026-12-03 · [원문 링크](https://www.science.org/doi/abs/10.1126/science.aee5904?af=R)
+
+**Abstract (EN)**: Science, Volume 394, Issue 6828, December 2026.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ---
 
 ## Nature Genetics
+
+### An ancient kinase fusion resists stem rust
+**저자**: Isobel Russell, Eleftheria Seira, Vardis Ntoukakis · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41588-026-02867-6)
+
+**Abstract (EN)**: Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02867-6 The wheat resistance genes Sr39 and Sr32 are shown to be variants of PKCL1, which encodes a protein kinase fused to a CBP60-like domain. PKCL1 accumulates in the nucleus after infection and activates salicylic acid defenses.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat
+**저자**: Jason D. Zurn, Ural Yunusbaev, Yan Li, Yuanwen Guo, Fei He, Wei Wang, Andres Salcedo, Monica Fernandez de Soto, John Fellers, István Molnár, Jaroslav Doležel, Steven Xu, Alina Akhunova, Harold Trick, Matthew Rouse, Eduard Akhunov · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41588-026-02850-1)
+
+**Abstract (EN)**: Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02850-1 Wild ancestors of crops provide sources of disease resistance. This study identifies and characterizes an ancient kinase fusion gene, PKCL1, originating from Aegilops speltoides, that confers broad-spectrum resistance to wheat stem rust.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation
+**저자**: Joseph L. Lalli, Andrew N. Bortvin, Rajiv C. McCoy, Donna M. Werling · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41588-026-02860-z)
+
+**Abstract (EN)**: Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02860-z A reference T2T-CHM13 recombination map and phased haplotype panel derived from 3,202 samples from the 1000 Genomes Project improve statistical phasing and imputation for samples from diverse human populations.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis
 **저자**: Roser Vilarrasa-Blasi, Seungjoon Kim, Jakov Korzhenevich, Franziska M. Schmidt, J. Patrick Pett, Batuhan Cakir, Michael Svaton, Chenqu Suo, Oxana Nashchekina, Frederick C. K. Wong, Di Zhou, Carmen Sancho-Serra, Ryan Colligan, Yale S. Michaels, Carla Zimmerman, Kevin Troulé, Yinshui Chang, Rina Sakata, Hananeh Aliee, Valentina Lorenzi, Marie Moullet, Davide Carra, Leonardo Morsut, Elena Prigmore, Martin Prete, Moritz Florian Mayr, Hagen Schmal, Khalid Shoumariyeh, Antonia M. S. Müller, Charlotte U. Zajc, Iva Kelava, Sarah A. Teichmann, Klaus Warnatz, Biola M. Javierre, Luz Garcia-Alonso, Peter W. Zandstra, Marta Rizzi, Roser Vento-Tormo · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41588-026-02836-z)
@@ -70,30 +132,23 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Mitochondrial mutation, drift and selection during human development and aging
-**저자**: Michael Spencer Chapman, Moritz J. Przybilla, Andrew R. J. Lawson, Emily Mitchell, Kevin Dawson, Nicholas Williams, Luke M. R. Harvey, Emily F. Calderbank-May, Anna Maria Ranzoni, O. Isaac Garcia-Salinas, Ana Cvejic, Krishnaa Mahbubani, Kourosh Saeb-Parsy, Anthony R. Green, Jyoti Nangalia, Elisa Laurenti, Iñigo Martincorena, Peter J. Campbell · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41588-026-02858-7)
-
-**Abstract (EN)**: Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02858-7 Analysis of mitochondrial DNA mutations in over 7,000 clonal genomes from human blood and other tissues reveals how mutation, genetic drift and selection shape heteroplasmy throughout life, and assesses their value as natural markers of cell lineage.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Root microbiota enhance rice salt tolerance via a specific bacterial metabolite
-**저자**: He Yan, Wenchao Chi, Weibing Xun, Aiyuan Ma, Chenyu Shi, Danhui Qian, Zhou Xu, Yi Ren, Wei Xuan, Jianmin Wan, Qirong Shen, Chunming Wang, Ruifu Zhang · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41588-026-02847-w)
-
-**Abstract (EN)**: Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02847-w This study reveals how a rice gene OsLEA12 shapes the root microbiota to enhance salt tolerance, identifying a beneficial bacterium and its metabolite that improve ion balance and plant performance under salt stress.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Challenges posed by extrachromosomal DNA in cancer
-**저자**: Rebecca L. Eccles, Yanbo Wang, Zhijian J. Chen, Benjamin F. Cravatt, Matthew G. Vander Heiden, Caroline Dive, Florent Mouliere, Yardena Samuels, Kathleen H. Burns, Isidro Cortes-Ciriano, Maite Huarte, Martine F. Roussel, Anton G. Henssen, Andrea Ventura, Peter Ly, Birgitte Regenberg, Benjamin Werner, Antonina Hafner, Lorenzo de la Rica, Vineet Bafna, Charles Swanton, Mariam Jamal-Hanjani, Howard Y. Chang, Paul S. Mischel · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41588-026-02814-5)
-
-**Abstract (EN)**: Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02814-5 By untethering tumor DNA from chromosomal constraints, extrachromosomal DNA (ecDNA) imparts an architectural feature that underpins the aggressiveness of many cancers. This review discusses the unique biology of ecDNA and highlights its therapeutic potential.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Neuroscience
+
+### Maps, models and mechanisms of transmodal association hubs in the mammalian cortex
+**저자**: Alex Fornito, Rodrigo Suárez, James C. Pang, Daniel S. Margulies, Martijn P. van den Heuvel, Stuart Oldham, Alexander Holmes, Ashlea Segal, Nenad Sestan, Laura R. Fenlon · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41593-026-02507-6)
+
+**Abstract (EN)**: Nature Neuroscience, Published online: 03 December 2026; doi:10.1038/s41593-026-02507-6 Transmodal association hubs integrate information across the brain and are especially expanded in humans. Here, the authors propose that prolonged postnatal development enlarges these hubs, shaping cognition and brain-wide connectivity.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Hydrocrine regulation of the brain milieu by the choroid plexus
+**저자**: Phan Q. Duy, Qiang Li, Baojian Fan, Evan Dennis, Neel H. Mehta, William C. Davalan, Nanna MacAulay, Kathleen J. Sweadner, Seth L. Alper, Kristopher T. Kahle · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41593-026-02539-y)
+
+**Abstract (EN)**: Nature Neuroscience, Published online: 03 December 2026; doi:10.1038/s41593-026-02539-y The choroid plexus is more than a source of cerebrospinal fluid. The authors propose that it acts as a brain–body interface with ‘hydrocrine’ functions, coupling fluid secretion to bioactive cargo, and operates as a rheostat that tunes neuroimmune, metabolic and trophic homeostasis.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Science in the open: lessons from the FlyWire connectome
 **저자**: Sven Dorkenwald, Mala Murthy · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41593-026-02541-4)
@@ -109,42 +164,28 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Crossing the border
-**저자**: Leonie Welberg · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41593-026-02552-1)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 01 December 2026; doi:10.1038/s41593-026-02552-1 Crossing the border
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Words in the wild
-**저자**: Henrietta Howells · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41593-026-02550-3)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 01 December 2026; doi:10.1038/s41593-026-02550-3 Words in the wild
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Environment and brain health
-**저자**: Shari Wiseman · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41593-026-02553-0)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 01 December 2026; doi:10.1038/s41593-026-02553-0 Environment and brain health
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Machine Intelligence
+
+### AI in materials science: universal charge densities for electronic structure calculations
+**저자**: Honghui Shang · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s42256-026-01365-y)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 03 December 2026; doi:10.1038/s42256-026-01365-y A graph neural network predicts the charge-density inputs needed for Kohn–Sham calculations, making it possible to calculate band structures across diverse crystalline materials without repeated self-consistent iterations.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### A new scaling law for biological foundation models
+**저자**: Alan DenAdel, Lorin Crawford · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s42256-026-01351-4)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 03 December 2026; doi:10.1038/s42256-026-01351-4 Neural scaling laws describe how the performance of AI models improves with increases in model size, training data and compute. Although the importance of scientific data quality is well established, results now demonstrate the existence of a ‘noise scaling law’ relating model performance to the amount of noise present in training data.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Interpretable attribution of decision-relevant uncertainty in AI
 **저자**: Ramón Nartallo-Kaluarachchi, Shashanka Ubaru, Małgorzata J. Zimon, Dongsung Huh, Robert Manson-Sawko, Lior Horesh, Yoshua Bengio · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s42256-026-01340-7)
 
 **Abstract (EN)**: Nature Machine Intelligence, Published online: 02 December 2026; doi:10.1038/s42256-026-01340-7 Nartallo-Kaluarachchi et al. develop a way to break down a learned model’s uncertainty into different components, revealing which ones a model’s decision depends on, and which ones are worth resolving. The approach is tested in AI for chemistry, experimental design and language-model alignment.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Multi-large language model systems exhibit robust semantic collapse
-**저자**: Weiyi Kong, Shiyang Lai, Jinghua Piao, James Evans · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s42256-026-01345-2)
-
-**Abstract (EN)**: Nature Machine Intelligence, Published online: 01 December 2026; doi:10.1038/s42256-026-01345-2 When multiple large language models converse in a closed loop, their vocabulary grows while their range of meanings narrows. None of 13 tested interventions, from decoding to reinforcement learning, reliably reversed this semantic collapse.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -166,24 +207,14 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Key determinants of T cell epitope recognition revealed by TCR specificity profiles
-**저자**: Yan Liu, Giancarlo Croce, Daniel M. Tadros, Dana Léa Moreno, Alexandra Michel, Anne-Christine Thierry, Raphael Genolet, Marta A. S. Perez, Rita Ann Roessner, Rachid Lani, Philippe Guillaume, Michael Hebeisen, Matei Teleman, Kelvin Lau, Amede Larabi, Julien Racle, Daniel E. Speiser, Florence Pojer, Steven M. Dunn, Petra Baumgaertner, Vincent Zoete, Alexandre Harari, David Gfeller · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41592-026-03328-y)
+---
 
-**Abstract (EN)**: Nature Methods, Published online: 01 December 2026; doi:10.1038/s41592-026-03328-y This article introduces TSP or TCR specificity profiles, a framework for characterizing epitope-specific TCR repertoires.
+## American Journal of Human Genetics
 
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+### Genomic medicine year in review: 2026
+**저자**: Teri A. Manolio, Alauna Rupert, Amina Rahimi, Geoffrey S. Ginsburg, George A. Mensah, Alanna Kulchak Rahm, Simona Volpi · **게재일**: 2026-12-03 · [원문 링크](https://www.cell.com/ajhg/fulltext/S0002-9297(26)00412-X?rss=yes)
 
-### SLAy-ing oversplitting errors in high-density electrophysiology spike sorting
-**저자**: Sai Koukuntla, Tate DeWeese, Alexandra Cheng, Robyn Mildren, Aamna Lawrence, Austin R. Graves, Kathleen E. Cullen, Jennifer Colonell, Timothy D. Harris, Adam S. Charles · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41592-026-03311-7)
-
-**Abstract (EN)**: Nature Methods, Published online: 01 December 2026; doi:10.1038/s41592-026-03311-7 When analyzing electrophysiology data, spikes are sorted into different units based on waveforms, but this process can lead to oversplitting. SLAy corrects these errors using similar strategies as human curators would.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Physics-based, data-driven cell-scale membrane simulations with HMFF
-**저자**: Valentin J. Maurer, Marc Siggel, Rasmus K. Jensen, Julia Mahamid, Jan Kosinski, Weria Pezeshkian · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41592-026-03248-x)
-
-**Abstract (EN)**: Nature Methods, Published online: 01 December 2026; doi:10.1038/s41592-026-03248-x A new method brings electron microscopy images into physics-based simulations, allowing the membranes of viruses, bacteria and organelles to be modeled with their real, experimentally observed shapes rather than idealized geometries.
+**Abstract (EN)**: Starting in 2019, AJHG has published an annual feature1,2,3,4,5,6,7 identifying ten key advances in applying genomic information to clinical care that were reported in the previous 12 months of published literature. The Genomic Medicine Working Group of the National Advisory Council for Human Genome Research of the National Human Genome Research Institute (NHGRI) has prepared these reviews based on its broader effort to identify notable accomplishments in genomic medicine on a monthly basis and disseminate them.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -191,24 +222,17 @@
 
 ## Molecular Psychiatry
 
+### Posttraumatic stress disorder onset and longitudinal change in biological aging
+**저자**: Kyle J. Bourassa, Melanie E. Garrett, Michelle Dennis, Annjanette Stone, Adrian C. Williams, Jennifer C. Naylor, Allison E. Ashley-Koch, Nathan A. Kimbrel, Jean C. Beckham, Patrick S. Calhoun, Eric Dedert, Eric B. Elbogen, Robin A. Hurley, Jason D. Kilts, Angela Kirby, Scott D. McDonald, Sarah L. Martindale, Christine E. Marx, Scott D. Moore, Rajendra A. Morey, Jared A. Rowland, Robert D. Shura, Cindy Swinkels, H. Ryan Wagner · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41380-026-03969-7)
+
+**Abstract (EN)**: Molecular Psychiatry, Published online: 03 December 2026; doi:10.1038/s41380-026-03969-7 Posttraumatic stress disorder onset and longitudinal change in biological aging
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
 ### Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study
 **저자**: Eleonora Fadel, Niklaus Zoelch, Simone Grimm, Heinz Boeker, Birgit Kleim, Erich Seifritz, Laura Wade-Bohleber · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41380-026-03960-2)
 
 **Abstract (EN)**: Molecular Psychiatry, Published online: 02 December 2026; doi:10.1038/s41380-026-03960-2 Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Buprenorphine exerts dual counter-regulatory and remodeling effects on fentanyl-associated dmPFC transcriptional changes linked to relapse vulnerability
-**저자**: Greatness O. Olaitan, Divya Lobo, Marilyn G. Pray-Grant, Akhabue K. Okojie, Eleanor Blair Towers, Kristyna Kupkova, B. Jill Venton, David T. Auble, Patrick A. Grant, Wendy J. Lynch · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41380-026-03973-x)
-
-**Abstract (EN)**: Molecular Psychiatry, Published online: 01 December 2026; doi:10.1038/s41380-026-03973-x Buprenorphine exerts dual counter-regulatory and remodeling effects on fentanyl-associated dmPFC transcriptional changes linked to relapse vulnerability
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### The psychiatric disease-associated human-specific common Val66Met polymorphism in BDNF modulates neurodevelopment and function of human neurons
-**저자**: Elena Muñoz-Stapf, Malin Schmidt, Anne Hoffrichter, Mahnaz Davoudi, Ruven Wilkens, Bettina Bohl, Julia Michel, Sandra Horschitz, Thorsten Lau, Julia Ladewig, Georg Köhr, Philipp Koch · **게재일**: 2026-12-01 · [원문 링크](https://www.nature.com/articles/s41380-026-03904-w)
-
-**Abstract (EN)**: Molecular Psychiatry, Published online: 01 December 2026; doi:10.1038/s41380-026-03904-w The psychiatric disease-associated human-specific common Val66Met polymorphism in BDNF modulates neurodevelopment and function of human neurons
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -255,38 +279,38 @@
 
 ## Nature Communications
 
-### Author Correction: Spotting critical point from atomic sites to heterointerfaces on catalysts by oxygen adsorption energy-regulated luminescence
-**저자**: Yuanyuan Dai, Kaihang Sun, Yunxiu Jia, Longzhou Zhang, Zhikun Peng, Zhongyi Liu, Chao Lu · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41467-026-80425-8)
+### The cost of efficiency in flexible neural representations
+**저자**: Wenhao Dang, Peiyu Chen, Christos Constantinidis · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41467-026-80079-6)
 
-**Abstract (EN)**: Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-80425-8 Author Correction: Spotting critical point from atomic sites to heterointerfaces on catalysts by oxygen adsorption energy-regulated luminescence
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Publisher Correction: Gating hole back-transfer with molecular spacers programs rapid micropollutant decontamination
-**저자**: Wenyan Zhou, Chencheng Qin, Zhiyan Feng, Keru Yang, Aoqiang Shu, Zihan Shu, Siwei Dai, Yige Yuan, Xingzhong Yuan, Hou Wang, Yan Wu · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41467-026-78881-3)
-
-**Abstract (EN)**: Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-78881-3 Publisher Correction: Gating hole back-transfer with molecular spacers programs rapid micropollutant decontamination
+**Abstract (EN)**: Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80079-6 Neural mechanisms underlying working memory updating are not fully understood. The authors show that the monkey prefrontal cortex reuses one neural subspace to flexibly update working memory. This efficient code is more error-prone, and nucleus basalis stimulation improves performance by expanding its dimensionality.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Mind the Gap: Data disparities on antimicrobial resistance in Latin America and the Caribbean Region
-**저자**: Laura Czekster Antochevis, Dariane Castro Pereira, Afonso Luís Barth · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41467-026-79980-x)
+### Rational design of resistance-suppressing phage-antibiotic cocktails via receptor tradeoffs
+**저자**: Xukang Shen, Zemer Gitai · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41467-026-80161-z)
 
-**Abstract (EN)**: Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-79980-x In this Commentary, the authors critically discuss the challenges that Latin American and the Caribbean region face in antimicrobial resistance research, raising awareness of the fragile healthcare infrastructure and lack of systematized indicators preventing accurate quantification of health and financial impacts.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Author Correction: De novo designed protein guiding targeted protein degradation
-**저자**: Zhendong Li, Gan Qiao, Xianghe Wang, Ming Wang, Jinyu Cheng, Guipeng Hu, Xiaomin Li, Jing Wu, Jia Liu, Cong Gao, Liming Liu · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41467-026-79940-5)
-
-**Abstract (EN)**: Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-79940-5 Author Correction: De novo designed protein guiding targeted protein degradation
+**Abstract (EN)**: Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80161-z The usefulness of phage therapy can be limited by the rapid evolution of bacterial resistance to phage infection. Here, Shen & Gitai establish a framework for rationally designing phage–antibiotic cotreatments that suppress resistance by leveraging receptor-associated evolutionary tradeoffs.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Author Correction: A dual-attribution framework reveals how foreign investment and trade redistribute cobalt availability
-**저자**: Lei Liu, Ling Zhang, Songyan Jiang, Yu Li, Ruishi Li, Zhu Mei, Zengwei Yuan, Jun Chen · **게재일**: 2026-12-02 · [원문 링크](https://www.nature.com/articles/s41467-026-80189-1)
+### Author Correction: Hexokinase 2-mediated histone H3K18la promotes PAI-1-dependent thrombosis in acute myeloid leukemia via tumor-endothelial crosstalk
+**저자**: Qin Bai, Yu-Xiang Qiu, Huan Zeng, Li-Hua Yao, Fang-Min Zhong, Yan-Mei Xu, Jing Zhang, Bo Huang, Jing Liu, Hang Shi, Xuan Hou, Zi-Hao Wang, Ke-Yu Deng, Xiao-Zhong Wang · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41467-026-80180-w)
 
-**Abstract (EN)**: Nature Communications, Published online: 02 December 2026; doi:10.1038/s41467-026-80189-1 Author Correction: A dual-attribution framework reveals how foreign investment and trade redistribute cobalt availability
+**Abstract (EN)**: Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80180-w Author Correction: Hexokinase 2-mediated histone H3K18la promotes PAI-1-dependent thrombosis in acute myeloid leukemia via tumor-endothelial crosstalk
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Persistent morbidity after Mpox: a framework for long Mpox
+**저자**: Dimie Ogoina, Jean B. Nachega, Placide Mbala Kingebeni · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41467-026-80022-9)
+
+**Abstract (EN)**: Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80022-9 Mpox is not always a short illness. Many survivors live with scars, prolonged disease, or psychological harm long after infection. We propose a framework to define this burden and argue that research in Africa is urgently needed.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Author Correction: Spectral sensing at a glance
+**저자**: Andreas Tittl · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41467-026-80423-w)
+
+**Abstract (EN)**: Nature Communications, Published online: 03 December 2026; doi:10.1038/s41467-026-80423-w Author Correction: Spectral sensing at a glance
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -294,38 +318,38 @@
 
 ## Nucleic Acids Research
 
-### A cell surface aspartyl protease regulates DNA damage stress response via its protein phosphatase substrate
-**게재일**: 2026-12-02 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1325/9175531?rss=1)
+### Multi-omic profiling following loss of SWI/SNF reveals global changes in cohesin binding and sensitivity to cohesin perturbation
+**게재일**: 2026-12-03 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1309/9183079?rss=1)
 
-**Abstract (EN)**: Abstract Regulated interactions among DNA damage response (DDR) proteins are pivotal to DNA repair fidelity and genome stability. However, the DDR network in a prevalent bloodstream fungal pathogen Candida glabrata that elicits a non-canonical DDR remains elusive. Herein, through immunoprecipitation/mass spectrometry analysis, we identify CgYps7 (a cell surface aspartyl protease), CgGlc7 (a serine/threonine protein phosphatase), and CgLys21 [homocitrate synthase (HCS) enzyme of the lysine biosynthesis pathway] as three novel DDR regulators in C. glabrata . Mechanistically, we show that DNA damage elevates CgYps7 levels and CgYps7-mediated processing of CgGlc7 that stimulates CgGlc7 nuclear localization. CgGlc7 dephosphorylates CgLys21, which interacts with histone H4 and CgRvb1 and CgRvb2 (INO80/SWR1 chromatin remodelling complex subunits), possesses histone H4 acetyltransferase activity, and moonlights as a DDR regulator. Consistently, CgLYS21 overexpression rescues DNA damage stress susceptibility of Cgino80Δ , with CgYps7- and CgGlc7-interacting arginine-350 residue in CgLys21 being pivotal to this suppression. Further, CgYPS7 deletion is epistatic to HCS loss phenotype. Importantly, DNA damage stress elevates levels and modulates phosphorylation dynamics of HCS in three other prevalent Candida pathogens, highlighting a conserved cellular response. Altogether, our findings that link lysine metabolism with DNA repair have implications for fungal virulence, drug resistance acquisition, and metabolic network evolution during host–fungus interactions.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### APE1 deficiency triggers nucleolar-specific KU-APE2-BRCA2/Rad51-mediated double-strand break repair to maintain cancer cell viability
-**게재일**: 2026-12-02 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1320/9175529?rss=1)
-
-**Abstract (EN)**: Abstract Apurinic/apyrimidinic endonuclease 1 (APE1) plays essential roles in base excision repair and redox regulation of transcription. However, its exact contribution to genome integrity and cell viability remains incompletely understood due to the conflicting findings in APE1-knockout mice and mammalian cells. Here, we demonstrate that APE1 facilitates the recruitment of PARP1, KU70/KU80, and DNA-PKcs to chromatin-associated DNA double-strand breaks (DSBs), thereby promoting non-homologous end joining in cancer cells. In contrast, APE1 deficiency leads to the accumulation of excessive R-loops and DSBs especially within nucleoli, which are directly sensed by KU70/KU80. These nucleolar DSBs activate an ATM-p53-mediated signaling cascade and a distinct nucleolar DSB repair mechanism involving a KU70/KU80-APE2-BRCA2/Rad51-mediated 5′-single-stranded DNA (ssDNA) overhang axis in APE1-deficient cells. This pathway diverges from canonical homologous recombination, which typically proceeds via 3′-ssDNA overhang intermediates. Together, our findings uncover a previously unrecognized nucleolar DNA repair program and ATM-dependent signaling response that maintains genome integrity and cell viability in APE1-deficient cancer cells, exposing a novel therapeutic vulnerability.
+**Abstract (EN)**: Abstract SWI/SNF is a family of multisubunit chromatin remodelling complexes with diverse roles in cellular processes including transcription, replication, and repair. SWI/SNF complexes play an important role in maintaining genome stability, with over 20% of all cancers having deleterious mutations in a SWI/SNF subunit. We modelled SWI/SNF dysfunction in the widely used cell line, RPE1, both by engineering a panel of loss-of-function SWI/SNF subunit mutations, and by using small molecule treatment to acutely degrade or inhibit SWI/SNF. To analyse the functional consequences of this dysfunction, we performed transcriptomic analysis and compared this with whole cell and chromatin-bound proteomes. Strikingly, SWI/SNF-associated changes in the transcriptome correlated poorly with changes at the protein level. In addition, comparative analyses of protein dynamics revealed that both acute and chronic SWI/SNF loss led to decreased association of cohesin with chromatin. Furthermore, SWI/SNF loss resulted in cohesin mislocalization away from regulatory elements to novel distal regions in the genome. We find that the relationship between SWI/SNF and cohesin is functionally important, and cells lacking SWI/SNF show significant sensitivity to perturbation of cohesin. Our results provide an important resource mapping the consequences of acute and chronic SWI/SNF perturbation and uncover SWI/SNF as a critical regulator of cohesin dynamics.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### BayesCNet: Bayesian inference for cell type–specific regulatory networks from single-cell multiome data
-**게재일**: 2026-12-02 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1310/9175527?rss=1)
+### An archaeal RNA methyltransferase generates N2,7-dimethylguanosine at the conserved ribosomal A site
+**게재일**: 2026-12-03 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1288/9183078?rss=1)
 
-**Abstract (EN)**: Abstract Understanding gene regulatory networks (GRNs) is essential for deciphering biological processes and disease mechanisms. Single-cell multiome technologies enable joint profiling of chromatin accessibility and gene expression, providing a powerful framework for inferring cell type–specific GRNs. However, existing methods typically analyze cell types independently or rely on pseudo-bulk aggregation, limiting their ability to resolve rare populations and capture cellular heterogeneity. Here, we introduce BayesCNet, a Bayesian hierarchical model that jointly infers enhancer–gene (EG) linkages across all cell types by leveraging cell type relationships, either curated from biological knowledge or inferred from data-driven cell representation, to enable information sharing. On synthetic data, BayesCNet consistently outperforms state-of-the-art methods, with the largest gains in rare populations. Applied to peripheral blood mononuclear cell and hematopoietic single-cell datasets, BayesCNet yields EG linkages with higher concordance to cell type–specific promoter-capture Hi-C interactions. Stratified LD score regression further demonstrated that BayesCNet-identified enhancers exhibited stronger enrichment for trait heritability, while colocalization analyses showed that BayesCNet preferentially captures disease-associated genome-wide association study (Single Nucleotide Polymorphisms) SNPs within EG linkages at key immune and hematopoietic genes. Finally, BayesCNet reconstructs cell type–specific GRNs that reveal shared, cell type–specific, and cooperative regulators, recovering regulatory programs consistent with known biological functions.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Expression of Concern ‘The nitrosated bile acid DNA lesion O6 -carboxymethylguanine is a substrate for the human DNA repair protein O6 -methylguanine-DNA methyltransferase’
-**게재일**: 2026-12-02 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1343/9175523?rss=1)
-
-**Abstract (EN)**: This is an Expression of Concern regarding: Pattama Senthong, Christopher L. Millington, Oliver J. Wilkinson, Andrew S. Marriott, Amanda J. Watson, Onrapak Reamtong, Claire E. Eyers, David M. Williams, Geoffrey P. Margison, Andrew C. Povey, The nitrosated bile acid DNA lesion O 6 -carboxymethylguanine is a substrate for the human DNA repair protein O 6 -methylguanine-DNA methyltransferase, Nucleic Acids Research, Volume 41, Issue 5, 1 March 2013, Pages 3047–3055, https://doi.org/10.1093/nar/gks1476
+**Abstract (EN)**: Abstract N 2,7-dimethylguanosine (m 2,7 G) and N 2,2,7-trimethylguanosine (m 2,2,7 G) are post–transcriptional modifications of the RNA 5′ cap present in eukaryotes and some RNA viruses catalyzed by trimethylguanosine synthases (TGS). TGS typically requires m 7 G as a substrate for guanine- N 2 mono- or dimethylation. These enzymes play critical roles in the transport and maturation of ribonucleoprotein complexes and are implicated in viral protein synthesis. In this study, we describe a guanine- N 2,7 methyltransferase encoded by the TK0807 gene of Thermococcus kodakarensis that independently converts guanosine into m 2,7 G within the conserved helix 18 of the archaeal 16S ribosomal RNA. Biochemical characterization of recombinant TK0807 reveals this methyltransferase can sequentially produce m 2,7 G via an m 7 G intermediate, and that activity depends on a structurally defined substrate sustained through intramolecular base pairing. A 2.1 Å co-crystal structure of TK0807 bound to a synthetic oligonucleotide and S -adenosylhomocysteine shows the target guanosine adopting a syn conformation within the catalytic site, providing molecular insights into substrate recognition and catalysis. Finally, homologs capable of synthesizing m 2,7 G were also identified in Pyrococcus abyssi and Archaeoglobus veneficus , unveiling an evolutionarily common RNA dual methylation strategy in thermophilic archaea, which is mediated by a highly specific guanine- N 2,7 methyltransferase and has not been described in any domain of life.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Association studies of phage metagenomes from aquatic environment identify known and potentially new key players in the 2, 6-diaminopurine biosynthesis pathway
-**게재일**: 2026-12-01 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1293/9154530?rss=1)
+### ASO-based silencing of colibactin mRNAs mitigates genotoxic activity of Escherichia coli
+**게재일**: 2026-12-03 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1241/9183077?rss=1)
 
-**Abstract (EN)**: Abstract Advances in next-generation sequencing and bioinformatics have expanded the potential of metagenomic studies, particularly for unculturable organisms such as phages with heavily modified genomes. In the evolutionary arms race between phages and their hosts, some phages develop a strategy to fully modify their DNAs to evade host-encoded antiphage defenses. Here, we developed a restriction-enzyme based method to selectively enrich all phages containing 2, 6-diaminopurine (dZ) directly from metagenomic DNA extracted from environmental samples. Applying our previously established metagenomic genome-phenome association pipeline, we identified 116 protein domains significantly associated with our enzymatic selection. The top candidate domains fully recapitulated the phage-encoded dZ biosynthetic pathway. Additionally, we identified and validated two novel DNA polymerases with enhanced dZ incorporation activity through preference for dZTP over dATP. These polymerases also show preferred activity on dZ- over dA-containing templates. Nucleoside 2-deoxyribosyltransferase domain was also found to be associated with the dZ biosynthetic pathway and purified enzymes exhibit substrate specificity favoring formation of dZ nucleoside and nucleotide phosphates. Collectively, these findings refine current models of the dZ biosynthesis pathway, potentially reveal previously unrecognized enzymatic components, and expand the understanding of phage biology with implications for synthetic biology and DNA engineering.
+**Abstract (EN)**: Abstract Antisense oligomers (ASOs) offer a sequence-selective strategy to reprogram bacterial gene expression. Currently, they have primarily been used as antimicrobials by targeting messenger RNAs (mRNAs) of essential genes. Their potential to selectively suppress harmful genes in microbiota members without eliminating these bacteria is underexplored. Here, we investigated the use of ASOs to repress the biosynthetic gene cluster (BGC) encoding the genotoxin colibactin ( pks ) in Escherichia coli . We show that peptide nucleic acid (PNA)-based ASOs against different pks island mRNAs ( clbA, clbP, clbQ , and clbR ) selectively block protein synthesis in vitro and in the colorectal cancer isolate E. coli CCR20 pks + (CCR20 + ). Moreover, PNAs targeting clbR , the transcriptional activator of the pks island, reduced CCR20 + genotoxicity, as indicated by a reduced DNA damage response in HeLa cells. Global transcriptomic analysis of CCR20 + treated with a clbR -targeting PNA showed strong transcriptional silencing of the pks island. These data indicate that clbR is a particularly potent target to suppress the colibactin BGC. Clinically relevant phosphorodiamidate morpholino oligomer (PMO)-based clbR -targeting ASOs were equally effective as PNA-based ASOs. Our work provides an example of an ASO-mediated, nongenetic approach to study BGCs, which are common in nature and often found in genetically intractable microbes.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Targeted proteomics of DNA damage sites reveals context-dependent and novel DNA damage factors
+**게재일**: 2026-12-03 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1297/9183075?rss=1)
+
+**Abstract (EN)**: Abstract The DNA damage response (DDR) relies on the coordinated recruitment of proteins to sites of DNA lesions to preserve genome integrity. However, systematic mapping of damage-associated proteomes has been limited by the lack of neutral probes. Here, we overcome this limitation by exploiting an engineered reader of γH2AX, MCPH1-BRCT, to direct TurboID-mediated proximity labelling to damaged chromatin. This strategy enables unbiased and spatially- resolved capture of proteins at DNA damage sites in living cells. By profiling proteins captured across six distinct genotoxic conditions and in different stages of the cell cycle, we uncover lesion-specific protein landscapes and identify a broad repertoire of previously unrecognized DDR-associated candidate factors, including UBE3A, L3MBTL3, and U2SURP. Collectively, our work provides a versatile resource of proteins associated with damaged chromatin and establishes a framework for uncovering novel pathways that regulate genome stability.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Spatial-neighbour encoding enables fast RNA 3D structure search
+**게재일**: 2026-12-03 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1299/9183074?rss=1)
+
+**Abstract (EN)**: Abstract Experimental and predicted RNA three-dimensional structures are expanding rapidly, but RNA structure search still lacks a compact residue-level representation that supports database-scale comparison. Using family-held-out ablations across experimental RNA structures in the PDB, we found that spatial-neighbour features are markedly more informative for family-level discrimination than conventional backbone and base descriptors. Building on this result, we developed RiboSeek, a search framework based on a 20-letter geometric alphabet (RS-20) and an 80-letter structure-and-base composite alphabet (RS-80). On an 11 170-pair length-matched hard-negative Rfam benchmark, RS-80 achieved the highest AUC (0.934), outperforming sequence and structural-alphabet baselines. RS-20 most closely tracked US-align TM-score, indicating better preservation of geometric similarity. RiboSeek searches the full experimental RNA structure database in 102 ms (median) per query and can be applied to predicted RNA structure libraries to prioritize candidate structural relationships for downstream analysis.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
