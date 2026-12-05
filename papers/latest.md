@@ -1,23 +1,36 @@
-# 📚 일일 논문 다이제스트 — 2026-12-04 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-05 (KST)
 
-**수집 저널 수**: 11개 · **논문 수**: 40편
+**수집 저널 수**: 10개 · **논문 수**: 34편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
 - [Nature](#nature) (5편)
 - [Science](#science) (5편)
-- [Nature Genetics](#nature-genetics) (4편)
-- [Nature Neuroscience](#nature-neuroscience) (3편)
-- [Nature Machine Intelligence](#nature-machine-intelligence) (3편)
-- [Nature Methods](#nature-methods) (3편)
-- [American Journal of Human Genetics](#american-journal-of-human-genetics) (1편)
+- [Nature Genetics](#nature-genetics) (1편)
+- [Nature Neuroscience](#nature-neuroscience) (1편)
+- [Nature Machine Intelligence](#nature-machine-intelligence) (1편)
+- [Nature Methods](#nature-methods) (5편)
 - [Molecular Psychiatry](#molecular-psychiatry) (1편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
 - [Nucleic Acids Research](#nucleic-acids-research) (5편)
 
 ## Nature
+
+### Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor
+**저자**: Marcello Righetto, Debalina Banerjee, Zhenglin Jia, Joshua R. S. Lilly, Vincent J. -Y. Lim, Snigdha Lal, Siyu Yan, Jae Eun Lee, Jay B. Patel, Michael B. Johnston, Qianqian Lin, Marina R. Filip, Laura M. Herz · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41586-026-11503-6)
+
+**Abstract (EN)**: Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### What’s going on with AI and Internet encryption?
+**저자**: Benjamin Thompson, Davide Castelvecchi · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/d41586-026-03989-x)
+
+**Abstract (EN)**: Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### A rare runaway pulsar hurtles away from home
 **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/d41586-026-03915-1)
@@ -26,31 +39,17 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### What the world’s biggest AI research conference reveals about the future of the field
-**저자**: Elizabeth Gibney · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/d41586-026-02726-8)
+### ‘Exciting times’: stem-cell treatments for heart failure show promise
+**저자**: Rachel Fieldhouse · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/d41586-026-03930-2)
 
-**Abstract (EN)**: Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### The suns of Jupiter
-**저자**: J. L. Rifkin · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/d41586-026-03526-w)
-
-**Abstract (EN)**: Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-w Gas pressure.
+**Abstract (EN)**: Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
-**저자**: Paola Zacchi, Monica Gostissa, Takafumi Uchida, Clio Salvagno, Fabio Avolio, Stefano Volinia, Ze’ev Ronai, Giovanni Blandino, Claudio Schneider, Giannino Del Sal · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41586-026-11476-6)
+### Why AI alone can’t end language inequality in science
+**저자**: Tatsuya Amano · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/d41586-026-03959-3)
 
-**Abstract (EN)**: Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### A drug to help keep common breast tumours at bay
-**게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/d41586-026-03902-6)
-
-**Abstract (EN)**: Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6 The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.
+**Abstract (EN)**: Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -104,27 +103,6 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### An ancient kinase fusion resists stem rust
-**저자**: Isobel Russell, Eleftheria Seira, Vardis Ntoukakis · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41588-026-02867-6)
-
-**Abstract (EN)**: Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02867-6 The wheat resistance genes Sr39 and Sr32 are shown to be variants of PKCL1, which encodes a protein kinase fused to a CBP60-like domain. PKCL1 accumulates in the nucleus after infection and activates salicylic acid defenses.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat
-**저자**: Jason D. Zurn, Ural Yunusbaev, Yan Li, Yuanwen Guo, Fei He, Wei Wang, Andres Salcedo, Monica Fernandez de Soto, John Fellers, István Molnár, Jaroslav Doležel, Steven Xu, Alina Akhunova, Harold Trick, Matthew Rouse, Eduard Akhunov · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41588-026-02850-1)
-
-**Abstract (EN)**: Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02850-1 Wild ancestors of crops provide sources of disease resistance. This study identifies and characterizes an ancient kinase fusion gene, PKCL1, originating from Aegilops speltoides, that confers broad-spectrum resistance to wheat stem rust.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation
-**저자**: Joseph L. Lalli, Andrew N. Bortvin, Rajiv C. McCoy, Donna M. Werling · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41588-026-02860-z)
-
-**Abstract (EN)**: Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02860-z A reference T2T-CHM13 recombination map and phased haplotype panel derived from 3,202 samples from the 1000 Genomes Project improve statistical phasing and imputation for samples from diverse human populations.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Neuroscience
@@ -133,20 +111,6 @@
 **저자**: Ju Gao, Siyue Qin, Fan Tang, Mao Ding, Jiawei Xu, Evan J. Wang, Hongling Li, Devanshi Shukla, Lauren Vicuna, Evelyn Guerrero, Leon Deng, Masaru Miyagi, Jingjing Liang, Pan P. Li, Xinglong Wang · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41593-026-02516-5)
 
 **Abstract (EN)**: Nature Neuroscience, Published online: 04 December 2026; doi:10.1038/s41593-026-02516-5 This study shows that disrupting TDP-43 interactions with the protein translation machinery causes progressive TDP-43 pathology and neurodegeneration, revealing a mechanism that may contribute to ALS and FTD.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Maps, models and mechanisms of transmodal association hubs in the mammalian cortex
-**저자**: Alex Fornito, Rodrigo Suárez, James C. Pang, Daniel S. Margulies, Martijn P. van den Heuvel, Stuart Oldham, Alexander Holmes, Ashlea Segal, Nenad Sestan, Laura R. Fenlon · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41593-026-02507-6)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 03 December 2026; doi:10.1038/s41593-026-02507-6 Transmodal association hubs integrate information across the brain and are especially expanded in humans. Here, the authors propose that prolonged postnatal development enlarges these hubs, shaping cognition and brain-wide connectivity.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Hydrocrine regulation of the brain milieu by the choroid plexus
-**저자**: Phan Q. Duy, Qiang Li, Baojian Fan, Evan Dennis, Neel H. Mehta, William C. Davalan, Nanna MacAulay, Kathleen J. Sweadner, Seth L. Alper, Kristopher T. Kahle · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41593-026-02539-y)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 03 December 2026; doi:10.1038/s41593-026-02539-y The choroid plexus is more than a source of cerebrospinal fluid. The authors propose that it acts as a brain–body interface with ‘hydrocrine’ functions, coupling fluid secretion to bioactive cargo, and operates as a rheostat that tunes neuroimmune, metabolic and trophic homeostasis.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -161,53 +125,42 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### AI in materials science: universal charge densities for electronic structure calculations
-**저자**: Honghui Shang · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s42256-026-01365-y)
-
-**Abstract (EN)**: Nature Machine Intelligence, Published online: 03 December 2026; doi:10.1038/s42256-026-01365-y A graph neural network predicts the charge-density inputs needed for Kohn–Sham calculations, making it possible to calculate band structures across diverse crystalline materials without repeated self-consistent iterations.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### A new scaling law for biological foundation models
-**저자**: Alan DenAdel, Lorin Crawford · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s42256-026-01351-4)
-
-**Abstract (EN)**: Nature Machine Intelligence, Published online: 03 December 2026; doi:10.1038/s42256-026-01351-4 Neural scaling laws describe how the performance of AI models improves with increases in model size, training data and compute. Although the importance of scientific data quality is well established, results now demonstrate the existence of a ‘noise scaling law’ relating model performance to the amount of noise present in training data.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Methods
 
-### Multiplexed pan-soluble ligandome assaying via OASIS
-**저자**: Yi-Hung Lee, Yesh Doctor, Satheesh Kumar, Yifan Zhang, Joseph Rainaldi, Emily Pan, Milan Sanghvi, Sami Nourreddine, Prashant Mali · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03329-x)
+### Closeup on somatic variation
+**저자**: Lin Tang · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03403-4)
 
-**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03329-x OASIS leverages genetically barcoded ligands for multiplexed exploration of the pan-soluble human ligandome.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Decoding molecular and cellular underpinnings of macroscopic spatial brain phenotypes with ZOOM
-**저자**: Shuyang Nie, Dadao An, Qikun Zhao, Zhuchen Zhou, Ziyi Zhang, Jinjin Zhu, Mengting Liu, Shuo Zhang, Yifei Wang, Zhong Chen, Jie Liao, Yanrong Zheng · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03348-8)
-
-**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03348-8 ZOOM bridges human neuroimaging data to molecular and cellular information by linking macroscopic information to transcriptomic data while controlling for autocorrelations.
+**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03403-4 Advances in sequencing technologies and computational methods hold promise for more complete profiling of somatic variants in human genomes.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Event2Flow: scalable imaging of peripheral and cerebral hemodynamics with event-based vision sensors
-**저자**: Quanyu Zhou, Tian Jin, Weiye Li, Nico Messikommer, Zhenqiang Li, Xuyang Chang, Baoyuan Zhang, Shiyao Guo, Lin Tang, Michael Reiss, Xiong Dun, Zhenyue Chen, Xiaojun Cheng, Davide Scaramuzza, Daniel Razansky · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03344-y)
+### Machine learning for ecology
+**저자**: Allison Doerr · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03399-x)
 
-**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03344-y Event2Flow leverages event-based vision sensors for analyzing blood flow, offering a data-efficient and scalable approach for low- and medium-density samples.
+**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03399-x Machine learning methods can help find ecological patterns that humans might miss, fill in gaps in data collection, and predict species response to habitat change.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
----
+### Linking omics with mechanics
+**저자**: Madhura Mukhopadhyay · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03401-6)
 
-## American Journal of Human Genetics
+**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03401-6 A wave of new methods combines spatial transcriptomics with cellular mechanics measurements.
 
-### Genomic medicine year in review: 2026
-**저자**: Teri A. Manolio, Alauna Rupert, Amina Rahimi, Geoffrey S. Ginsburg, George A. Mensah, Alanna Kulchak Rahm, Simona Volpi · **게재일**: 2026-12-03 · [원문 링크](https://www.cell.com/ajhg/fulltext/S0002-9297(26)00412-X?rss=yes)
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-**Abstract (EN)**: Starting in 2019, AJHG has published an annual feature1,2,3,4,5,6,7 identifying ten key advances in applying genomic information to clinical care that were reported in the previous 12 months of published literature. The Genomic Medicine Working Group of the National Advisory Council for Human Genome Research of the National Human Genome Research Institute (NHGRI) has prepared these reviews based on its broader effort to identify notable accomplishments in genomic medicine on a monthly basis and disseminate them.
+### Next-generation enzymes for genome engineering
+**저자**: Rosie Bunton-Stasyshyn · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03397-z)
+
+**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03397-z Next-generation genome engineering enzymes are increasing the scale of precision engineering, opening the door to locus-scale investigation.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Metabolomics at the single-cell level
+**저자**: Arunima Singh · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41592-026-03404-3)
+
+**Abstract (EN)**: Nature Methods, Published online: 04 December 2026; doi:10.1038/s41592-026-03404-3 Progress in single-cell metabolomics is steady, with new methods extending coverage and throughput.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -215,10 +168,10 @@
 
 ## Molecular Psychiatry
 
-### Posttraumatic stress disorder onset and longitudinal change in biological aging
-**저자**: Kyle J. Bourassa, Melanie E. Garrett, Michelle Dennis, Annjanette Stone, Adrian C. Williams, Jennifer C. Naylor, Allison E. Ashley-Koch, Nathan A. Kimbrel, Jean C. Beckham, Patrick S. Calhoun, Eric Dedert, Eric B. Elbogen, Robin A. Hurley, Jason D. Kilts, Angela Kirby, Scott D. McDonald, Sarah L. Martindale, Christine E. Marx, Scott D. Moore, Rajendra A. Morey, Jared A. Rowland, Robert D. Shura, Cindy Swinkels, H. Ryan Wagner · **게재일**: 2026-12-03 · [원문 링크](https://www.nature.com/articles/s41380-026-03969-7)
+### Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective
+**저자**: A. Benjamin Srivastava, Jennifer Urbano Blackford, Mark S. Gold, Kevin N. Ochsner, Frances R. Levin, Nasir H. Naqvi, Gaurav H. Patel · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41380-026-03994-6)
 
-**Abstract (EN)**: Molecular Psychiatry, Published online: 03 December 2026; doi:10.1038/s41380-026-03969-7 Posttraumatic stress disorder onset and longitudinal change in biological aging
+**Abstract (EN)**: Molecular Psychiatry, Published online: 05 December 2026; doi:10.1038/s41380-026-03994-6 Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -265,38 +218,38 @@
 
 ## Nature Communications
 
-### Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107
-**저자**: Yu Seby Chen, Maricela García-Castañeda, Rick B. Hu, Christine P. Diggle, Paul D. Allen, Filip Van Petegem · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41467-026-80085-8)
+### Metasurface-empowered polarization LiDAR for multi-dimensional perception
+**저자**: Jitao Ji, Junyi Wang, Chengting Shen, Chen Wang, Zhizhang Wang, Xueyun Li, Jiacheng Sun, Zhenxing Sun, Kelan Chen, Xian Long, Yuxin Ma, Xiangfei Chen, Weiji He, Shining Zhu, Tao Li · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-79950-3)
 
-**Abstract (EN)**: Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-80085-8 Mutations in the calcium channel RyR1 can cause malignant hyperthermia, a life-threatening reaction to anesthesia. Here, the authors uncover how a disease-causing mutation stabilizes the open state and how dantrolene and S107 modulate the channel through distinct mechanisms.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### First-order polarization process as an alternative to antiferroelectricity
-**저자**: Louis Bastogne, Lukas Korosec, Yuchuan Wang, Evgenios Stylianidis, Daniel G. Porter, Gareth Nisbet, Clémentine Thibault, Jean-Marc Triscone, Marios Hadjimichael, Philippe Ghosez · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41467-026-79545-y)
-
-**Abstract (EN)**: Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79545-y Using strained CaTiO3 films as proof of concept, the authors show that field-induced first-order polarization process in ferroelectrics with competing polar states is a valuable alternative to antiferroelectricity to achieve double-hysteresis loops.
+**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79950-3 A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei
-**저자**: Z. Y. Xu, R. Grzywacz, M. Heinz, T. Papenbrock, W.-J. Ong, J. M. Allmond, B. C. Rasco, K. P. Rykaczewski, H. Schatz, B. M. Sherrill, O. B. Tarasov, P. Gysbers, G. Hagen, P. Navrátil, S. Ajayi, H. Arora, A. D. Ayangeakaa, H. C. Berg, J. M. Berkman, D. L. Bleuel, K. Bosmpotinis, N. Braukman, M. P. Carpenter, G. Cerizza, A. Chester, J. M. Christie, I. Cox, H. L. Crawford, B. P. Crider, J. Davis, A. A. Doetsch, J. G. Duarte, A. Estrade, A. Fijałkowska, C. Frantzis, K. Fukushima, T. Gaballah, T. J. Gray, E. C. Good, K. Haak, S. Hanai, J. T. Harke, C. M. Harris, A. C. Hartley, M. Hausmann, K. Hermansen, D. E. M. Hoff, D. Hoskins III, J. Huffman, R. Jain, M. Karny, T. T. King, N. Kitamura, K. Kolos, E. Kwan, S. N. Liddick, B. Longfellow, R. S. Lubna, S. Lyons, M. Madurga, M. J. Mogannam, S. Neupane, T. H. Ogunbeku, G. Owens-Fryar, J. R. Palomino, M. Portillo, M. M. Rajabali, A. L. Richard, I. Richardson, E. K. Ronning, G. E. Rose, T. Ruland, N. D. Scielzo, D. P. Scriven, D. Seweryniak, K. Siegl, M. K. Smith, A. Spyrou, M. Stepaniuk, A. Sweet, V. Tripathi, A. Tsantiri, S. Uthayakumaar, W. B. Walters, S. Watters, M. Wolińska-Cichocka, R. Yokoyama · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41467-026-79731-y)
+### Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis
+**저자**: Li Shao, Qitong Ye, Tongzhou Wang, Xiaokun Sheng, Yipu Liu, Lei Shi, Jihong Li, Xiaopeng Han, Yida Deng · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-80175-7)
 
-**Abstract (EN)**: Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79731-y Despite its widespread use in nuclear structure studies and potential role in nucleosynthesis, nuclear β-decay of neutron rich nuclei is still not fully understood. Here, the authors report measurements of the Gamow-Teller β-decay of 54K at FRIB. These unveil the role of two-body currents in the Gamow-Teller transitions of exotic nuclei with large neutron excess.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### High-fidelity generalizable light-field reconstruction of biological dynamics with physics-informed meta neural representation
-**저자**: Chengqiang Yi, Jiahao Sun, Shiqi Mao, Minglu Sun, Yifan Ma, Sicen Wu, Mei Wu, Yuting Liu, Shangbang Gao, Meng Zhang, Yu-Hui Zhang, Zhaoqiang Wang, Tzung K. Hsiai, Peng Zou, Binbing Liu, Lanxin Zhu, Dongyu Li, Peng Fei · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41467-026-80228-x)
-
-**Abstract (EN)**: Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-80228-x Light-field microscopy captures biological activity in 3D but has limited reconstruction quality. Here, the authors combine physics-informed neural representations and meta learning to improve reconstruction fidelity and accelerate dynamic image analysis without paired 3D training data.
+**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80175-7 Seawater electrolysis is limited by slow oxygen evolution and chloride corrosion. Here, the authors report a spin-state engineering strategy in cobalt oxides that suppresses chloride adsorption, enabling efficient and durable seawater electrolysis.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### A pillar[5]arene-based unidirectional rotary molecular motor
-**저자**: Shi-Yu Guo, Haowen Chen, Tian-Jiao Han, Lihua Huang, Zhen-Yu Li, Xiao Xiao, Donghui Wei, Zhong-Wen Sun, Guang-Jian Mei · **게재일**: 2026-12-04 · [원문 링크](https://www.nature.com/articles/s41467-026-79844-4)
+### Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter
+**저자**: Tian Yuan, Nicolò Pecco, Wenbo Zhan, Valentina Pieri, Stefano Galvan, Riccardo Secoli, Marco Riva, Lorenzo Bello, Andrea Falini, Ferdinando Rodriguez y. Baena, Antonella Castellano, Daniele Dini · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-78737-w)
 
-**Abstract (EN)**: Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-79844-4 The design of molecules which can convert chemical energy into directional motion remains limited in architectural diversity. Here the authors report a unidirectional rotary molecular motor based on a pillar[5]arene scaffold that operates through an information ratchet mechanism.
+**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-78737-w How cellular-scale fluid-axon interactions shape fluid transport in the brain remains unclear. Here the authors show that axonal mechanics regulate white matter transport across scales and enable accurate in vivo prediction of the injected tracers.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### DNA residence time sets an upper size limit for Wadjet plasmid restriction
+**저자**: Hon Wing Liu, Biswajit Pradhan, Florian Roisné-Hamelin, Roel Oldenkamp, Rachel Hope, Alice Deshayes, Ophélie J. Gosselin, Andrea Vettiger, Eugene Kim, Stephan Gruber · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-80070-1)
+
+**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80070-1 A bacterial defence system, known as ‘Wadjet’, scans and cleaves small circular DNAs such as plasmids. Here, Liu et al. show that limited DNA residence time sets the target-size range for plasmid restriction while protecting the host chromosome from being targeted.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging
+**저자**: Jinghui Han, Yuhong He, Xiangyu Ou, Mingbian Li, Chenglong Li, Haijing Hu, Weijun Li, Chao Wang, Guodong Xue, Hu Huang, Kaihui Liu, Feng Gao, Haotong Wei · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-79831-9)
+
+**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79831-9 Halide perovskites could enable next-generation X-ray detectors, but producing high-quality, strain-free wafers remains difficult. Han et al. used ultrasonic spray coating to create scalable wafers and integrated them with a transistor array for low-dose, high-resolution imaging.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
