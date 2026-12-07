@@ -1,52 +1,14 @@
-# 📚 일일 논문 다이제스트 — 2026-12-06 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-07 (KST)
 
-**수집 저널 수**: 4개 · **논문 수**: 12편
+**수집 저널 수**: 2개 · **논문 수**: 10편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
-- [Nature](#nature) (1편)
-- [Molecular Psychiatry](#molecular-psychiatry) (1편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
 
-## Nature
-
-### OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI
-**저자**: Davide Castelvecchi · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/d41586-026-03994-0)
-
-**Abstract (EN)**: Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
-
-## Molecular Psychiatry
-
-### Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective
-**저자**: A. Benjamin Srivastava, Jennifer Urbano Blackford, Mark S. Gold, Kevin N. Ochsner, Frances R. Levin, Nasir H. Naqvi, Gaurav H. Patel · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41380-026-03994-6)
-
-**Abstract (EN)**: Molecular Psychiatry, Published online: 05 December 2026; doi:10.1038/s41380-026-03994-6 Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
-
 ## Biological Psychiatry
-
-### Disruption of neuronal endocannabinoid metabolism impairs synaptic and cognitive function
-**저자**: Dexiao Zhu, Jian Zhang, Xiaokuang Ma, Mei Hu, Fei Gao, Jianlu Lyu, Li Sun, Jack B. Hashem, Jing Wei, Yuehua Cui, Mingzhe Pan, Shenfeng Qiu, Yuan Xu, Chu Chen · **게재일**: 2026-12-05 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01740-3/fulltext?rss=yes)
-
-**Abstract (EN)**: 2-Arachidonoylglycerol (2-AG) is the most abundant endogenous cannabinoid in the brain and plays a critical role in maintaining brain homeostasis. Its degradation is primarily mediated by monoacylglycerol lipase (MAGL). Previous studies have shown that MAGL inactivation alleviates neuropathology and improves synaptic and cognitive function in animal models of neurological disorders. However, the cell type–specific roles of 2-AG signaling in regulating synaptic and cognitive function remain poorly understood.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Negativity Bias, Sleep, and Psychedelic Action: A Unified Model Through Sleep-Dependent Emotional Recalibration
-**저자**: Janine Kox, Nele Hartwig, Conny WEM Quaedflieg, Rudy Schreiber, Natasha L. Mason, Pim R.A. Heckman · **게재일**: 2026-12-05 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01736-1/fulltext?rss=yes)
-
-**Abstract (EN)**: Negativity bias, the heightened tendency to attend to, process, and remember negative over positive or neutral information, is a well-established transdiagnostic process contributing to the onset and maintenance of depression and other psychiatric disorders. Negativity bias is tightly and bidirectionally linked to sleep disturbance: disrupted overnight recalibration of brain circuits impairs next-day emotion regulation and amplifies negativity bias. Conversely, heightened negativity bias may further disrupt sleep by elevating arousal.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Guide for Authors
 **게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01670-7/fulltext?rss=yes)
@@ -69,42 +31,56 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
+### Editorial Board Page
+**게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01667-7/fulltext?rss=yes)
+
+**Abstract (EN)**: (초록이 제공되지 않았습니다.)
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### In This Issue
+**게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01622-7/fulltext?rss=yes)
+
+**Abstract (EN)**: Volume 101, Number 1, January 1, 2027
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
 ---
 
 ## Nature Communications
 
-### Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents
-**저자**: Yunhui Meng, Shuqi Zou, Mingyang Wu, Xiaobai Li, Kun Song, Lijia Zhang, Yuling Yang, Alim Abdurahman, Hongwei Ma, Geyu Lu · **게재일**: 2026-12-06 · [원문 링크](https://www.nature.com/articles/s41467-026-79915-6)
+### Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy
+**저자**: Xucong Teng, Xiangdong Zhang, Jinghong Li · **게재일**: 2026-12-07 · [원문 링크](https://www.nature.com/articles/s41467-026-79859-x)
 
-**Abstract (EN)**: Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79915-6 Detecting chemical warfare agents is critical for public safety, though it is challenging to detect agents with fluorescent mechanisms. Here the authors design a dithienylethene derivative for fluorescent and colorimetric detection of chemical warfare agent simulants.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond
-**저자**: Li Zhu · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-79888-6)
-
-**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79888-6 The bond lengths in hexagonal diamond have been disputed. Here the author uses first-principles lattice dynamics to show that its Raman spectrum gauges the axial bond, and inverting published spectra finds it is 24 mÅ longer than the basal bond.
+**Abstract (EN)**: Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79859-x mRNA drugs hold great promise, but controlling where they are active in the body remains a major safety challenge. Here, the authors show that a reversible chemical cloak on mRNA enables tumor-selective translation, allowing cloaked BAX mRNA to shrink tumors in mice with minimal toxicity.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function
-**저자**: Alejandro González-Ramón, Matthew A. Kocher, Raúl F. Pérez, Agustín F. Fernández, Mario F. Fraga, Jose V. Sanchez-Mut · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-79948-x)
+### A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM
+**저자**: S. E. Enos, B. D. Cook, H. Rahmani, S. M. Narehood, Y. Li, I. C. Kuschnerus, H. T. Redford, P. Dukakis, D. Ji, M. J. Bachochin, F. A. Tezcan, D. A. Grotjahn, M. A. Herzik Jr · **게재일**: 2026-12-07 · [원문 링크](https://www.nature.com/articles/s41467-026-79772-3)
 
-**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79948-x Aging is associated with widespread epigenetic changes in the brain, but the mechanisms underlying these changes remain unclear. Here, the authors identify an evolutionarily conserved coupling between CG and non‑CG DNA methylation that strengthens with age and is linked to opposing patterns of gene expression in developmental and neuronal pathways.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Metasurface-empowered polarization LiDAR for multi-dimensional perception
-**저자**: Jitao Ji, Junyi Wang, Chengting Shen, Chen Wang, Zhizhang Wang, Xueyun Li, Jiacheng Sun, Zhenxing Sun, Kelan Chen, Xian Long, Yuxin Ma, Xiangfei Chen, Weiji He, Shining Zhu, Tao Li · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-79950-3)
-
-**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79950-3 A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images.
+**Abstract (EN)**: Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79772-3 Here the authors report SurfACT, a surfactant cocktail that improves cryoEM sample preparation by reducing protein interactions with the air–water interface, enabling more reliable structure determination across diverse and challenging biological samples.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study
-**저자**: Xu Chen, Yuxin Wu, Tingting Xie, Yuchuan Guo, Yanquan Lv, Anant Madabhushi, Xiujuan Lei, Zaiyi Liu, Peng Gao, Cheng Lu · **게재일**: 2026-12-05 · [원문 링크](https://www.nature.com/articles/s41467-026-79748-3)
+### Oxygen passivated grain boundaries enable moisture stable sodium doped PbTe with high thermoelectric performance
+**저자**: Mengyue Wu, Shuai Han, Haiyan Lyu, Yao Wang, Jianing Li, Ziling Yuan, Chanwon Jung, Binbin Jiang, Wenbin Su, Bangzhi Ge, Yuan Yu, Chongjian Zhou · **게재일**: 2026-12-07 · [원문 링크](https://www.nature.com/articles/s41467-026-80103-9)
 
-**Abstract (EN)**: Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79748-3 The current artificial intelligence (AI) assisted breast cancer (BCa) diagnosis lack adequate validation for practical clinical implementation. In here, the authors show that BCa Computer-aided Diagnosis (BCaCAD) System could improve diagnostic performance and reduce misdiagnosis in patients with BCa.
+**Abstract (EN)**: Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80103-9 The authors show that oxygen passivation of grain boundaries improves thermoelectric performance and moisture stability in sodium doped PbTe, achieving a peak ZT of 2.4 at 773 K and retaining its performance after 100 hours in boiling water.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Photoelectrons from photosensitive dissolved organic matter support microbial sulfate reduction in carbon-limited mine drainage
+**저자**: Lele He, Weiping Xiong, Huading Shi, Delong Meng, Hanbing Gao, Honghui Wu, Honglin Zhang, Hui Zi, Cheng Zhao, Zhaohui Yang, Yinping Xiang, Jiao Cao, Rui Xu · **게재일**: 2026-12-07 · [원문 링크](https://www.nature.com/articles/s41467-026-80412-z)
+
+**Abstract (EN)**: Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80412-z This study shows that photoelectrons from photosensitive dissolved organic matter support microbial sulfate reduction in carbon-limited mine drainage, revealing an overlooked natural electron source for lower-carbon remediation
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### A highly divergent cryptic SARS-CoV-2 lineage exhibits strong receptor binding and altered antigenicity
+**저자**: Ziqi Feng, Qi Wen Teo, Barikisu A. Ibrahim, Wenkan Liu, Ding Zhang, Huibin Lv, Kevin J. Mao, Meixuan Tong, Evan K. Shao, Devon A. Gregory, Ian A. Wilson, Marc C. Johnson, Meng Yuan, Nicholas C. Wu · **게재일**: 2026-12-07 · [원문 링크](https://www.nature.com/articles/s41467-026-79917-4)
+
+**Abstract (EN)**: Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79917-4 In this study, the authors report a cryptic SARS-CoV-2 lineage recovered from wastewater whose receptor-binding domain binds human ACE2 more tightly than all tested variants and escapes antibodies, yet sits on an isolated evolutionary peak.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
