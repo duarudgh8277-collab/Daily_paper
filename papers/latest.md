@@ -1,53 +1,58 @@
-# 📚 일일 논문 다이제스트 — 2026-12-09 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-10 (KST)
 
-**수집 저널 수**: 8개 · **논문 수**: 27편
+**수집 저널 수**: 13개 · **논문 수**: 46편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
 - [Nature](#nature) (5편)
-- [Nature Genetics](#nature-genetics) (1편)
-- [Nature Neuroscience](#nature-neuroscience) (2편)
-- [Nature Methods](#nature-methods) (1편)
-- [Molecular Psychiatry](#molecular-psychiatry) (3편)
+- [Nature Genetics](#nature-genetics) (5편)
+- [Nature Neuroscience](#nature-neuroscience) (3편)
+- [Nature Machine Intelligence](#nature-machine-intelligence) (2편)
+- [Nature Computational Science](#nature-computational-science) (1편)
+- [Nature Methods](#nature-methods) (5편)
+- [Cell Genomics](#cell-genomics) (4편)
+- [Nature Human Behaviour](#nature-human-behaviour) (1편)
+- [Neuron](#neuron) (4편)
+- [Molecular Psychiatry](#molecular-psychiatry) (1편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
 - [Nucleic Acids Research](#nucleic-acids-research) (5편)
 
 ## Nature
 
-### AI’s water use is colossal — scientists are now revealing just how big
-**저자**: Miryam Naddaf · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/d41586-026-04017-8)
+### The maggot makes the Malbec
+**게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/d41586-026-03991-3)
 
-**Abstract (EN)**: Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Festive wishes from Nature
-**게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/d41586-026-03727-3)
-
-**Abstract (EN)**: Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03727-3 A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.
+**Abstract (EN)**: Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Research careers should extend beyond university walls
-**저자**: Muhammed Burak Yücel · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/d41586-026-04008-9)
+### Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz
+**저자**: Mary Abraham · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/d41586-026-03855-w)
 
-**Abstract (EN)**: Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04008-9 Research careers should extend beyond university walls
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### We should plan for the possibility of AI suffering
-**저자**: Morten Overgaard · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/d41586-026-04006-x)
-
-**Abstract (EN)**: Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering
+**Abstract (EN)**: Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Seafood farms breed a boom in rivers’ drug-resistant microbes
-**게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/d41586-026-03923-1)
+### Cut marks and a smashed skull reveal evidence of ancient elephant butchery
+**저자**: Benjamin Thompson, Nick Petrić Howe · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/d41586-026-04029-4)
 
-**Abstract (EN)**: Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03923-1 Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.
+**Abstract (EN)**: Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04029-4 Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Breakthrough ‘metalens’ tech could transform medicine — and your phone
+**저자**: Katherine Bourzac · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/d41586-026-03962-8)
+
+**Abstract (EN)**: Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### China is the global leader in clinical trials — and it’s changing what drugs get made
+**저자**: Mohana Basu · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/d41586-026-03918-y)
+
+**Abstract (EN)**: Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-y Although most new medicines developed last year came from North America, China is catching up.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -55,10 +60,38 @@
 
 ## Nature Genetics
 
-### Plasma cell identity escape is associated with resistance to anti-BCMA T cell-redirecting therapy in multiple myeloma
-**저자**: Francesco Maura, Ciara L. Freeman, Kylee H. Maclachlan, Marta Larrayoz Ilundain, Marta Chesi, Bachisio Ziccheddu, Erin W. Meermeier, Juan-Jose Garces, Michael Durante, Holly Lee, Ross Firestone, Meghan Menges, Kayla Reid, Benjamin Diamond, Marios Papadimitriou, Ariosto Siqueira Silva, Praneeth Reddy Sudalagunta, Noemie Leblay, Sungwoo Ahn, Ethan Fuller, Edward Briercheck, Meaghen E. Sharik, Megan T. Du, Phaedra Agius, Doris K. Hansen, Xiaofei Song, Xiaohong Zhao, Mark B. Meads, Jamie K. Teer, Tomas Jelinek, Patrick Hagner, Rachid Baz, Melissa Alsina, Anusuya M. Ramasubramanian, Eric Smith, Sergio A. Giralt, Sham Mailankody, P. Leif Bergsagel, Paola Neri, Karlo Perica, Jose A. Martinez-Climent, Frederick L. Locke, Nizar J. Bahlis, Ola Landgren, Issam Hamadeh, Saad Z. Usmani, Kenneth H. Shain · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41588-026-02869-4)
+### Genetic loss of plasma cell identity correlates with myeloma resistance to anti-BCMA immunotherapy
+**게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41588-026-02845-y)
 
-**Abstract (EN)**: Nature Genetics, Published online: 08 December 2026; doi:10.1038/s41588-026-02869-4 This study found that some multiple myeloma cells evade BCMA-targeted CAR-T and T cell engager therapies by losing their plasma cell identity, a defined state that helps explain and predict treatment resistance.
+**Abstract (EN)**: Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02845-y We performed genomic and single-cell profiling of samples from patients with multiple myeloma who had been treated with immunotherapies that target B cell maturation antigen (BCMA). The data showed that resistance to treatment is often associated with loss of plasma identity in tumor cells rather than with direct target mutations.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Ancestry bias in variant effect predictors
+**저자**: Ankit K. Pathak, Nikita Bora, Mihaly Badonyi, Benjamin J. Livesey, Joanne Ngeow, Joseph A. Marsh · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41588-026-02873-8)
+
+**Abstract (EN)**: Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02873-8 This study finds that many missense variant effect predictors used in clinical genetics show ancestry bias. Those not trained on human clinical variants perform much more consistently across ancestry groups.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Dynamic optimization of extrachromosomal DNA copy number promotes tumor growth
+**저자**: Aditi Gnanasekar, Shu Zhang, Ellis J. Curtis, Jun Tang, Melissa A. Yao, Vishnu Shankar, Ivy Tsz-Lo Wong, Xiaowei Yan, Zhibo Zhang, Rui Li, Lu Yang, Yanbo Wang, Qinghao Yu, Katharina Pardon, Anton G. Henssen, Roeland Nusse, Andrea Ventura, Benjamin Werner, Howard Y. Chang, Paul S. Mischel · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41588-026-02879-2)
+
+**Abstract (EN)**: Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02879-2 Uneven inheritance of extrachromosomal DNA, unlike stable chromosomal amplification, rapidly generates cancer cell heterogeneity and enables shifts toward optimal copy numbers that promote adaptation to treatment and tumor growth in vivo.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Genome-wide analyses identify 147 loci associated with obstructive sleep apnea
+**저자**: Luis M. García-Marín, Zuriel Ceja, Santiago Díaz-Torres, Abishna Parasuraman, Jia Wen Xu, Victor Flores-Ocampo, Asma M. Aman, Bade Uckac, Mateo Maya-Martínez, Xueyan Huang, Camilla Pasquali, Aura Aguilar-Roldán, Fangyuan Cao, Natalia S. Ogonowski, Dan J. Siskind, Penelope A. Lind, Ian B. Hickie, Enda M. Byrne, Sarah E. Medland, Nicholas G. Martin, Stuart MacGregor, Xianjun Dong, Sarah J. Lewis, Mathias Seviiri, Jiao Wang, Miguel E. Rentería · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41588-026-02881-8)
+
+**Abstract (EN)**: Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02881-8 Genome-wide analyses in populations of European ancestry identify 147 independent loci associated with obstructive sleep apnea and implicate pathways related to synaptic function and corticothalamic feedback loops.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### MeCP2-dependent genome–lamina reorganization precedes long gene activation during mouse corticogenesis
+**저자**: Pim M. J. Rullens, Sandra S. de Vries, Silke J. A. Lochs, Corina M. Markodimitraki, Keith M. Garner, Youri Adolfs, Nuno M. C. Martins, Micha Müller, Nikoleta Bourtouli, Hegias Mira-Bontenbal, Samy Kefalopoulou, Elisa Bugani, Ana M. M. Oliveira, Marvin E. Tanenbaum, Joost Gribnau, Onur Basak, Jop Kind · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41588-026-02817-2)
+
+**Abstract (EN)**: Nature Genetics, Published online: 09 December 2026; doi:10.1038/s41588-026-02817-2 The authors profile genome–lamina contacts and transcriptomes in single cells of the mouse embryonic cortex. Detachment of long neuronal genes from the lamina is regulated by MeCP2 and tends to precede transcriptional activation.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -66,17 +99,53 @@
 
 ## Nature Neuroscience
 
-### Principles for modeling neurodegenerative disease with human stem cells
-**저자**: Sergiu P. Pașca, Gabriel Balmus, Kathryn R. Bowles, David Klenerman, András Lakatos, Renzo Mancuso, Florian T. Merkle, Mootaz M. Salman, Bhuvaneish T. Selvaraj, Andrea Serio, Sally Temple, Chris Ugbode, Patrik Verstreken, Selina Wray, Siddharthan Chandran · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41593-026-02560-1)
+### Overnight circuit remodeling enables the onset of caregiving in juveniles
+**저자**: Bradley B. Jamieson, Maxwell X. Chen, Lina S. H. El Rasheed, Phoebe M. Claxton, Swang Liang, Patty Wai, Grace M. K. Chattey, Maria Voronkov, Emma Davis, J. Mark Skehel, I. Lorena Arancibia-Cárcamo, Molly Strom, Johannes Kohl · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41593-026-02522-7)
 
-**Abstract (EN)**: Nature Neuroscience, Published online: 08 December 2026; doi:10.1038/s41593-026-02560-1 Human stem cell-derived models offer unprecedented opportunities to investigate neurodegenerative diseases. Here we propose principles for aligning models with specific disease processes, distinguishing developmental state from disease phenotype and disease initiation from progression, and establishing their relevance to human disease through reproducibility, rigorous benchmarking and validation.
+**Abstract (EN)**: Nature Neuroscience, Published online: 10 December 2026; doi:10.1038/s41593-026-02522-7 Jamieson et al. uncover a developmental process that turns young mice into caregivers almost overnight. Microglia remodel parenting circuits, enabling pup care to emerge on postnatal day 15 in female and male mice without prior caregiving experience.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis
-**저자**: Koustav Pal, Giulia Tyzack, Marija Petrić Howe, Nereida Abad-Yang, Marco Di Antonio, Ammar Al-Chalabi, Rickie Patani · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41593-026-02524-5)
+### The maternal brain after injury
+**저자**: Anya S. Mirmajlesi, Katherine R. Giordano, Carina Heller, Brian Szekely, Brian S. Im, Justin S. Brandt, Magdalena Janecka, Jonathan Lifshitz, Hector Arciniega · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41593-026-02558-9)
 
-**Abstract (EN)**: Nature Neuroscience, Published online: 08 December 2026; doi:10.1038/s41593-026-02524-5 Pal et al. show that RNA from repeat-containing introns predicts ALS progression in blood and plasma, complementing established biomarkers and linking altered RNA regulation to disease.
+**Abstract (EN)**: Nature Neuroscience, Published online: 09 December 2026; doi:10.1038/s41593-026-02558-9 Pregnancy is a period of profound neurobiological change, yet little is known about how these adaptations interact with traumatic brain injury. Here, we examine the biological and clinical challenges of traumatic brain injury during pregnancy and propose an interdisciplinary framework to advance our understanding of its consequences for maternal neurological health and recovery.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings
+**저자**: Shenqin Yao, Hannah Choi, Eric M. Li, Nicholas A. Lusk, Michael J. Taormina, Lydia Ng, Lydia Potekhina, Shea Ransford, Nadezhda I. Dotson, Nhan-Kiet Ngo, Emily Gelfand, Jackie Swapp, Benjamin Ouellette, Chelsea Nayan, Josh Wilkes, Conor Grasso, Tye Johnson, Kat North, Lucas Suarez, Amanda Gary, Augustin Ruiz, Christina Alice Pom, Krissy Brouner, Tom Egdorf, Medea McGraw, Tamara Casper, Jeff Goldy, Amy Torkelson, Michael Tieu, Lyudmila Shulga, Elizabeth Liang, Melissa Reding, Kara Ronellenfitch, Staci A. Sorensen, Ali Williford, Michael Kunst, Cindy T. J. van Velthoven, Zizhen Yao, Nick Dee, Kimberly A. Smith, Susan M. Sunkin, Luke Esposito, Peter A. Groblewski, Jack Waters, Lauren Kruse, Bosiljka Tasic, Quanxin Wang, Stefan Mihalas, Hongkui Zeng · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41593-026-02525-4)
+
+**Abstract (EN)**: Nature Neuroscience, Published online: 09 December 2026; doi:10.1038/s41593-026-02525-4 This study maps brain-wide inputs to the mouse cortico–thalamic–basal ganglia network, revealing five parallel cortical, thalamic and striatal modules and the neuron types that underlie these connections.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Nature Machine Intelligence
+
+### Lessons in foundation models
+**게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s42256-026-01358-x)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 09 December 2026; doi:10.1038/s42256-026-01358-x From atomistic modelling to omics and other data-rich sciences, foundation models are redefining what can be learned from scientific data. Authors of two recent articles, examine what the approach could mean for their respective fields, materials science and ecology.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Six open questions in machine-learned interatomic potential foundation models
+**저자**: Isabel Creed, Tim Rein, Ingvars Vitenburgs, Wojciech G. Stark, Viktor Ellingsson, Ahmed Y. Ismail, Guangyu Liu, Yuchen Lou, Bradley A. A. Martin, Cyprien Bone, Matthew A. H. Walker, Mueen Taj, Shirui Wang, Kelvin Wong, Ruiqi Wu, Prakriti Kayastha, Bingqing Cheng, Aditi Krishnapriyan, Michele Ceriotti, Marcel F. Langer, Jarvist Moore Frost, Alex M. Ganose, Venkat Kapil, Keith T. Butler · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s42256-026-01324-7)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 09 December 2026; doi:10.1038/s42256-026-01324-7 This Review examines the rise of foundation models for machine-learned interatomic potentials, proposes a working definition for the field, and outlines the key challenges that will shape their future development and application.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Nature Computational Science
+
+### Can interacting AI agents reproduce human behavior?
+**저자**: Ali Akhavan, Hazhir Rahmandad · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s43588-026-01081-y)
+
+**Abstract (EN)**: Nature Computational Science, Published online: 10 December 2026; doi:10.1038/s43588-026-01081-y A classic supply chain game shows that language model agents often produce exaggerated ordering swings, while guidance based on human decision heuristics brings their behavior closer to a human-calibrated benchmark.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -84,10 +153,113 @@
 
 ## Nature Methods
 
-### Mapping cell membranes by connecting electron microscopy data and simulations
-**게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41592-026-03286-5)
+### Toward plant single-cell metabolomics atlases
+**저자**: Christopher R. Anderton, Shijuan Yan, Asaph Aharoni, Amir Ahkami, Mustafa Bulut, Jazz Dickinson, Sibongile Mafu, Gaurav Moghe, Toshihiro Obata, Aleksandra Skirycz, Nanna Bjarnholt, Alisdair R. Fernie · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41592-026-03405-2)
 
-**Abstract (EN)**: Nature Methods, Published online: 08 December 2026; doi:10.1038/s41592-026-03286-5 Helfrich Monte Carlo flexible fitting is a method that integrates three-dimensional electron microscopy data into simulations of the physical and structural properties of a cell membrane. It enables simulations of shapes observed in nature, composed of millions of lipids, with proteins at experimentally determined positions.
+**Abstract (EN)**: Nature Methods, Published online: 10 December 2026; doi:10.1038/s41592-026-03405-2 This Perspective surveys tools for single-cell metabolomics, proposes quality checks that such experiments should incorporate and outlines directions for future development in the field.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### When nothing really matters
+**저자**: Helena Klara Jambor, Joachim Goedhart · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41592-026-03419-w)
+
+**Abstract (EN)**: Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03419-w Zero can be the most important result in a biological experiment, yet a bar with no height or a bubble with no area disappears. How can we make such measurements visible in a data visualization?
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation
+**저자**: Hamza Bakhtiar, Harvey South, Erika Heninger, Adeline Ding, Nikolett Lupsa, Xavier T. Hazelberg, Shannon R. Reese, Tracy J. Berg, Talha Sultan, Matthew L. Bootsma, Kyle T. Helzer, Matthew Chrostek, S. Carson Callahan, Kosj Yamoah, Haolong Li, Lisa Chesner, Gabriel Eades, David A. Quigley, Marina N. Sharifi, David F. Jarrard, David Kosoff, Joshua M. Lang, Shuang G. Zhao · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41592-026-03417-y)
+
+**Abstract (EN)**: Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03417-y AdaptFM: an interactive framework for empirical evaluation and fine-tuning of foundation and deep learning models for 3D biological image segmentation
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Neural spectral prediction for structure annotation with tandem mass spectrometry
+**저자**: Runzhong Wang, Mrunali Manjrekar, Babak Mahjour, Julian Avila-Pacheco, Joules Provenzano, Erin E. Reynolds, Magdalena Lederbauer, Eivgeni Mashin, Samuel Goldman, Mingxun Wang, Jing-Ke Weng, Desirée L. Plata, Clary B. Clish, Connor W. Coley · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41592-026-03376-4)
+
+**Abstract (EN)**: Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03376-4 ICEBERG is a deep learning tool that predicts how small molecules fragment, enabling rapid structural annotation from tandem mass spectra. Applied to clinical studies, synthetic reactions and more, it accelerates the discovery of unknown molecules.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Embodied intelligence enables agentic automation in microscopy
+**저자**: Gang Huang, Zhengyang Zhang, Songlin Zhuang, Xinghu Yu, Yang Wu, Zhan Li, Zhitai Liu, Zhihui Lu, Mingsi Tong, Li Zhang, Huijun Gao · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41592-026-03312-6)
+
+**Abstract (EN)**: Nature Methods, Published online: 09 December 2026; doi:10.1038/s41592-026-03312-6 The embodied intelligence microscope system is a smart microscopy platform that can handle a range of samples and experiments, including microscale manipulation of samples and adaptive adjustment of hardware settings.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Cell Genomics
+
+### What scale should we use to discover and understand biology?
+**저자**: Leah C. Kottyan · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00317-4?rss=yes)
+
+**Abstract (EN)**: The scale on which we analyze a trait shapes the biological questions we ask and the answers we obtain. Constantino and colleagues demonstrate how phenotype scale affects genetic interaction tests, association discovery, and polygenic prediction, prompting renewed attention to how analytical choices are important choices that inform biological interpretation.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Induction toward extraembryonic lineages produces rapid cancer-like, Polycomb-dependent changes in DNA methylation
+**저자**: Ishtiaque Hossain, William A. Pastor · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00316-2?rss=yes)
+
+**Abstract (EN)**: Cancer cells frequently acquire a methylome resembling that of extraembryonic tissue. Haggerty and colleagues describe how an introduction of a single extraembryonic transcription factor in mouse embryonic stem cells shifts a canonical bimodal methylome to a cancer-like methylome. They further demonstrate correspondence between this change and global redistribution of H3K27 methylation.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Toward realistic metagenome simulation at terabase scale
+**저자**: Hoon Je Seong · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00314-9?rss=yes)
+
+**Abstract (EN)**: Benchmarking metagenomic tools remains challenging because the true composition of natural microbial communities is rarely known. Bushnell et al. introduce RandomReadsMG, a simulator that generates realistic, terabase-scale synthetic metagenomic datasets, and demonstrate its utility for experimental design and systematic benchmarking, particularly for pathogen detection and genome recovery.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Turning spatial omics networks into patient-level predictions
+**저자**: Francesco Monticolo, Jian Shu · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00315-0?rss=yes)
+
+**Abstract (EN)**: Spatial omics identifies molecular patterns within intact tissues, but translating these patterns into patient-level, clinical predictions remains difficult. Liu et al. introduce Spatial Predictive Integration Network (SPIN), which resolves each patient’s spatial gene or protein network into subnetworks for modeling clinical outcomes such as dementia and breast cancer.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Nature Human Behaviour
+
+### Training activists in nonviolent action reduced state violence in Sudan
+**저자**: Consuelo Amat, Jonathan Pinckney, Jawhratelkmal Kanu · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41562-026-02633-y)
+
+**Abstract (EN)**: Nature Human Behaviour, Published online: 10 December 2026; doi:10.1038/s41562-026-02633-y In this study, Amat et al. show that training activists in nonviolent action can reduce state violence in Sudan, while effects on individual attitudes, efficacy and non-state violence are mixed.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Neuron
+
+### Digital brains in the AI era
+**저자**: Kenji Doya, Viktor Jirsa, Franco Pestilli, Saori C. Tanaka, Carlos E. Gutierrez · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/neuron/fulltext/S0896-6273(26)00892-5?rss=yes)
+
+**Abstract (EN)**: While neuroscience provided the basis for artificial intelligence (AI), recent advances in AI, including large language models (LLMs), are transforming how science is done. This NeuroView explores how AI can help build “digital brains,” why interoperability matters, and how digital brains can accelerate neuroscience and inform next-generation AI.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Virtual groups, real mechanisms: Artificial agents for social neuroscience
+**저자**: Evan S. Schaffer, Herbert Zheng Wu, Ross P. Kempner, Ryan P. Badman, Guillaume Dumas, Ishmail Abdus-Saboor, Kanaka Rajan · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/neuron/fulltext/S0896-6273(26)00890-1?rss=yes)
+
+**Abstract (EN)**: As recordings scale to more neurons and more interacting animals, causal pathways remain hidden. Data-constrained artificial agent groups offer a virtual laboratory to perturb them, compare pairwise and higher-order explanations, and generate falsifiable predictions.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Andreas S. Tolias
+**저자**: Andreas S. Tolias · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/neuron/fulltext/S0896-6273(26)00891-3?rss=yes)
+
+**Abstract (EN)**: In this interview with Neuron, Andreas S. Tolias draws on MICrONS and the Enigma Project to explain how digital twins, built with AI and tested experimentally, can reveal how the brain computes. He outlines his vision for “a less artificial intelligence,” where that understanding makes AI more efficient, more robust, and safer.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Inside-out intelligence: Nested brain computation and the next generation of AI
+**저자**: György Buzsáki · **게재일**: 2026-12-09 · [원문 링크](https://www.cell.com/neuron/fulltext/S0896-6273(26)00883-4?rss=yes)
+
+**Abstract (EN)**: Brains and AI learn, remember, predict, and adapt but differ in organization and mechanisms. We contrast outside-in AI with an inside-out framework emphasizing dynamics, closed-loop action, and memory processes for learning and adaptation, while AI helps test theories of neural computation.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -95,24 +267,10 @@
 
 ## Molecular Psychiatry
 
-### Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health
-**저자**: Marco Galimberti, Priya Gupta, Joseph D. Deak, Cecilia Dao, Uri Bright, Rachana Nitin, Sarah Beck, Hang Zhou, Kelly M. Harrington, Peter J. Na, John H. Krystal, Anya Topiwala, Lea K. Davis, J. Michael Gaziano, Murray B. Stein, Daniel F. Levey, Joel Gelernter · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41380-026-03942-4)
+### Correction: Mitochondrial complex IV disruption is a detrimental pathology conferring susceptibility to Alzheimer’s disease
+**저자**: Jing Tian, Kun Jia, Yanting Chen, Tienju Wang, Lan Guo, Russell H. Swerdlow, Heng Du · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41380-026-04004-5)
 
-**Abstract (EN)**: Molecular Psychiatry, Published online: 08 December 2026; doi:10.1038/s41380-026-03942-4 Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### CCL2/CCR2-mediated monocyte-macrophage recruitment drives methamphetamine-induced depressive-like behaviors in male mice under elevated ambient temperature
-**저자**: Congcong Hou, Rongji Hui, Wenjing Zhang, Xiang Li, Boyang Wen, Chenyan Kuang, Menghan Ji, Feng Yu, Linchuan Liao, Xia Wang, Haitao Shen, Bin Cong, Di Wen, Chunling Ma · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41380-026-03979-5)
-
-**Abstract (EN)**: Molecular Psychiatry, Published online: 08 December 2026; doi:10.1038/s41380-026-03979-5 CCL2/CCR2-mediated monocyte-macrophage recruitment drives methamphetamine-induced depressive-like behaviors in male mice under elevated ambient temperature
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Mapping peripheral inflammation to brain structure and function in depression: a systematic review of MRI evidence
-**저자**: Ting Li, Beisheng Yang, Graham J. Kemp, Fei Li, Qiyong Gong · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41380-026-03981-x)
-
-**Abstract (EN)**: Molecular Psychiatry, Published online: 08 December 2026; doi:10.1038/s41380-026-03981-x Mapping peripheral inflammation to brain structure and function in depression: a systematic review of MRI evidence
+**Abstract (EN)**: Molecular Psychiatry, Published online: 10 December 2026; doi:10.1038/s41380-026-04004-5 Correction: Mitochondrial complex IV disruption is a detrimental pathology conferring susceptibility to Alzheimer’s disease
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -121,37 +279,37 @@
 ## Biological Psychiatry
 
 ### Guide for Authors
-**게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01670-7/fulltext?rss=yes)
+**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01696-3/fulltext?rss=yes)
 
 **Abstract (EN)**: Biological Psychiatry, founded in 1969, is an official journal of the Society of Biological Psychiatry and the first in the Biological Psychiatry family of journals. Companion titles include Biological Psychiatry: Cognitive Neuroscience and Neuroimaging and Biological Psychiatry: Global Open Science. The Society’s purpose is to promote excellence in scientific research and education in fields that investigate the nature, causes, mechanisms, and treatments of disorders of thought, emotion, and behavior.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Table of Contents
-**게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01669-0/fulltext?rss=yes)
+**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01695-1/fulltext?rss=yes)
 
 **Abstract (EN)**: (초록이 제공되지 않았습니다.)
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Subscribers Page
-**게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01668-9/fulltext?rss=yes)
+**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01694-X/fulltext?rss=yes)
 
 **Abstract (EN)**: (초록이 제공되지 않았습니다.)
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Editorial Board Page
-**게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01667-7/fulltext?rss=yes)
+**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01693-8/fulltext?rss=yes)
 
 **Abstract (EN)**: (초록이 제공되지 않았습니다.)
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### In This Issue
-**게재일**: 2027-01-01 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01622-7/fulltext?rss=yes)
+**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01656-2/fulltext?rss=yes)
 
-**Abstract (EN)**: Volume 101, Number 1, January 1, 2027
+**Abstract (EN)**: Volume 101, Number 2, January 15, 2027
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -159,44 +317,51 @@
 
 ## Nature Communications
 
-### DYRK1A lactylation-driven feedback loop promotes chemotherapy resistance in esophageal cancer
-**저자**: Simin Zhao, Xiangyu Wang, Chengjuan Zhang, Haibo Sun, Yanzhi Mi, Zhuo Pan, Ting Wang, Feifei Liu, Zihan Zhang, Rui Wang, Xiaodan Shi, Yueming He, Qingxin Xia, Kangdong Liu, Zigang Dong · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41467-026-80156-w)
+### Dynamic resource allocation orchestrates physical simulation in the human brain
+**저자**: Ling Long, Qiyue Wang, Qianli Yang, Le Chang · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41467-026-79835-5)
 
-**Abstract (EN)**: Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80156-w Metabolic changes can enable esophageal tumors to resist neoadjuvant chemotherapy. Here, the authors show that lactylation of the kinase DYRK1A promotes glycolysis and treatment resistance, while targeting this pathway improve therapeutic response in mouse models and help predict patient outcomes.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Electrochemical switching of infrared radiative rectification for dynamic unidirectional thermoregulation films
-**저자**: Qingchao Fan, Zhuwang Shao, Zaiyuan Zhang, Yongqiang Guo, Bingwei Bao, Xilu Wu, Yingying Hao, Yaogang Li, Qinghong Zhang, Chengyi Hou, Kerui Li, Hongzhi Wang · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41467-026-80250-z)
-
-**Abstract (EN)**: Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80250-z The authors develop films that use electrochemical switching to control infrared radiative rectification. The films enable dynamic unidirectional thermoregulation by changing the preferred direction of radiative heat transfer.
+**Abstract (EN)**: Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79835-5 The study reveals how the brain predicts physical events by simulating object dynamics, combining real-time tracking with early prediction to efficiently allocate cognitive resources.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Dimeric arsenic-sulfur prodrug nanoassemblies maximize stability and antitumor activity
-**저자**: Mengyu Liu, Xinyu Cui, Hao Zhang, Mengze Gao, Mengyuan Duan, Jingzhe Sheng, Jiang Yu, Shengyao Xu, Yingjie Zhao, Chengde Jiang, Yiming Lu, Lianwen Qi, Zhonggui He, Bingjun Sun, Qikun Jiang, Tian Liu, Jin Sun · **게재일**: 2026-12-09 · [원문 링크](https://www.nature.com/articles/s41467-026-80196-2)
+### Accelerated investigation of complex reaction cascades via programmable aerosol chemistry coupled to online mass spectrometry
+**저자**: Zehua Li, S. Hessam M. Mehr · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41467-026-80262-9)
 
-**Abstract (EN)**: Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80196-2 Tumour-targeted prodrug nanoassemblies often face trade-offs between stability, activation and therapeutic efficacy. Here, the authors show that arsenic-sulfur hybrid linkers enable redox-responsive nanoassemblies, with dimeric prodrugs outperforming monomeric and trimeric counterparts in vivo.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Mechanism of the hydrated-electron generation from organic chromophores in bulk and at the air-water interface
-**저자**: Hui Dong, Hongyang Wang, Ruisi Chang, Xiufang Song, Xinyu Song, Yuxiang Bu · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41467-026-80465-0)
-
-**Abstract (EN)**: Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80465-0 Hydrated electrons drive various chemical reactions, but how organic chromophores generate them remains unclear. This study reveals that coupled solute-solvent dynamics governs the delayed charge-transfer-to-solvent and hydrated-electron formation.
+**Abstract (EN)**: Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80262-9 The study of molecular self-assembly is complicated by the inability to interrogate intermediates in their native state, poor observability due to insoluble products, and reaction conditions incompatible with real-time monitoring. Here the authors present a programmable platform combining aerosol chemistry with online mass spectrometry that radically simplifies the observation of molecular self-assembly.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense
-**저자**: Li Tong, Jie Wang, Yunjin Ma, Chunying Wang, Yue Fu, Qi Li, Chengjiang Gao, Hui Song, Ying Qin, Chunyuan Zhao, Wei Zhao · **게재일**: 2026-12-08 · [원문 링크](https://www.nature.com/articles/s41467-026-79195-0)
+### Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries
+**저자**: Hongyu Zhang, Chaoqun Li, Shunlong Ju, Cairui Liu, Wenbin Wang, Panyu Gao, Yingtong Lv, Tengfei Zhang, Guanglin Xia, Xuebin Yu · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41467-026-80312-2)
 
-**Abstract (EN)**: Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79195-0 Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense
+**Abstract (EN)**: Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80312-2 Compositional constraints hinder Li transport in binary Li-rich alloy hosts. Here, the authors use heteroatom substitution to enhance the density and connectivity of lithiophilic sites, promoting two-Li cooperative migration in scalable electrodes for high-rate, high-energy lithium metal batteries.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Engineering charge extraction through two-dimensional overlayers in BiVO 4 photoanodes
+**저자**: Xin Ding, Rui Ma, Keng Chen, Hengjun Xie, Tongxin Tang, Wenhao Zou, Huashu Sun, Shuang Xiao, Shanqing Zhang, Teng-Xiang Huang, Kai-Hang Ye, Yang Cao, Shihe Yang · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41467-026-80053-2)
+
+**Abstract (EN)**: Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80053-2 The study shows that boron-doped C3N5 coatings with nitrogen vacancies improve charge transport in BiVO4 photoanodes, enabling 6.25 mA cm−2 photocurrent and 8.5% solar-to-hydrogen efficiency in bias-free water splitting.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### hnRNP H1-Mediated Recruitment of Influenza Virus mRNAs to the Nuclear Export Pathway
+**저자**: Dongqi Xie, Sadaf Aslam, Sudeshi M. Abedeera, Srinivasa Penumutchu, Merve Yilmaz, Tolga Cagatay, Yi Ren, Jerry W. Shay, Kristen W. Lynch, Yihu Xie, Lily Jun-shen Huang, Blanton S. Tolbert, Adolfo García-Sastre, Beatriz M. A. Fontoura · **게재일**: 2026-12-10 · [원문 링크](https://www.nature.com/articles/s41467-026-80060-3)
+
+**Abstract (EN)**: Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80060-3 Here, the authors show that host factor hnRNP H1 binds the splicing factor SF3B1 and mRNA export complex THO to mediate nuclear export of key influenza virus mRNAs. These mRNAs have hnRNP H1 binding sites accessible to hnRNP H1. This is critical for viral gene expression and replication.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ---
 
 ## Nucleic Acids Research
+
+### An m7G cap-free, closed-loop mini-mRNA platform enabled by 5′ conjugation and poly(A) tail modification
+**게재일**: 2026-12-10 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1329/9202526?rss=1)
+
+**Abstract (EN)**: Abstract Current manufacturing of messenger RNA (mRNA) relies on complex enzymatic processes and a 5′ m 7 G cap for efficient translation, limiting control over site-specific chemical modification. While effective for producing long protein-coding mRNAs, these workflows complicate the rapid, modular production of sequence-defined mRNAs for personalized cancer vaccines. Here, we report a fully chemically synthesized, minimal mRNA ( mini -mRNA) architecture (100–150 nucleotides) that achieves robust protein production without a conventional 5′ m 7 G cap. Using automated solid-phase synthesis, these mini -mRNAs incorporate a modified poly(A) tail and hydrophobic 5′ conjugates that both tune translation output and serve as a purification handle. Notably, these modified transcripts outperform conventional 5′ m 7 G capped mRNA controls across multiple human cell lines. Atomic force microscopy reveals that the top-performing mini -mRNAs spontaneously self-assemble into defined circular structures with increased cellular persistence, suggesting this structural conformation may drive robust translation output. Furthermore, these mini -mRNAs initiate translation through a distinct, cap-independent mechanism. They bypass the canonical translation factors eIF4E, eIF4G, and the specialized RNA helicase DDX3X, but still require the general RNA helicase eIF4A. Crucially, these mini -mRNAs mitigate innate immune activation, presenting an immunologically inert platform. Together, our findings establish a chemically programmable scaffold that eliminates enzymatic processing, offering a highly scalable strategy for manufacturing of individualized neoantigen libraries in precision cancer immunotherapy.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Twist-dependent elastic limits and unwinding of tightly bent DNA
 **게재일**: 2026-12-09 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1303/9202528?rss=1)
@@ -223,13 +388,6 @@
 **게재일**: 2026-12-09 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1332/9202523?rss=1)
 
 **Abstract (EN)**: Abstract The specificity of transcription orchestrated by nuclear receptors (NRs) is ultimately encoded in their DNA binding sites, particularly for orphan NRs. ERRα is a central regulator of energy metabolism, yet how distinct DNA elements dictate its diverse regulatory outputs remains unclear. Here, we identified a previously unrecognized overlapping-repeat response element (OR3) that drives significantly stronger ERRα-dependent transcription than canonical elements. Structural and biophysical analyses revealed that ERRα recognizes OR3 as a symmetric homodimer, stabilized by a unique “sandwiched” inter-domain packing. Rather than enhancing intrinsic DNA- or coactivator-binding affinity, OR3 remodels transcriptional complex architecture. Integrative analysis by CLMS and HDX-MS with an extended PGC1α-L3 fragment showed that OR3 binding allosterically restricts flanking-region dynamics of the PGC1α-L3 motif, thereby stabilizing coactivator engagement. This architecture biases OR3-driven transcription toward coactivator-dependent activation, enhancing transcriptional efficacy through a strengthened coactivator-dependent response. Genomically, OR3 sites bound by ERRα are enriched near genes critical for mitochondrial transport, and perturbing the OR3-specific interface fine-tunes expression of mitochondrial respiratory chain components. These findings establish cryptic DNA elements as potent allosteric regulators of NRs, wherein element sequence specificity is transduced into functional selectivity via complex-assembly dynamics, and provide a structural basis for developing therapeutics targeting element-specific allosteric interfaces of ERRα.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Live-cell imaging of cytosolic localization and fate of diverse RNA species
-**게재일**: 2026-12-08 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1340/9201578?rss=1)
-
-**Abstract (EN)**: Abstract Understanding intracellular trafficking of both therapeutic and native RNAs remains challenging due to limited imaging technologies that preserve RNA structure and function. Here, we introduce Endosomal escape Triggered Nucleic Acid (ETNA) imaging—a versatile method for visualizing fluorophore-labeled RNAs delivered by transfection as a discrete bolus into the cytosol. ETNA enables imaging across a broad range of RNA sizes, including small inhibitory RNAs (siRNAs), transfer RNA (tRNA) fragments, and messenger RNAs (mRNAs), uncovering dynamic features of intracellular RNA trafficking. We show that cytosolic siRNAs progressively accumulate intraluminal of multivesicular bodies (MVBs). Additionally, time-resolved imaging of both sense and antisense siRNA strands reveal distinct dynamics in their localization to AGO2 + compartments, which are spatially separated from MVBs. Furthermore, Förster resonance energy transfer (FRET)-microscopy reveals that MVB-enriched siRNAs are no longer double-stranded. By leveraging ETNA’s multiplexing capability, we simultaneously track co-delivered mRNAs and siRNAs to reveal distinct cytosolic diffusion patterns and RNA-induced silencing complex (RISC) engagement dynamics. Finally, we show that tRNA-derived RNA fragments also accumulate in MVBs; however, their subcellular localization is influenced by a single pseudouridine substitution. These findings establish ETNA as a powerful platform for studying intracellular sorting of diverse RNA species and correlate molecular RNA modifications with cell biological properties.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
