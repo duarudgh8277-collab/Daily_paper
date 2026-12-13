@@ -1,14 +1,11 @@
-# 📚 일일 논문 다이제스트 — 2026-12-12 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-13 (KST)
 
-**수집 저널 수**: 7개 · **논문 수**: 29편
+**수집 저널 수**: 4개 · **논문 수**: 16편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
-- [Nature](#nature) (5편)
-- [Nature Computational Science](#nature-computational-science) (3편)
-- [Nature Methods](#nature-methods) (4편)
-- [Molecular Psychiatry](#molecular-psychiatry) (2편)
+- [Nature](#nature) (1편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
 - [Nucleic Acids Research](#nucleic-acids-research) (5편)
@@ -19,109 +16,6 @@
 **저자**: Dan Garisto · **게재일**: 2026-12-12 · [원문 링크](https://www.nature.com/articles/d41586-026-04068-x)
 
 **Abstract (EN)**: Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
-**저자**: Jian Zhao, Peixuan Ji, Yaqi Li, Rui Li, Kaimin Zhang, Hao Tian, Kaicheng Yu, Boyue Bian, Luzhen Hao, Xue Xiao, Will Griffin, Noel Dudeck, Ramiro Moro, Lei Ma, Walt A. de Heer · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s41586-026-11528-x)
-
-**Abstract (EN)**: Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### How humpback whales beat the heat in tropical waters
-**게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/d41586-026-03995-z)
-
-**Abstract (EN)**: Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Briefing Chat: Live from the world’s biggest AI conference
-**저자**: Benjamin Thompson, Elizabeth Gibney · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/d41586-026-04071-2)
-
-**Abstract (EN)**: Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Surge in delayed grant renewals at NIH linked to political screening
-**저자**: Max Kozlov · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/d41586-026-04062-3)
-
-**Abstract (EN)**: Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
-
-## Nature Computational Science
-
-### Public data as civic infrastructure
-**저자**: Jonathan Gilmour · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s43588-026-01108-4)
-
-**Abstract (EN)**: Nature Computational Science, Published online: 11 December 2026; doi:10.1038/s43588-026-01108-4 Public data are essential civic infrastructure that can fail in three main ways: the data were never collected, the data were removed, or the data are inaccessible. Here, I discuss lessons from a career in crisis data response that may help us guide efforts to fill critical data gaps and anticipate future failures.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### A linear-scaling charge-aware foundation potential for atomistic simulations
-**저자**: Tsz Wai Ko, Runze Liu, Adesh Rohan Mishra, Zihan Yu, Ji Qi, Shyue Ping Ong · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s43588-026-01074-x)
-
-**Abstract (EN)**: Nature Computational Science, Published online: 11 December 2026; doi:10.1038/s43588-026-01074-x This study introduces a charge-aware foundation potential that scales linearly with system size, enabling accurate large-scale simulations of charge transfer, phase change and reactive solid-electrolyte interfaces.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model
-**저자**: Wenjie Du, Xiaohan Qin, Yixi Shen, Ledu Wang, Chuangwei Liu, Song Wang, Jun Jiang, Yang Wang · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s43588-026-01087-6)
-
-**Abstract (EN)**: Nature Computational Science, Published online: 11 December 2026; doi:10.1038/s43588-026-01087-6 SpecDiffMol, an AI framework that reconstructs 3D molecular structures directly from molecular formulae and multimodal spectra, is proposed to enable automated structure elucidation and dynamic conformational tracking
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
-
-## Nature Methods
-
-### PennPRS: a centralized cloud computing platform for efficient polygenic risk score training
-**저자**: Jin Jin, Bingxuan Li, Xiyao Wang, Xiaochen Yang, Yujue Li, Ruofan Wang, Chenglong Ye, Juan Shu, Zirui Fan, Fei Xue, Tian Ge, Marylyn D. Ritchie, Bogdan Pasaniuc, Genevieve Wojcik, Bingxin Zhao · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s41592-026-03330-4)
-
-**Abstract (EN)**: Nature Methods, Published online: 11 December 2026; doi:10.1038/s41592-026-03330-4 PennPRS serves as a cloud-based platform for scalable online polygenic risk score model training using summary statistics.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data
-**저자**: Xu Chen, Runze Li, Yuanyuan Zeng, Xuerui Yang · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s41592-026-03366-6)
-
-**Abstract (EN)**: Nature Methods, Published online: 11 December 2026; doi:10.1038/s41592-026-03366-6 SCRIN offers a computational framework for mapping RNA colocalization landscapes in specific cells and tissues from high-resolution spatial transcriptomics.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Prosit-PTM learns the unseen through data augmentation for PTM discovery
-**저자**: Wassim Gabriel, Daniel P. Zolg, Victor Giurcoiu, Omar Shouman, Polina Prokofeva, Florian Seefried, Florian P. Bayer, Ludwig Lautenbacher, Armin Soleymaniniya, Franziska Hackbarth, Karsten Schnatbaum, Johannes Zerweck, Tobias Knaute, Bernard Delanghe, Andreas Huhmer, Holger Wenschuh, Ulf Reimer, Christina Ludwig, Guillaume Médard, Bernhard Kuster, Mathias Wilhelm · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s41592-026-03392-4)
-
-**Abstract (EN)**: Nature Methods, Published online: 11 December 2026; doi:10.1038/s41592-026-03392-4 Prosit-PTM, trained on >977,000 synthetic peptides covering 22 post-translational modification (PTM)–residue combinations, uses chemically informed encoding and amino acid substitution augmentation to predict unseen PTMs, improving site localization, rescoring and identification.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells
-**저자**: Bin He, Shulang Lin, Rongxuan Li, Chang Liu, Lingjie Kong, Zhiwei Huang · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s41592-026-03388-0)
-
-**Abstract (EN)**: Nature Methods, Published online: 11 December 2026; doi:10.1038/s41592-026-03388-0 This study presents a multimodal label-free volumetric imaging approach for live cell-based samples, integrating chemical, metabolic and spatiotemporal dynamics data with deep learning-based image restoration, analysis and reconstruction.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
-
-## Molecular Psychiatry
-
-### “Admixed Brazilian centenarians may contribute to understanding the heritability of human lifespan and biological resilience”
-**저자**: JPLF Guilherme, MV Castro, MVR Silva, K. Nunes, M. Zatz · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s41380-026-04010-7)
-
-**Abstract (EN)**: Molecular Psychiatry, Published online: 11 December 2026; doi:10.1038/s41380-026-04010-7 “Admixed Brazilian centenarians may contribute to understanding the heritability of human lifespan and biological resilience”
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study
-**저자**: Frederieke A. J. Gigase, Milan Zarchev, Ryan L. Muetzel, Charlotte A. M. Cecil, Luz H. Ospina, Manon H. J. Hillegers, Rebecca Birnbaum, Lot D. de Witte, Veerle Bergink · **게재일**: 2026-12-11 · [원문 링크](https://www.nature.com/articles/s41380-026-03985-7)
-
-**Abstract (EN)**: Molecular Psychiatry, Published online: 11 December 2026; doi:10.1038/s41380-026-03985-7 Maternal infection and inflammation are not associated with childhood autistic traits in a large population-based cohort study
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -168,38 +62,38 @@
 
 ## Nature Communications
 
-### Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana
-**저자**: Isabel Manrique-Gil, Charlene Dambire, Susana Ubeda-Tomás, Gunjan Sharma, Mohamad Abbas, Cristina Sousa Correia, Andrea Bombana, Ranjan Swarup, Nicholas J. Mitchell, Neil J. Oldham, Michael J. Holdsworth · **게재일**: 2026-12-12 · [원문 링크](https://www.nature.com/articles/s41467-026-81062-x)
+### Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors
+**저자**: Byron S. K. Chan, Bingzi Dong, Majd George, Juwell Wu, Birol Ay, Daniel J. Brooks, Mary L. Bouxsein, Benjamin Z. Leder, Garyfallia Papaioannou, Karin Gustafsson, David T. Scadden, Takashi Nagasawa, Henry M. Kronenberg, Charles P. Lin, Marc N. Wein · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-79870-2)
 
-**Abstract (EN)**: Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-81062-x Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Confined homogenization strategy unlocks exceptional energy storage in lead-free multilayer capacitors
-**저자**: Jianhua Wu, Ke Xu, Tiantian Zhang, Ningning Sun, Ye Zhao, Jinhua Du, Yong Li, Pei Han, Liwen Zhang, Jiaqi Liu, Houbing Huang · **게재일**: 2026-12-12 · [원문 링크](https://www.nature.com/articles/s41467-026-80776-2)
-
-**Abstract (EN)**: Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80776-2 Future electronics need lead-free multilayer ceramic capacitors for high-density energy storage. Here, the authors show that a strategy called confined homogenization improves breakdown electric field and reduces energy loss, achieving an energy density of 20.38 J cm−3 and 84.74% efficiency.
+**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79870-2 Intermittent parathyroid hormone administration promotes bone formation from Ebf3-expressing osteoblast progenitors by coordinating changes in cell fate with osteoclast activity.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### A spatially organized dual-metal catalyst enables efficient and long-lived H 2 -driven enzymatic hydrogenation
-**저자**: Chaosheng Peng, Heyi Fan, Yifei Zhang · **게재일**: 2026-12-12 · [원문 링크](https://www.nature.com/articles/s41467-026-80267-4)
+### Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin
+**저자**: Lena Artner-Gent, Regina Jin, Dana Krauß, Karoline Strobl, Joana Séneca, Petra Pjevac, Bela Hausmann, Tatiana Chontorotzea, Jörg Klufa, Philipp Novoszel, Martin Holcmann, Ana Elena Aguilar González, Johanna Strobl, Georg Stary, Thomas Bauer, Maria Sibilia · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-80187-3)
 
-**Abstract (EN)**: Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-80267-4 Efficient NAD(P)H recycling is essential for diverse enzymatic reductive transformations, but conventional approaches often rely on costly sacrificial substrates, generate undesired byproducts, or are difficult to scale-up. Here, the authors report a rationally designed covalent organic framework catalyst spatially incorporating platinum nanoparticles and a rhodium complex that efficiently regenerate NAD(P)H under mild conditions using H2
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Structural insights into late-stage photosystem II assembly by Psb32
-**저자**: Stefan Bohn, Yat Kei Lo, Jan Lambertz, Gyana Prakash Mahapatra, Jakob Meier-Credo, Torben Fürtges, Pasqual Liauw, Raphael Gasper, Dennis Wiens, Julian D. Langer, Georg Hochberg, Eckhard Hofmann, Till Rudack, Marc M. Nowaczyk, Jan M. Schuller · **게재일**: 2026-12-12 · [원문 링크](https://www.nature.com/articles/s41467-026-79774-1)
-
-**Abstract (EN)**: Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79774-1 Photosystem II is essential for photosynthesis. Here the authors present two cryo-EM structures of late-stage PSII assembly intermediates from cyanobacteria, revealing how auxiliary proteins coordinate maturation of the oxygen-evolving complex in PSII.
+**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80187-3 “EGFR safeguards the upper hair follicle’s antimicrobial barrier by controlling beta-defensins and Sprr proteins. Loss of EGFR disrupts microbial homeostasis, drives staphylococcal dysbiosis and folliculitis, mirroring EGFR inhibitor toxicity.”
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### GigaHeart: a cardiac-specific CT foundation model for heart sizing
-**저자**: Hanwen Xu, Addie Woicik, Sanaz Asadian, Junbo Shen, Zhengyan Zhang, Ali Nabipoor, J. Peter Musi, Jeffrey Keenan, Maziar Khorsandi, Bassel Al-Alao, Ioannis Dimarakis, Hamid Chalian, Yiing Lin, Daniel Fishbein, Jay Pal, Sheng Wang, Shin Lin · **게재일**: 2026-12-12 · [원문 링크](https://www.nature.com/articles/s41467-026-79583-6)
+### A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity
+**저자**: Hiromu Kakizawa, Hiroaki Itoh, Naoki Kishimoto, Tae Yasutake, Kotaro Biwa, Shogo Misumi, Masayuki Inoue · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-80222-3)
 
-**Abstract (EN)**: Nature Communications, Published online: 12 December 2026; doi:10.1038/s41467-026-79583-6 Researchers developed a chest CT foundation model called Gigaheart, which achieves the best performance on multiple classification tasks and finetuned it for heart transplant size matching.
+**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80222-3 The authors developed a synthetic platform that enables rapid generation of tigilanol tiglate analogues through selective modification of its two acyl groups, producing a library of 100 compounds. Structure-activity relationship studies identified analogues with up to 9-fold higher anticancer activity and 6-fold greater HIV latency-reversing activity, highlighting the potential of this approach for terpenoid drug development.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Gapless telomere-to-telomere genome of allopolyploid Abelmoschus esculentus provides insights into its origin, evolution, and divergence
+**저자**: Tianyu Pan, Weixia Liu, Shangkun Jin, Xinxue Li, Dan Zhu, Wenjie Ding, Xin Shen, Zesheng Rui, Lu He, Qi Mou, Yan Hu, Zhiyuan Zhang, Ziji Liu, Tianzhen Zhang · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-80771-7)
+
+**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80771-7 Okra (Abelmoschus esculentus) is an important vegetable crop in the Malvaceae family. Here, the authors assemble T2T genome of the cultivar Rekui 52 and resequence 267 accessions to reveal origin, evolution and divergence of allopolyploid okra.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Kerr soliton generation in ultra-compact photonic devices
+**저자**: Garrett J. Beals, Yun Zhao, Sai Kanth Dacha, James Eckstein, Karl McNulty, Michal Lipson, Alexander L. Gaeta · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-78956-1)
+
+**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-78956-1 Thermal instabilities are a major hurdle to deployable integrated nonlinear photonics. A technique is demonstrated to deterministically generate, stabilize, and control Kerr solitons in microresonators in the presence of strong thermal nonlinearities.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
