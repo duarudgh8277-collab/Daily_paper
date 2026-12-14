@@ -1,27 +1,128 @@
-# 📚 일일 논문 다이제스트 — 2026-12-13 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-14 (KST)
 
-**수집 저널 수**: 4개 · **논문 수**: 16편
+**수집 저널 수**: 8개 · **논문 수**: 21편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
-- [Nature](#nature) (1편)
+- [Nature](#nature) (2편)
+- [Nature Genetics](#nature-genetics) (2편)
+- [Nature Neuroscience](#nature-neuroscience) (2편)
+- [Nature Machine Intelligence](#nature-machine-intelligence) (2편)
+- [Nature Methods](#nature-methods) (2편)
+- [Molecular Psychiatry](#molecular-psychiatry) (1편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
-- [Nucleic Acids Research](#nucleic-acids-research) (5편)
 
 ## Nature
 
-### US lawmakers block controversial White House science overhaul
-**저자**: Dan Garisto · **게재일**: 2026-12-12 · [원문 링크](https://www.nature.com/articles/d41586-026-04068-x)
+### How the G20 can support disaster resilience
+**저자**: Hussam Mahmoud · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/d41586-026-04039-2)
 
-**Abstract (EN)**: Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.
+**Abstract (EN)**: Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04039-2 Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Beyond Marie Skłodowska-Curie: women in science need more than one role model
+**저자**: Olivier Pourret, Elodie Pourret · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/d41586-026-03458-5)
+
+**Abstract (EN)**: Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Nature Genetics
+
+### The evolution of gene regulatory programs controlling gonadal development in primates
+**저자**: Nils Trost, Amir Fallahshahroudi, Ioannis Sarropoulos, Noe Mbengue, Céline Schneider, Julia Schmidt, Eva Wolff, Charis Drummer, Robert Frömel, Steven Lisgo, Florent Murat, Mari Sepp, Margarida Cardoso-Moreira, Rüdiger Behr, Henrik Kaessmann · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41588-026-02866-7)
+
+**Abstract (EN)**: Nature Genetics, Published online: 14 December 2026; doi:10.1038/s41588-026-02866-7 Single-nucleus RNA and assay for transposase-accessible chromatin sequencing of female and male prenatal gonadogenesis in human and marmoset shed light on the evolutionary trajectory of these lineages.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### A multi-regional single-cell transcriptomic atlas of Parkinson’s disease
+**저자**: Tereza Clarence, Nicolas Y. Masse, Christian Porras, Xuan Cao, Prashant N M, Fotios Tsetsos, Sabina Berretta, Vahram Haroutunian, Regina Vontell, Jeffery M. Vance, David A. Davis, William K. Scott, Gabriel Hoffman, John F. Fullard, Donghoon Lee, Jaroslav Bendl, Panos Roussos · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41588-026-02834-1)
+
+**Abstract (EN)**: Nature Genetics, Published online: 14 December 2026; doi:10.1038/s41588-026-02834-1 This study presents a single-nucleus gene expression atlas of five brain regions from 97 donors with Parkinson’s disease, comprising more than 2 million nuclei and 62 cell subtypes. The authors identify cell-type-specific changes in pathways involved in protein quality control, cellular stress, DNA repair and autophagy.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Nature Neuroscience
+
+### A collective reality check on psilocybin’s persistent effects
+**저자**: Serena Wu, Rosemary C. Bagot · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41593-026-02559-8)
+
+**Abstract (EN)**: Nature Neuroscience, Published online: 14 December 2026; doi:10.1038/s41593-026-02559-8 Interest in psychedelic therapies is exploding, but is the enthusiasm outpacing the evidence? In an ambitious multisite study, the Psychedelic Bay Area Animal Neuroscience Consortium put the effects of psilocybin on mouse behavior to the test. Their findings challenge assumptions about its persistent effects and offer a sobering reminder of the difficulties in distinguishing subtle yet genuine effects from spurious ones.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Coordination of spike timing among the neurons of the cerebellum
+**저자**: Mohammad Amin Fakharian, Elijah A. Taeckens, Alexander N. Vasserman, Alden M. Shoup, Reza Shadmehr · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41593-026-02521-8)
+
+**Abstract (EN)**: Nature Neuroscience, Published online: 14 December 2026; doi:10.1038/s41593-026-02521-8 Electrical coupling coordinates the spike timing of inhibitory neurons, producing a pattern that promotes superposition rather than interference on the downstream neuron. This reduces spike timing variance in the target neuron.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Nature Machine Intelligence
+
+### User-aligned optimization of a compact particle accelerator
+**저자**: Christoph Eberle, Faran Irshad, Nils Weiße, Shingo Sato, Kai Huang, Zhan Jin, Tomonao Hosokai, Masaki Kando, Andreas Döpp · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s42256-026-01341-6)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 14 December 2026; doi:10.1038/s42256-026-01341-6 Eberle et al. introduce a Bayesian method that optimizes a particle accelerator by learning a user’s goals directly from feedback, outperforming hand-crafted objectives. The uncertainty-aware policy reduces reward hacking and enables safer, user-aligned automation.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Efficient task generalization and human-like face perception in models that learn to discriminate face geometry
+**저자**: Seojin Lee, Zhuofan Ying, Ahana Dey, You-Nah Jeon, Elias B. Issa · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s42256-026-01363-0)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 14 December 2026; doi:10.1038/s42256-026-01363-0 Lee et al. find that networks trained on millions of face photographs fail to recognize faces from 3D shape alone but can learn face geometry from the emotions of just four individuals, leading to task generalization and more human-like errors.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Nature Methods
+
+### HBMAP: Bayesian inference of neural circuits from barcoded projection mapping
+**저자**: Sara Wade, Edward Agboraw, Jinlu Liu, Huizi Zhang, Gülşen Sürmeli · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41592-026-03354-w)
+
+**Abstract (EN)**: Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03354-w HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Massively parallel analysis of coding mutations with CodonPrime
+**저자**: Xiaoyu Zhao, Isabella Panagiotou, Rachel Collier, Catalina Fogg, Katherine Licon, John J. Y. Lee, Dylan Fong, Christopher Churas, Jing Chen, Paulina Rios, Ondine Atwa, Samuel I. Gould, Ingoo Lee, Jiahao Gao, Francisco J. Sánchez-Rivera, Marcus R. Kelly, Trey Ideker · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41592-026-03364-8)
+
+**Abstract (EN)**: Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03364-8 CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+---
+
+## Molecular Psychiatry
+
+### O-GlcNAcylation at CDKL5 S476 promotes dendritic spine maturation via a phase-separated network
+**저자**: Cuiying Wu, Huihui Jiang, Huailin Wang, Peng Zhang, Hao Li, Zhe Zhao, Wei Shen, Zhihong Song, Jun Yang, Mengping Wei, Xiaotao Duan, Liping Chen, Haitao Wu · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41380-026-03956-y)
+
+**Abstract (EN)**: Molecular Psychiatry, Published online: 14 December 2026; doi:10.1038/s41380-026-03956-y O-GlcNAcylation at CDKL5 S476 promotes dendritic spine maturation via a phase-separated network
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ---
 
 ## Biological Psychiatry
+
+### Define, Assess, Read Out, Treat (DART): A Staged Framework for Precision Circuit Therapeutics in Psychiatry
+**저자**: Charles J. Lynch, Immanuel Elbau, Evan M. Gordon, Deanna Greene, Nico Dosenbach, Conor Liston, Josh Siegel · **게재일**: 2026-12-13 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01743-9/fulltext?rss=yes)
+
+**Abstract (EN)**: Locating brain circuits and measuring their function and connectivity within individuals provides a foundation for a more precise psychiatry. Translating individualized circuit mapping into treatment requires distinguishing four stages: where the relevant circuit is located within a person, whether variation in its function tracks that person's symptoms, whether a candidate intervention measurably engages it, and whether targeting it provides clinical benefit. These stages, Define, Assess, Read out, and Treat (DART), need not occur sequentially or within the same study.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Guide for Authors
 **게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01696-3/fulltext?rss=yes)
@@ -51,88 +152,42 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### In This Issue
-**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01656-2/fulltext?rss=yes)
-
-**Abstract (EN)**: Volume 101, Number 2, January 15, 2027
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Communications
 
-### Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors
-**저자**: Byron S. K. Chan, Bingzi Dong, Majd George, Juwell Wu, Birol Ay, Daniel J. Brooks, Mary L. Bouxsein, Benjamin Z. Leder, Garyfallia Papaioannou, Karin Gustafsson, David T. Scadden, Takashi Nagasawa, Henry M. Kronenberg, Charles P. Lin, Marc N. Wein · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-79870-2)
+### Adaptive and regenerative myelination engage distinct clonal oligodendrocyte generation routes in the developing zebrafish central nervous system
+**저자**: Laura J. Hoodless, Patricia Bispo, Elena MD Collins, Karl Baldacchino, Franziska Auer, Tim Czopka · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41467-026-79875-x)
 
-**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-79870-2 Intermittent parathyroid hormone administration promotes bone formation from Ebf3-expressing osteoblast progenitors by coordinating changes in cell fate with osteoclast activity.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin
-**저자**: Lena Artner-Gent, Regina Jin, Dana Krauß, Karoline Strobl, Joana Séneca, Petra Pjevac, Bela Hausmann, Tatiana Chontorotzea, Jörg Klufa, Philipp Novoszel, Martin Holcmann, Ana Elena Aguilar González, Johanna Strobl, Georg Stary, Thomas Bauer, Maria Sibilia · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-80187-3)
-
-**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80187-3 “EGFR safeguards the upper hair follicle’s antimicrobial barrier by controlling beta-defensins and Sprr proteins. Loss of EGFR disrupts microbial homeostasis, drives staphylococcal dysbiosis and folliculitis, mirroring EGFR inhibitor toxicity.”
+**Abstract (EN)**: Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-79875-x Whether remyelination recapitulates developmental myelination remains unclear. Here, the authors show that regenerative myelination engages an additional, proliferation-independent route of OPC recruitment that is absent under healthy conditions.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity
-**저자**: Hiromu Kakizawa, Hiroaki Itoh, Naoki Kishimoto, Tae Yasutake, Kotaro Biwa, Shogo Misumi, Masayuki Inoue · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-80222-3)
+### Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs
+**저자**: Ye Wang, Dong-Ying Zhou, Aziz Khan, Sheng-Fu Wang, Wei-Zhi Liu, Wan-Shan Shen, Zuo-Quan Jiang, Yun Chi, Pi-Tai Chou, Ya-Kun Wang, Liang-Sheng Liao · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41467-026-80665-8)
 
-**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80222-3 The authors developed a synthetic platform that enables rapid generation of tigilanol tiglate analogues through selective modification of its two acyl groups, producing a library of 100 compounds. Structure-activity relationship studies identified analogues with up to 9-fold higher anticancer activity and 6-fold greater HIV latency-reversing activity, highlighting the potential of this approach for terpenoid drug development.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Gapless telomere-to-telomere genome of allopolyploid Abelmoschus esculentus provides insights into its origin, evolution, and divergence
-**저자**: Tianyu Pan, Weixia Liu, Shangkun Jin, Xinxue Li, Dan Zhu, Wenjie Ding, Xin Shen, Zesheng Rui, Lu He, Qi Mou, Yan Hu, Zhiyuan Zhang, Ziji Liu, Tianzhen Zhang · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-80771-7)
-
-**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-80771-7 Okra (Abelmoschus esculentus) is an important vegetable crop in the Malvaceae family. Here, the authors assemble T2T genome of the cultivar Rekui 52 and resequence 267 accessions to reveal origin, evolution and divergence of allopolyploid okra.
+**Abstract (EN)**: Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80665-8 Near-infrared emitters are promising for imaging and communications, but hybrid tandem devices suffer from mismatched charge transport. Wang et al. engineered carrier transport and the charge-generation interface, achieving 35% peak external quantum efficiency.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Kerr soliton generation in ultra-compact photonic devices
-**저자**: Garrett J. Beals, Yun Zhao, Sai Kanth Dacha, James Eckstein, Karl McNulty, Michal Lipson, Alexander L. Gaeta · **게재일**: 2026-12-13 · [원문 링크](https://www.nature.com/articles/s41467-026-78956-1)
+### ERK governs the fundamental differences of muscle stem cell potency in axolotl limb and tail
+**저자**: Chao Yi, Xinxin Liu, Weimin Feng, Tongbo Yu, Liqun Wang, Li Song, Yan Hu, Kun Wang, Ji-Feng Fei · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41467-026-79854-2)
 
-**Abstract (EN)**: Nature Communications, Published online: 13 December 2026; doi:10.1038/s41467-026-78956-1 Thermal instabilities are a major hurdle to deployable integrated nonlinear photonics. A technique is demonstrated to deterministically generate, stabilize, and control Kerr solitons in microresonators in the presence of strong thermal nonlinearities.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
-
-## Nucleic Acids Research
-
-### DNA replication and recovery from replication stress are regulated by PARG catalytic activity and PARG–PCNA condensate formation
-**게재일**: 2026-12-12 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1355/9229751?rss=1)
-
-**Abstract (EN)**: Abstract Poly(ADP-ribosyl)ation (PARylation) is a post-translational protein modification implicated in all processes that take place on DNA: DNA replication, transcription, and DNA damage response. PARylation is dynamically regulated by the PAR-degrading enzyme PARG and perturbation of PARylation dynamics through PARG depletion or inhibition impairs replication fork speed and fork restart after replication stress. PARG strongly associates with the replication scaffolding protein proliferating cell nuclear antigen (PCNA) through a PCNA-interacting protein motif (PIP-box) within its disordered regulatory region. Here we show that PARG–PCNA interaction triggers condensate formation of PARG and PCNA in vitro . Individually, full length PARG and PCNA do not form condensates in vitro . When combined, they form highly dynamic condensates, which exhibit liquid-like properties as revealed by fluorescence recovery after photobleaching experiments. The PIP-box motif in PARG drives PARG–PCNA condensate formation, while the adjacent charged patch upstream of this motif regulates condensate size. DNA fibre assays show that both PARG–PCNA condensation and PARG catalytic activity promote replication fork progression, and that PARG catalytic activity is additionally required for recovery from prolonged hydroxyurea-induced replication stress. PAR accumulation increases condensate size in vitro and replication foci in cells. This study represents the first characterization of molecular features that could drive clustering within replication factories through interactions between PCNA and PCNA-interacting proteins such as PARG.
+**Abstract (EN)**: Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-79854-2 This study shows that sustained ERK activity directs muscle stem cells toward a connective tissue lineage, thereby explaining the intrinsic variation that underlies their differential behavior during tail versus limb regeneration in axolotls.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Increased competition for eIF4 factors or 40S ribosomal subunits disfavors translation preinitiation complex assembly on poorly translated mRNAs with high G/A nucleotide ratios in 5′ leaders
-**게재일**: 2026-12-12 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1305/9229750?rss=1)
+### Local order preservation in speckle evolution of moving objects
+**저자**: Mingzhu She, Ben Wang, Zhao Wang, Jintao Wen, Rui Ma, Lianwei Chen, Yinghui Guo, Weili Zhang · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41467-026-79993-6)
 
-**Abstract (EN)**: Abstract The ribosome concentration model (RCM) posits that deprivation of ribosomal subunits reprograms translation to favor mRNAs with high initiation rates. We tested the RCM using the yeast reconstituted initiation system by measuring preinitiation complex (PIC) assembly on all native mRNAs in parallel (Rec-Seq) at different 40S subunit concentrations. We found broad agreement with the RCM, as mRNAs showing the largest decreases in PIC assembly on reducing [40S] tend to be the least efficient at the lowest [40S]/[mRNA] ratio tested and to display low translational efficiencies (TEs) in wild-type yeast. Conclusions in line with the RCM also emerged from Rec-Seq conducted in the absence of mRNA-recruitment factors eIF4E–eIF4G or eIF4B, and by ribosome profiling analysis of a tif3Δ mutant lacking eIF4B, wherein mRNAs least efficient in PIC assembly or translation in the absence of factor tend to show the greatest impairment when factor is withdrawn and to exhibit low TEs in yeast. Remarkably, occurrence of G nucleotides in 5′UTRs is associated with low PIC assembly and TE in vivo and with heightened sensitivity to limiting 40S and initiation factors. We propose that G residues impede processive ribosomal scanning in a manner mitigated by eIF4 factors and high rates of PIC recruitment.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Maintenance of an episomal viral genome through imperfect replication and segregation mechanisms
-**게재일**: 2026-12-12 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1219/9229749?rss=1)
-
-**Abstract (EN)**: Abstract Kaposi’s sarcoma herpesvirus (KSHV) persists in latently infected cells as a multicopy, extrachromosomal episome. Episome replication is facilitated by the viral protein “latency-associated nuclear antigen” (LANA), which also tethers KSHV terminal repeat (TR) DNA to mitotic chromosomes so that episomes segregate to progeny nuclei. LANA concentrates at episomes, appearing microscopically as “dots.” Using GFP-LANA dots as episome indicators, here we investigate the efficiency of LANA-mediated KSHV replication and segregation. In fixed and live cells, we studied episomes containing eight TR elements or full-length KSHV. We developed an algorithm to extract episome counts from imperfectly resolved GFP-LANA dots and a mathematical model of replication and segregation with a statistical inference framework to infer viral dynamics. We found that nuclear partitioning was nonrandom and that KSHV replication and segregation efficiencies were ∼80%–90%. Simulations of persistence (also applicable to other episomal systems, including viral or extrachromosomal DNAs (ecDNAs)) showed that replication is the primary determinant of episome loss, while segregation influences copy number variance. Our projections preclude lifelong KSHV persistence without mechanisms such as cell-survival benefits to infection or periodic lytic replication. Lastly, we identify the minimal replication efficiency required to sustain growth of KSHV-dependent malignancies, offering insights into potential treatment strategies.
+**Abstract (EN)**: Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-79993-6 This study reveals that moving objects preserve local order in dynamic speckle patterns across complex scattering environments. Harnessing this effect enables accurate motion tracking and imaging around corners through diverse relay surfaces.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Genome-wide mapping of helicase-generated ssDNA reveals Hrq1 activity at RNA polymerase III-transcribed genes
-**게재일**: 2026-12-12 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1344/9229748?rss=1)
+### Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures
+**저자**: Fuying Wang, Lin Chen, Yueran Zhao, Haobo Zhang, Zhengyuan Zhang, Xiaotian Fang, Hongyu Liu, Wenhua Zhang, Qiuchen Zhao, Minliang Lai · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41467-026-80234-z)
 
-**Abstract (EN)**: Abstract DNA helicases perform numerous roles in eukaryotic cells, yet their sites of action in vivo remain difficult to define. Here, we describe a sequencing-based strategy to map helicase activity genome-wide via coupling to the single-stranded DNA-specific activation-induced cytidine deaminase (AID), generating strand-specific mutational footprints with near-nucleotide resolution. We generated the first genome-wide activity map for the Saccharomyces cerevisiae helicase Hrq1, a functional homolog of human RECQL4. Hrq1-dependent deaminations were highly enriched at RNA polymerase III (RNAPIII)-transcribed genes, where they occurred predominantly on the transcriptional template strand. This localization was reproducible using both overexpressed Hrq1-AID fusions and an inducible dimerization system that recruited AID to endogenously expressed Hrq1, and was markedly reduced by helicase-inactivating mutation, consistent with a requirement for active DNA unwinding. Hrq1 associated with nearly all tRNA genes, yet deletion or overexpression of Hrq1 did not alter pre-tRNA abundance or RNA polymerase III recycling during exponential growth. Application of the same approach to the PIF1-family helicase Rrm3 recovered its established enrichment at a subset of highly transcribed, head-on tRNA genes. Together, these findings establish AID-mediated mutational footprinting as an approach for mapping helicase activity and reveal an unexpected, widespread association of the RecQ4-family helicase Hrq1 with RNAPIII-transcribed genes.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Insights into the AAV packaging mechanism: CryoEM structure of the AAV2 Rep–capsid packaging complex
-**게재일**: 2026-12-12 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1363/9229747?rss=1)
-
-**Abstract (EN)**: Abstract Adeno-associated virus (AAV), the predominant vector for gene therapy of monogenic diseases, contains a single-stranded DNA genome within a 60-subunit icosahedral capsid. Empty capsids assemble in the nucleus, where AAV Rep proteins package the genome, likely through a channel at one of the five-fold symmetry axes. However, the molecular contacts, stoichiometry, and translocation mechanism of Rep–capsid interactions remain unclear. Using single-particle cryo-electron microscopy, we found that Rep proteins assemble within the five-fold capsid pore as pentameric or hexameric rings. Both ring types dock via their post-sensor1 β-hairpin2 motif (pos1βh2), which triggers folding of the capsid HI loop and extension of the pos1βh2 β-sheet. Only hexameric rings appear compatible with DNA translocation, as shown by the structure of the hexameric Rep–capsid complex with single-stranded DNA in the inner channel. Comparison of free and capsid-bound ssDNA complexes show that binding to the capsid induces conformational changes in the hexameric ring, optimizing it for DNA translocation. These findings suggest that Rep–capsid interactions may be conserved across parvoviruses, clarify the mechanism of AAV genome encapsidation, and may guide strategies to improve recombinant AAV packaging efficiency.
+**Abstract (EN)**: Nature Communications, Published online: 14 December 2026; doi:10.1038/s41467-026-80234-z The authors develop a synergistic vapor-solid anion exchange strategy for highly lattice-mismatched epitaxial core-shell perovskite heterostructures, revealing how lattice twist and octahedral tilting accommodate strain and enhance CsPbI3 stability.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
