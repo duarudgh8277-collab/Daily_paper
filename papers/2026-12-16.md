@@ -1,18 +1,18 @@
 # 📚 일일 논문 다이제스트 — 2026-12-16 (KST)
 
-**수집 저널 수**: 11개 · **논문 수**: 41편
+**수집 저널 수**: 11개 · **논문 수**: 39편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
 - [Nature](#nature) (5편)
-- [Nature Genetics](#nature-genetics) (4편)
-- [Nature Neuroscience](#nature-neuroscience) (3편)
-- [Nature Machine Intelligence](#nature-machine-intelligence) (2편)
+- [Nature Genetics](#nature-genetics) (2편)
+- [Nature Neuroscience](#nature-neuroscience) (1편)
+- [Nature Machine Intelligence](#nature-machine-intelligence) (4편)
 - [Nature Computational Science](#nature-computational-science) (4편)
-- [Nature Methods](#nature-methods) (5편)
+- [Nature Methods](#nature-methods) (4편)
 - [Nature Human Behaviour](#nature-human-behaviour) (2편)
-- [Molecular Psychiatry](#molecular-psychiatry) (1편)
+- [Molecular Psychiatry](#molecular-psychiatry) (2편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
 - [Nucleic Acids Research](#nucleic-acids-research) (5편)
@@ -72,20 +72,6 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### The evolution of gene regulatory programs controlling gonadal development in primates
-**저자**: Nils Trost, Amir Fallahshahroudi, Ioannis Sarropoulos, Noe Mbengue, Céline Schneider, Julia Schmidt, Eva Wolff, Charis Drummer, Robert Frömel, Steven Lisgo, Florent Murat, Mari Sepp, Margarida Cardoso-Moreira, Rüdiger Behr, Henrik Kaessmann · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41588-026-02866-7)
-
-**Abstract (EN)**: Nature Genetics, Published online: 14 December 2026; doi:10.1038/s41588-026-02866-7 Single-nucleus RNA and assay for transposase-accessible chromatin sequencing of female and male prenatal gonadogenesis in human and marmoset shed light on the evolutionary trajectory of these lineages.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### A multi-regional single-cell transcriptomic atlas of Parkinson’s disease
-**저자**: Tereza Clarence, Nicolas Y. Masse, Christian Porras, Xuan Cao, Prashant N M, Fotios Tsetsos, Sabina Berretta, Vahram Haroutunian, Regina Vontell, Jeffery M. Vance, David A. Davis, William K. Scott, Gabriel Hoffman, John F. Fullard, Donghoon Lee, Jaroslav Bendl, Panos Roussos · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41588-026-02834-1)
-
-**Abstract (EN)**: Nature Genetics, Published online: 14 December 2026; doi:10.1038/s41588-026-02834-1 This study presents a single-nucleus gene expression atlas of five brain regions from 97 donors with Parkinson’s disease, comprising more than 2 million nuclei and 62 cell subtypes. The authors identify cell-type-specific changes in pathways involved in protein quality control, cellular stress, DNA repair and autophagy.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Neuroscience
@@ -97,35 +83,35 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### A collective reality check on psilocybin’s persistent effects
-**저자**: Serena Wu, Rosemary C. Bagot · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41593-026-02559-8)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 14 December 2026; doi:10.1038/s41593-026-02559-8 Interest in psychedelic therapies is exploding, but is the enthusiasm outpacing the evidence? In an ambitious multisite study, the Psychedelic Bay Area Animal Neuroscience Consortium put the effects of psilocybin on mouse behavior to the test. Their findings challenge assumptions about its persistent effects and offer a sobering reminder of the difficulties in distinguishing subtle yet genuine effects from spurious ones.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Coordination of spike timing among the neurons of the cerebellum
-**저자**: Mohammad Amin Fakharian, Elijah A. Taeckens, Alexander N. Vasserman, Alden M. Shoup, Reza Shadmehr · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41593-026-02521-8)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 14 December 2026; doi:10.1038/s41593-026-02521-8 Electrical coupling coordinates the spike timing of inhibitory neurons, producing a pattern that promotes superposition rather than interference on the downstream neuron. This reduces spike timing variance in the target neuron.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Machine Intelligence
 
-### User-aligned optimization of a compact particle accelerator
-**저자**: Christoph Eberle, Faran Irshad, Nils Weiße, Shingo Sato, Kai Huang, Zhan Jin, Tomonao Hosokai, Masaki Kando, Andreas Döpp · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s42256-026-01341-6)
+### Methodological guidelines for reproducible empirical research with large language models as research subjects
+**저자**: Greta Ontrup, Meltem Aksoy, Giulia Barbareschi, Nils Köbis, Alexander Marx, Sven Mayer, Anna Neumann, Rebekah Overdorf, Jatinder Singh, Alfio Ventura, Muhammad Bilal Zafar, Markus Pauly · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s42256-026-01355-0)
 
-**Abstract (EN)**: Nature Machine Intelligence, Published online: 14 December 2026; doi:10.1038/s42256-026-01341-6 Eberle et al. introduce a Bayesian method that optimizes a particle accelerator by learning a user’s goals directly from feedback, outperforming hand-crafted objectives. The uncertainty-aware policy reduces reward hacking and enables safer, user-aligned automation.
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01355-0 Ontrup, Aksoy and colleagues propose methodological guidelines for LLMs-as-subjects research, adapting standards from the behavioural sciences and statistics to improve reproducibility and quality of inferences.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Efficient task generalization and human-like face perception in models that learn to discriminate face geometry
-**저자**: Seojin Lee, Zhuofan Ying, Ahana Dey, You-Nah Jeon, Elias B. Issa · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s42256-026-01363-0)
+### AeroACE achieves UAV control with temporal force-gated encoding and an expert dictionary network
+**저자**: Jundong Zhou, Jiachen Yuan, Wenxiang Shi, Zhaoyu Zeng, Chenqi Yan, Junhan He, Chengming Liu, Qinying Gu, Guang-Zhong Yang, Xinbing Wang, Nanyang Ye · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s42256-026-01348-z)
 
-**Abstract (EN)**: Nature Machine Intelligence, Published online: 14 December 2026; doi:10.1038/s42256-026-01363-0 Lee et al. find that networks trained on millions of face photographs fail to recognize faces from 3D shape alone but can learn face geometry from the emotions of just four individuals, leading to task generalization and more human-like errors.
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01348-z Zhou et al. present AeroACE, an unmanned aerial vehicle control method based on force-gated temporal encoding and a dictionary of training environments with the corresponding optimal network parameters.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Cumulative agentic skill creation through autonomous development and evolution
+**저자**: Xu Huang, Junwu Chen, Yuxing Fei, Zhuohan Li, Philippe Schwaller, Gerbrand Ceder · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s42256-026-01350-5)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01350-5 Huang et al. present CASCADE, a self-evolving multi-agent system for scientific research that builds and consolidates skills through continuous learning and self-reflection. The system outperforms Claude Code, Codex and OpenClaw on a materials science and chemistry benchmark.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Soft yet effective robots via holistic co-design
+**저자**: Maximilian Stölzle, Niccolò Pagliarani, Francesco Stella, Josie Hughes, Cecilia Laschi, Daniela Rus, Matteo Cianchetti, Cosimo Della Santina, Gioele Zardini · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s42256-026-01357-y)
+
+**Abstract (EN)**: Nature Machine Intelligence, Published online: 16 December 2026; doi:10.1038/s42256-026-01357-y In this Perspective, Stölzle et al. outline how soft robots can be designed for better performance through evaluation, prototyping and co-design.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -193,13 +179,6 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### HBMAP: Bayesian inference of neural circuits from barcoded projection mapping
-**저자**: Sara Wade, Edward Agboraw, Jinlu Liu, Huizi Zhang, Gülşen Sürmeli · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41592-026-03354-w)
-
-**Abstract (EN)**: Nature Methods, Published online: 14 December 2026; doi:10.1038/s41592-026-03354-w HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
 ---
 
 ## Nature Human Behaviour
@@ -222,10 +201,17 @@
 
 ## Molecular Psychiatry
 
-### O-GlcNAcylation at CDKL5 S476 promotes dendritic spine maturation via a phase-separated network
-**저자**: Cuiying Wu, Huihui Jiang, Huailin Wang, Peng Zhang, Hao Li, Zhe Zhao, Wei Shen, Zhihong Song, Jun Yang, Mengping Wei, Xiaotao Duan, Liping Chen, Haitao Wu · **게재일**: 2026-12-14 · [원문 링크](https://www.nature.com/articles/s41380-026-03956-y)
+### Prenatal stress induces depression-like behaviors through epigenetic repression of galanin type 2 receptor in the ventral hippocampus of offspring rats
+**저자**: Jiahao Chen, Hui Li, Siyi Zhao, Haochen Zhang, Weiyi Song, Bingxuan Huang, Xiaoxiao Li, Yunfei Bai, Yutao Yang, Yi Tang, Sheng Wang, Fang Yuan, Per Svenningsson, Tomas Hökfelt, Zhi-Qing David Xu · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s41380-026-03989-3)
 
-**Abstract (EN)**: Molecular Psychiatry, Published online: 14 December 2026; doi:10.1038/s41380-026-03956-y O-GlcNAcylation at CDKL5 S476 promotes dendritic spine maturation via a phase-separated network
+**Abstract (EN)**: Molecular Psychiatry, Published online: 16 December 2026; doi:10.1038/s41380-026-03989-3 Prenatal stress induces depression-like behaviors through epigenetic repression of galanin type 2 receptor in the ventral hippocampus of offspring rats
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Perinatal sevoflurane preconditioning confers durable offspring resilience to PTSD-like behaviors via coordinated remodeling of the gut-microbiota-brain axis and activation of the hippocampal SIRT1-BDNF signaling cascade
+**저자**: Qing Ji, Yao Zhang, Chunlong Chen, Lidong Zhang, Qingzhen Liu · **게재일**: 2026-12-15 · [원문 링크](https://www.nature.com/articles/s41380-026-03999-1)
+
+**Abstract (EN)**: Molecular Psychiatry, Published online: 15 December 2026; doi:10.1038/s41380-026-03999-1 Perinatal sevoflurane preconditioning confers durable offspring resilience to PTSD-like behaviors via coordinated remodeling of the gut-microbiota-brain axis and activation of the hippocampal SIRT1-BDNF signaling cascade
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -272,38 +258,38 @@
 
 ## Nature Communications
 
-### Author Correction: Atomistic mechanisms of viscosity in 2D liquid-like fluids
-**저자**: Dong Huang, Shaoyu Lu, Chen Liang, Matteo Baggioli, Yan Feng · **게재일**: 2026-12-15 · [원문 링크](https://www.nature.com/articles/s41467-026-78970-3)
+### Synthesis of molecular 3-ravel and Solomon cage
+**저자**: Yin-Hang Chai, Jian-Xin Yang, Meng-Yao Lu, Li-Long Dang, Ying Zhao, Guo-Ping Yang, Lu-Fang Ma, Yao-Yu Wang · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s41467-026-80625-2)
 
-**Abstract (EN)**: Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-78970-3 Author Correction: Atomistic mechanisms of viscosity in 2D liquid-like fluids
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators
-**저자**: Rui Liu, Yunlu Kang, Lei Chen · **게재일**: 2026-12-15 · [원문 링크](https://www.nature.com/articles/s41467-026-80725-z)
-
-**Abstract (EN)**: Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80725-z Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators
+**Abstract (EN)**: Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80625-2 The Solomon link and molecular ravel remain highly relevant in supramolecular chemistry but most Solomon links are composed of two identical macrocycles, with none example reported that are constructed from dimeric cages. Here, the authors design specific ligand and building blocks and demonstrate the construction of a 3-ravel, triply-interlocked cages, a Solomon cage, and an organometallic cage.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Ultrafast spin coherence reveals ion-pairing–mediated molecular dynamics in solution
-**저자**: Jacob O. Rothbaum, Juliette C. Whiteside, Erica Sutcliffe, Jonathan P. Aalto, Nathanael P. Kazmierczak, Ryan G. Hadt · **게재일**: 2026-12-15 · [원문 링크](https://www.nature.com/articles/s41467-026-80109-3)
+### Microbial iron metabolism couples abiotic oxidation to plastic biodegradation
+**저자**: Wei Huang, Xiaoxu Sun, Tianle Kong, Duanyi Huang, Yubo Cao, Yize Wang, Ying Huang, Baoqin Li, Andreas Kappler, Max M. Häggblom, Fangbai Li, Xin Zhang, Kai Jiang, Weimin Sun · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s41467-026-81071-w)
 
-**Abstract (EN)**: Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80109-3 By combining all-optical spin coherence measurements with NMR, the authors reveal how molecular motion influences electron spin decoherence in solution, laying the groundwork for room-temperature quantum sensing of biologically relevant ions.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Task-evoked multimodal wearable sensing for community-based cognitive impairment assessment
-**저자**: Minghui Zhao, Lulu Zhao, Haiyan Yin, Yulei Song, Xinru Qi, Wentao Xiang, Chenxi Yang, Yi Zhu, Yu Liu, Hongxiang Gao, Jianpeng Gu, Yifan Fei, Jiexin Zhang, Lukai Pang, Hanbo Li, Shui Tian, Yantao Xing, Heyang Xu, Jianqing Li, Yamei Bai, Tingting Zhu, Chengyu Liu · **게재일**: 2026-12-15 · [원문 링크](https://www.nature.com/articles/s41467-026-80120-8)
-
-**Abstract (EN)**: Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80120-8 Multimodal wearable sensing reveals task-evoked physiological and behavioral patterns linked to core cognitive functions, offering an objective and interpretable complement to conventional cognitive assessment in community settings.
+**Abstract (EN)**: Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-81071-w Huang et al. show how microbial iron metabolism links chemical oxidation with polyethylene biodegradation. Iron amendments promote plastic breakdown in soil incubations and its conversion to carbon dioxide in bacterial cultures.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Fermi gas of polar molecules in the Pauli-blocked regime
-**저자**: Junyu Lin, Annette N. Carroll, Phillip Martin, Calder Miller, Reuben R. W. Wang, Kevin B. Xu, John L. Bohn, Tim de Jongh, Jun Ye · **게재일**: 2026-12-15 · [원문 링크](https://www.nature.com/articles/s41467-026-80017-6)
+### PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis
+**저자**: Rui Song, Shu Chang, Meng-Xing Cao, Man-Man Cheng, Xia-He Huang, Ying-Chun Wang, Peng-Fei Jia, Wei-Cai Yang, Hong-Ju Li · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s41467-026-80489-6)
 
-**Abstract (EN)**: Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80017-6 The authors demonstrate evaporation techniques for ultracold polar molecules in both three-dimensional and mono/bi-layer two-dimensional configuration geometries reaching the Pauli-blocked regime and temperatures down to 25% of the Fermi temperature.
+**Abstract (EN)**: Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80489-6 How pollen tubes maintain cell wall integrity during growth and heat stress remains unclear. Here, the authors show that PRX65-regulated ROS promote VGD1 secretion and pectin remodeling, supporting pollen tube integrity and heat resilience.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Improved UsnRNP assembly compensates for Spinal Muscular Atrophy-causing SMN E134K loss-of-function
+**저자**: Anton J. Blatnik III, Archana B. Prusty, Corey Ruhno, Vicki L. McGovern, Clemens Grimm, Veronica Pessino, Shawn P. Driscoll, Chitra Iyer, Shibi Likhite, Jürgen Ohmer, Daniel Ugo-Omenukwa, Kathrin C. Meyer, Brian K. Kaspar, Samuel L. Pfaff, Utz Fischer, Arthur H. M. Burghes · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s41467-026-80755-7)
+
+**Abstract (EN)**: Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80755-7 Spinal muscular atrophy is caused by deficiency of the SMN protein, but the critical cellular function underlying disease remains uncertain. Here, the authors identify a suppressor mutation that restores UsnRNP assembly in cells expressing a disease-associated SMN variant, implicating impaired snRNP biogenesis as a key contributor to SMN loss-of-function.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis
+**저자**: Shuangshuang Wang, Haiguang Song, Erchao Sun, Xueqi Zhang, Mengling Li, Saqib Ali, Sirong Kuang, Jiumin Han, Ziwei Xia, Guoqi Li, Xiangdan Ding, Xialin Wang, Pan Tao · **게재일**: 2026-12-16 · [원문 링크](https://www.nature.com/articles/s41467-026-80397-9)
+
+**Abstract (EN)**: Nature Communications, Published online: 16 December 2026; doi:10.1038/s41467-026-80397-9 Phage contamination causes batch failures in industrial fermentation. Here, the authors perform comparative functional mapping of bacterial defense systems in E. coli to rationally assemble a multilayered antiphage defense system in a production strain.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
