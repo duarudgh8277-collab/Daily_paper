@@ -1,54 +1,52 @@
-# 📚 일일 논문 다이제스트 — 2026-12-18 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-19 (KST)
 
-**수집 저널 수**: 9개 · **논문 수**: 31편
+**수집 저널 수**: 7개 · **논문 수**: 33편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
 - [Nature](#nature) (5편)
 - [Science](#science) (5편)
-- [Nature Genetics](#nature-genetics) (1편)
-- [Nature Neuroscience](#nature-neuroscience) (2편)
-- [Nature Computational Science](#nature-computational-science) (2편)
-- [Nature Methods](#nature-methods) (5편)
-- [Nature Human Behaviour](#nature-human-behaviour) (1편)
+- [Nature Genetics](#nature-genetics) (3편)
+- [Nature Computational Science](#nature-computational-science) (5편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
+- [Nucleic Acids Research](#nucleic-acids-research) (5편)
 
 ## Nature
 
-### Peptide cuts weight and appetite — without side effects of GLP-1 drugs
-**게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/d41586-026-04072-1)
+### Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
+**저자**: Olga Martins de Brito, Luca Scorrano · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41586-026-11216-w)
 
-**Abstract (EN)**: Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Naked mole rats can breathe through their skin
-**게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/d41586-026-04132-6)
-
-**Abstract (EN)**: Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.
+**Abstract (EN)**: Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### No oxygen? No problem! Simplifying the synthesis of anaerobic proteins
-**저자**: Amber Dance · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/d41586-026-04022-x)
+### Magical leaves and dug-up poetry: Books in brief
+**저자**: Andrew Robinson · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/d41586-026-04046-3)
 
-**Abstract (EN)**: Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-x Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### What does Jason Arday’s death mean for sociology?
-**저자**: Christine Ro · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/d41586-026-03873-8)
-
-**Abstract (EN)**: Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8 Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.
+**Abstract (EN)**: Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Scientists vow to protect academic freedom after far-right win in Germany
-**저자**: Diana Kwon · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/d41586-026-04053-4)
+### Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene
+**저자**: Zexu Li, Wenxuan Wang, Fajie Wang, Zaizhe Zhang, Qiu Yang, Kenji Watanabe, Takashi Taniguchi, X. C. Xie, Jie Wang, Kaihui Liu, Zhida Song, Xiaobo Lu · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41586-026-11410-w)
 
-**Abstract (EN)**: Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04053-4 Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be implemented.
+**Abstract (EN)**: Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Briefing Chat: What's in store for AI in 2027?
+**저자**: Benjamin Thompson, Elizabeth Gibney · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/d41586-026-04172-y)
+
+**Abstract (EN)**: Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin
+**저자**: Mohammed El-Said · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/d41586-026-04162-0)
+
+**Abstract (EN)**: Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -95,28 +93,24 @@
 
 ## Nature Genetics
 
-### Simple models of nonrandom mating and environmental transmission bias standard human genetics statistical methods
-**저자**: Richard Border, Jeremy Wang, Christa Caggiano, Sriram Sankararaman, Chun Chieh Fan, Wei-Yi Kao, Mei-Chen Lin, Shi-Heng Wang, Andrew J. Schork, Patrick Turley, Alexander S. Young, Daniel J. Benjamin, Andy W. Dahl, Noah Zaitlen · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41588-026-02848-9)
+### Author Correction: Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency
+**저자**: Yuwei Hao, Alexis Maillard, Cindy Eunhee Lee, Allison Lewis, Jalila AlShekaili, Xueyan Liu, Jacob C. Phillips, Kristy Kwong, Bahar Miraghazadeh, Min Ku Kang, Fangrui Liu, Brittany Fraser, Sneha Suresh, Nicola Wright, Victor Lewis, Luigi Boccuto, Lauren Cascio, Rini Pauly, Christine Walker, Rhonda Owens, Andrew Muranyi, Poonam Dharmani, Rebecca Brassington, Julinor Bacani, Leo Spyracopoulos, Mahmood Al Kindi, Hamad Al Balushi, Mohammed S. Al Balushi, Clarisse Lemattre, Xiang Zhang, Cuixi Wu, Ashley Smith, David C. Thomas, Shen Ying Zhang, Bertrand Boisson, David D. Eisenstat, Edan Foley, Daniele Merico, Linda Vong, Khwater Ahmed Rahman, Nasser Al Rahbi, Adil Al Hinai, Aliya Al Hosni, Ashwaq Al Maimani, Zafer Bicakci, Anne Puel, Emily G. Farrow, Sean Li, Zhi-Ping Feng, Philip Hei Li, Marcus Hinchcliffe, Chaim M. Roifman, Tariq Al Farsi, Jean-Laurent Casanova, Serdar Ceylaner, Nashat Al Sukaiti, Oana Caluseriu, Tom Le Voyer, Matthew C. Cook · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41588-026-02896-1)
 
-**Abstract (EN)**: Nature Genetics, Published online: 17 December 2026; doi:10.1038/s41588-026-02848-9 This study shows that cross-trait assortative mating and transmitted environments bias statistical methods, especially in large samples. This study also provides simulation tools for method development.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
-
-## Nature Neuroscience
-
-### The path to brain individuality
-**저자**: Zhu-Qing Gong, Ting Xu, Xi-Nian Zuo · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41593-026-02538-z)
-
-**Abstract (EN)**: Nature Neuroscience, Published online: 17 December 2026; doi:10.1038/s41593-026-02538-z Group-averaged brain maps erase the individual child. A densely sampled pediatric precision fMRI dataset now shows that individual networks can be mapped reliably in childhood and reports the intriguing observation that children are more similar to one another than adults.
+**Abstract (EN)**: Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02896-1 Author Correction: Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Characterizing brain network topography in children with precision neuroimaging
-**저자**: Damion V. Demeter, Matthew Feigelis, Carolina Badke Cross, Sana A. Ali, Abigail R. Baim, Emily Koithan, Jared Stearns, Salma Zreik, Jonathan Ahern, Sujin Park, Sarah E. Chang, Ryland L. Miller, Jacqueline M. Hampton, Bradley L. Schlaggar, Scott Marek, Evan M. Gordon, Nico U. F. Dosenbach, Caterina Gratton, Deanna J. Greene · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41593-026-02494-8)
+### Powerful mapping of cis -genetic effects on gene expression across diverse populations identifies disease-critical genes
+**저자**: Kai Akamatsu, Stephen Golzari, Tiffany Amariuta · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41588-026-02864-9)
 
-**Abstract (EN)**: Nature Neuroscience, Published online: 17 December 2026; doi:10.1038/s41593-026-02494-8 Studying how children’s brain networks develop is limited by the difficulty in obtaining highly reliable individual brain scans. Here the authors use precision fMRI to map individual brain networks in children, revealing stable personal features and suggesting that children’s network organization is more similar across individuals than in adults.
+**Abstract (EN)**: Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02864-9 Akamatsu et al. developed Multi-Ancestry Gene Expression Prediction Regularized Optimization, a method that improves gene expression prediction across diverse ancestries. By boosting accuracy in under-represented groups, it reveals key disease–gene associations missed by traditional approaches.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database
+**저자**: Hellen Lesmann, Alexander Hustinx, Shahida Moosa, Hannah Klinkhammer, Elaine Marchi, Pilar Caro, Ibrahim M. Abdelrazek, Jean Tori Pantel, Merle ten Hagen, Meow-Keong Thong, Rifhan Azwani Mazlan, Sok-Kun Tae, Tom Kamphans, Wolfgang Meiswinkel, Jing-Mei Li, Behnam Javanmardi, Alexej Knaus, Annette Uwineza, Cordula Knopp, Tinatin Tkemaladze, Miriam Elbracht, Larissa Mattern, Rami Abou Jamra, Clara Velmans, Vincent Strehlow, Maureen Jacob, Angela Peron, Cristina Dias, Beatriz Carvalho Nunes, Thainá Vilella, Isabel Furquim Pinheiro, Chong Ae Kim, Maria Isabel Melaragno, Hannah Weiland, Sophia Kaptain, Karolina Chwiałkowska, Miroslaw Kwasniewski, Ramy Saad, Sarah Wiethoff, Himanshu Goel, Clara S. Tang, Anna Hau, Tahsin Stefan Barakat, Przemysław Panek, Amira Nabil, Dongsun Julia Suh, Frederik Braun, Israel Gomy, Luisa Averdunk, Ekanem Ekure, Gaber Bergant, Borut Peterlin, Claudio Graziano, Nagwa E. A. Gaboon, Moisés Ó. Fiesco-Roa, Alessandro Mauro Spinelli, Nina-Maria Wilpert, Prasit Phowthongkum, Nergis Meyer, Tobias B. Haack, Rana Bitar, Andreas Tzschach, Agusti Rodriguez-Palmero, Theresa Brunet, Sabine Rudnik-Schöneborn, Silvina Noemi Contreras-Capetillo, Ava Oberlack, Carole Samango-Sprouse, Teresa Sadeghin, Margaret Olaya, Konrad Platzer, Artem Borovikov, Franziska Schnabel, Lara Heuft, Vera Herrmann, Renske Oegema, Nour Elkhateeb, Sheetal Kumar, Katalin Komlosi, Khoshoua Mohamed, Silvia Kalantari, Fabio Sirchia, Ho-Ming Luk, Antonio F. Martinez-Monseny, Matthias Höller, Louiza Toutouna, Amal Mohamed, Amaia Lasa-Aranzasti, John A. Sayer, Nadja Ehmke, Magdalena Danyel, Henrike L. Sczakiel, Sarina Schwartzmann, Felix Boschann, Max Zhao, Ronja Adam, Lara Einicke, Denise Horn, Kee Seang Chew, Choy Chen KAM, Miray Karakoyun, Ben Pode-Shakked, Aviva Eliyahu, Rachel Rock, Teresa Carrion, Odelia Chorin, Yuri A. Zarate, Marcelo Martinez Conti, Mert Karakaya, Moon Ley Tung, Bharatendu Chandra, Arjan Bouman, Aimé Lumaka, Naveed Wasif, Marwan Shinawi, Patrick R. Blackburn, Tianyun Wang, Tim Niehues, Axel Schmidt, Regina Rita Roth, Dagmar Wieczorek, Ping Hu, Rebekah L. Waikel, Suzanna E. Ledgister Hanchard, Gehad Elmakkawy, Sylvia Safwat, Alina Kirchhoff, Yolandi Swart, Katrin Õunap, Ataf Sabir, Mark J. Hamilton, Lisa Bryson, Siddharth Srivastava, Naomichi Matsumoto, David Geneviève, Gregory Costain, Katalin Farago, Kerstin Kutsche, Victoria Lampkemeyer, Clara Houdayer, Alban Ziegler, Sonja Strang-Karlsson, Carolina Courage, Ezgi Öndeş, Uwe Kornak, Bert Callewaert, Aude Beyens, Aleksander Jamsheer, Clément Sauvestre, Victoria G. Paul, Nuria C. Bramswig, Katharina Schau-Römer, Florencia Rebagliati, Melisa Taboas, Zehra Yavas Abalı, Jonas Helbig, Ansar Muhammad, Ashley Waterman, Maria Juliana Ballesta-Martinez, Vanessa López-González, Encarna Guillen-Navarro, Mina Zamani, Niloofar Chamanrou, Hamid Galehdari, Gholamreza Shariati, Fowzan S. Alkuraya, Khadijah Bakur, Lama AlAbdi, Mais O. Hashem, Sinem Kocagil, Anupriya Kaur, Mohamed S. Abdel-Hamid, Ghada M. H. Abdel-Salam, Maha S. Zaki, Frédéric Ebstein, Elke Krüger, Sébastien Küry, Stéphane Bézieau, Annabelle Arlt, Eric Olinger, Felix Marbach, Dong Li, Holly A. Dubbs, Xilma R. Ortiz-Gonzalez, Lucie Dupuis, Roberto Mendoza-Londono, Sofia Douzgou Houge, Denisa Weis, Brian H. Y. Chung, Christopher C. Y. Mak, Hülya Kayserili, Nursel Elcioglu, Ayca Aykut, Pelin Özlem Şimşek-Kiper, Nina Bögershausen, Bernd Wollnik, Heidi Beate Bentzen, Ingo Kurth, Christian Netzer, Aleksandra Jezela-Stanek, Koen Devriendt, Karen W. Gripp, Martin Mücke, Alain Verloes, Christian P. Schaaf, Christoffer Nellåker, Benjamin D. Solomon, Markus M. Nöthen, Ebtesam Abdalla, Gholson J. Lyon, Peter M. Krawitz, Tzung-Chien Hsieh · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41588-026-02868-5)
+
+**Abstract (EN)**: Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02868-5 The GestaltMatcher Database is a global resource incorporating facial portraits from individuals of diverse ancestries with rare diseases, serving as a reference for clinicians and a training set for advancing next-generation phenotyping technology.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
@@ -124,73 +118,51 @@
 
 ## Nature Computational Science
 
-### Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions
-**저자**: Dylan M. Anstine, Roman Zubatiuk, Liliana C. Gallegos, Robert S. Paton, Olaf Wiest, Benjamin Nebgen, Travis Jones, Gabe Gomes, Sergei Tretiak, Olexandr Isayev · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s43588-026-01106-6)
+### Towards engineering and understanding biomolecular systems
+**게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s43588-026-01116-4)
 
-**Abstract (EN)**: Nature Computational Science, Published online: 17 December 2026; doi:10.1038/s43588-026-01106-6 A machine learning interatomic potential accurately predicts Pd-catalyzed cross-coupling reactions, including calculations of catalytic complexes, energetics and reaction pathways, enabling accurate and efficient high-throughput catalyst screening.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks
-**저자**: Yifei Gao, Yong Cui, Wei Gong · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s43588-026-01093-8)
-
-**Abstract (EN)**: Nature Computational Science, Published online: 17 December 2026; doi:10.1038/s43588-026-01093-8 Combining diffusion and autoregressive models could advance metal-organic framework design by linking structural planning with geometric refinement. This Perspective proposes a hybrid architecture and structured representations, with capability levels and benchmarks to guide reliable prediction.
+**Abstract (EN)**: Nature Computational Science, Published online: 18 December 2026; doi:10.1038/s43588-026-01116-4 We are calling on all researchers working on biomolecular dynamics, design, interactions, and transitions to publish with Nature Computational Science.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
----
+### Hit or miss: open problems in generative structure-based drug design
+**저자**: Rebecca M. Neeser, Arne Schneuing, Ilia Igashov, Bruno Correia · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s43588-026-01104-8)
 
-## Nature Methods
-
-### Long-read RNA sequencing comes of age
-**저자**: Ulf Schmitz, Siyuan Wu · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41592-026-03352-y)
-
-**Abstract (EN)**: Nature Methods, Published online: 17 December 2026; doi:10.1038/s41592-026-03352-y A cross-platform benchmark of long-read RNA sequencing shows that protocols agreeing on genes can still disagree on isoforms. Reproducible isoform biology will depend as much on experimental design and computational inference as on read length.
+**Abstract (EN)**: Nature Computational Science, Published online: 18 December 2026; doi:10.1038/s43588-026-01104-8 Generative structure-based drug design (SBDD) is gaining popularity, yet computational campaigns rarely deliver lead-like compounds in a single round. Here, we highlight key challenges whose resolution would strengthen the role of SBDD in the discovery of new medicines.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### An efficient, effective and interpretable protein language model using sparse experts
-**게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41592-026-03411-4)
+### Belief over reward in human and AI competition
+**저자**: Thibaud Griessinger, Giorgio Coricelli, Mehdi Khamassi · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s43588-026-01111-9)
 
-**Abstract (EN)**: Nature Methods, Published online: 17 December 2026; doi:10.1038/s41592-026-03411-4 We developed ProteinMoE, a 16-billion-parameter protein language model that uses only 28% of its parameters for each amino acid. ProteinMoE runs up to 3-fold faster than a comparable dense protein language model and performs strongly across more than 2,800 tasks. ProteinMoE’s internal ‘experts’ also specialize in identifying biochemical, family-level and structural features.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### REFLEX enables targeted mRNA capture with massively scaled profiling of cell states
-**게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41592-026-03331-3)
-
-**Abstract (EN)**: Nature Methods, Published online: 17 December 2026; doi:10.1038/s41592-026-03331-3 REFLEX addresses a limitation in the field of immunology by enabling qualitative evaluation of target mRNA sequences including, but not limited to, paired-chain T cell receptor, somatic mutations and splice isoforms, alongside rich multi-omic profiling of cellular state. Importantly, REFLEX achieves this at scales many times higher than current gold-standard approaches.
+**Abstract (EN)**: Nature Computational Science, Published online: 18 December 2026; doi:10.1038/s43588-026-01111-9 This study shows that reward–strategy conflicts lead players to underperform even at high levels of strategic sophistication, as salient high-payoff options constrain learning. The findings inform models of strategic learning and the design of fair human–AI systems.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes
-**저자**: Yuwei Zhang, Han Qu, Qian Qin, Heng Li, Peter J. Park · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41592-026-03373-7)
+### Interference-resilient and generalizable fluorescence microscopy signal detection without interference modeling using DEPAF
+**저자**: Fengdi Zhang, Ruqi Huang, Ying Fu, Meiqian Xin, Haoran Meng, Danheng Gao, Juntao Gao, Xiangyang Ji · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s43588-026-01107-5)
 
-**Abstract (EN)**: Nature Methods, Published online: 17 December 2026; doi:10.1038/s41592-026-03373-7 Compared to conventional human reference genomes such as GRCh38 and CHM13, analysis of cancer genomes based on diploid donor-specific assemblies and using the EchoSV tool improves the detection of somatic structural variants.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context
-**저자**: Rachida Seghiri, Juan Diego Gallego Nicolás, Robert Brandt, Miguel A. Meroño, Pierre Lefevre, Charline Rougier, Noushin Hajarolasvadi, Daniel Baum, Jessica Heebner, Harold Phelippeau, Pascal Doux, Antonio Martinez-Sanchez · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41592-026-03409-y)
-
-**Abstract (EN)**: Nature Methods, Published online: 17 December 2026; doi:10.1038/s41592-026-03409-y This paper presents a cryo-electron tomography data simulator and a segmentation model for membranes called TomoSegNet, which is particularly advantageous for reconstructing tomograms of target regions commonly missed due to the missing-wedge artifact.
+**Abstract (EN)**: Nature Computational Science, Published online: 18 December 2026; doi:10.1038/s43588-026-01107-5 DEPAF detects weak and overlapping fluorescence signals amid noise and complex backgrounds. For new tasks, researchers can replace signal-pattern examples and tune one parameter without modeling interference.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
----
+### Welcome to the machine, a new era in enhanced sampling of rare events
+**저자**: Alberto Megías, Radu A. Talmazan, Cheng Giuseppe Chen, Chenyu Tang, Sergio Contreras Arredondo, Christophe Chipot · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s43588-026-01098-3)
 
-## Nature Human Behaviour
-
-### Author Correction: Identifying behaviour-related and physiological risk factors for suicide attempts in the UK Biobank
-**저자**: Bei Zhang, Jia You, Edmund T. Rolls, Xiang Wang, Jujiao Kang, Yuzhu Li, Ruohan Zhang, Wei Zhang, Huifu Wang, Shitong Xiang, Chun Shen, Yuchao Jiang, Chao Xie, Jintai Yu, Wei Cheng, Jianfeng Feng · **게재일**: 2026-12-17 · [원문 링크](https://www.nature.com/articles/s41562-026-02658-3)
-
-**Abstract (EN)**: Nature Human Behaviour, Published online: 17 December 2026; doi:10.1038/s41562-026-02658-3 Author Correction: Identifying behaviour-related and physiological risk factors for suicide attempts in the UK Biobank
+**Abstract (EN)**: Nature Computational Science, Published online: 18 December 2026; doi:10.1038/s43588-026-01098-3 Rare events in biomolecules remain difficult to simulate. This Perspective discusses how machine learning and enhanced sampling can work in synergy and outlines the most promising directions for the field.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ---
 
 ## Biological Psychiatry
+
+### Divergent roles of orexin and dynorphin in modulating VTA dopamine projections to the BLA after morphine exposure
+**저자**: Aida Mohammadkhani, Hadi Semizeh, Ijeoma Ifionu, Min Qiao, Stephanie L. Borgland · **게재일**: 2026-12-18 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01744-0/fulltext?rss=yes)
+
+**Abstract (EN)**: Opioid use disorder is associated with persistent alterations in mesolimbic dopamine (DA) circuits, but the circuit- and neuromodulatory mechanisms driving this plasticity remain unclear. Lateral hypothalamic orexin/dynorphin (LHox/dyn) neurons provide dense input to the ventral tegmental area (VTA), where orexin and dynorphin exert opposing actions via orexin 1 receptor (Ox1R) and κ-opioid (KOR) receptors, respectively. Here, we investigated how opioid dependence alters the selective contributions of optically driven LHox/dyn release on the firing of VTADA neurons that project to the basolateral amygdala (BLA) or the lateral nucleus accumbens shell (lAcbSh).
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Guide for Authors
 **게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01696-3/fulltext?rss=yes)
@@ -220,49 +192,81 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### In This Issue
-**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01656-2/fulltext?rss=yes)
+---
 
-**Abstract (EN)**: Volume 101, Number 2, January 15, 2027
+## Nature Communications
+
+### Multimodal modelling of the brain age gap reveals geographical disparities in healthy aging and cognitive decline
+**저자**: Josephine Cruzat, Raul Gonzalez-Gomez, Joaquin Migeot, Álvaro Deleglise, Ruben Herzog, Carlos Coronel-Oliveros, Agustina Legaz, Vicente Medel, Sebastian Moguilner, Hernan Hernández, Marcelo Adrián Maito, María E. Godoy, Hernando Santamaría-Garcia, Pablo Reyes, Adolfo M. García, Diana L. Matallana, José Alberto Ávila-Funes, Andrea Slachevsky, María I. Behrens, Nilton Custodio, Catalina Trujillo-Llano, Juan F. Cardona, Pablo Barttfeld, Martín A. Bruno, Ana L. Sosa Ortiz, Stefanie D. Pina-Escudero, Leonel T. Takada, Elisa de Paula França Resende, Katherine L. Possin, Maira Okada de Oliveira, Kun Hu, Francisco Lopera, Yonatan Sanz Perl, Morten L. Kringelbach, Gustavo Deco, Jennifer S. Yokoyama, Bruce L. Miller, Agustín Ibañez, Enzo Tagliazucchi · **게재일**: 2026-12-19 · [원문 링크](https://www.nature.com/articles/s41467-026-81131-1)
+
+**Abstract (EN)**: Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81131-1 Cruzat et al. studied interactions between biological and contextual factors in aging. Combining a multimodal brain age predictor with biophysical models showed that geographical origin modulated aging trajectories and their underlying mechanisms.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure
+**저자**: Chaochao Wei, Jiayue Peng, Tianyu Lei, Bingkun Hu, Ranhao Wu, Pengwen Xiong, Ben Xu, Ze Chen, Yuanhang Wang, Yang Shao, Linfeng Peng, Xi Chen, Jia Xie, Liangliang Li · **게재일**: 2026-12-19 · [원문 링크](https://www.nature.com/articles/s41467-026-81238-5)
+
+**Abstract (EN)**: Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81238-5 Solid-state lithium-metal batteries can fail as lithium dendrites grow within the electrolyte and at interfaces. In this work, iodine-coated electrolyte particles are combined with an iodine–indium-modified lithium electrode to suppress dendrite growth, enabling stable cycling under low pressure.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Photocatalyzed tail-to-tail olefin cross-coupling
+**저자**: Qin Zheng, Guoqiang Lin, Valerio Morlacci, Luna Raineri, Lilan Liu, Luca Capaldo, Ting Wan · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-80605-6)
+
+**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80605-6 Olefin cross-coupling offers a versatile route to C(sp³)–C(sp³) bond formation, but controlling tail-to-tail regioselectivity remains challenging. Here, the authors report a modular photoredox strategy that harnesses in situ hydroboration and radical addition to enable regioselective coupling of abundant alkenes into sp³-rich molecules.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda
+**저자**: Mariama Telly Diallo, Edgar Mutebwa Kalimba, Jean-Bosco Mbonimpa, Aimee Nadine Nsengiyumva Ishimwe, Aloysie Basoma Biryuwenze, Emelyne Uwase, Sandra Noukimi Fankem, Mamadou Samb Yade, Thierno Safaiou Diallo, Arsene Musana Habimana, Valbona Selimaj Kontoni, Louis de Mont Fort Ntwali Mugisha, Mary Teke Efeti, Stephen Mbigha Ghogomu, Augustin Limgba, Zerihun Abebe, Jacob Souopgui · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-80698-z)
+
+**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80698-z The authors analyse 1,176 malaria parasite isolates from Rwanda and identify temporal genomic restructuring and enrichment of K189-containing backgrounds in culture, highlighting variants requiring functional validation
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Anthropogenic emissions amplify global soil moisture seasonality
+**저자**: Zimeng Wang, Jiangfeng Wei, Yufeng Shan, Hongyun Ma, Wei Li, Yi Deng, Haishan Chen · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-80370-6)
+
+**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80370-6 Wang et al. show that greenhouse gases and aerosols alter precipitation and evapotranspiration, driving asymmetric changes in wet- and dry-season water balances. Soil moisture integrates these signals, enhancing global soil moisture seasonality.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ---
 
-## Nature Communications
+## Nucleic Acids Research
 
-### Photoredox-catalyzed 18 F/ 19 F-arene deoxyfluorination via traceless nucleofuges
-**저자**: Zhengbo Zhu, Richard W. Russell, Chia-Yu Huang, Peyton Kinon, Yifan Mao, Sameer M. Joshi, Xuedan Wu, David A. Nicewicz, Zibo Li · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-80611-8)
+### Alternatively spliced 3′UTR drives FUS-dependent mRNA condensates that reprogram β-catenin localization, uncoupling adhesion from transcription
+**게재일**: 2026-12-18 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1314/9260224?rss=1)
 
-**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-80611-8 Positron emission tomography enables real-time, non-invasive visualization of metabolism in vivo, but access to diverse radiotracers remains synthetically challenging. The authors report a charged nucleofuge strategy that enables regioselective radiofluorination of arenes while facilitating precursor–product separation.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Minute-scale volatile responses to volcanic conduit processes revealed by apatite
-**저자**: Hou-Bin Chen, Wei-Ran Li, Jia-Long Hao, Olivier Bernard · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-79978-5)
-
-**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-79978-5 This study finds that apatite volatile zoning can reveal water (super)saturation in rising magmas during (ultra-)violent volcanic eruptions, and the mineral chronometer enables reinterpretation of volcano monitoring data to advance eruption forecast.
+**Abstract (EN)**: Abstract The protein-coding sequence has long been considered the primary determinant of protein function. Alternative splicing within 3′ untranslated regions (AS-3′UTRs) generates multiple transcript isoforms from a single gene without altering coding sequence, yet their roles in protein function and disease remain largely unexplored. Here, through computational and transcriptome-wide analysis, we identify AS-3′UTRs altered in cancer and find that many genes, including CTNNB1 (β-catenin), harbor such isoforms. The AS-3′UTRs of CTNNB1 mRNA drive distinct subcellular localization of transcript isoforms. Specifically, 3′UTR-2 promotes cytoplasmic mRNA condensate through fused in sarcoma (FUS) binding to the alternative exon 16A. This AS-3′UTR-directed localization reprograms β-catenin fate: β-catenin derived from 3′UTR-2 is trapped in the cytoplasm, reducing its incorporation into E-cadherin-based adherens junction while preserving its nuclear transcriptional activity. This uncouples the adhesion and transcriptional function of β-catenin, promoting epithelial–mesenchymal transition and cell invasion in FUS-dependent manner. Furthermore, 3′UTR-2 confers gain-of-function effects on MMP7 and MMP9 activity. Notably, the 3′UTR-2 expression signature robustly correlates with poor clinical outcomes in colorectal cancer patients. Together, our findings reveal that structural changes within a non-coding region of mRNA can reprogram the spatial fate and function of the encoded protein without altering its amino acid sequence, establishing AS-3′UTRs as a hidden layer of oncogenic gene regulation.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### All-solution-processed tandem quantum-dot light-emitting diodes with exceptional efficiency and stability
-**저자**: Xuelian Pu, Dawei Yang, Daocheng Pan, Bingsuo Zou, Heng Zhang · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-81151-x)
+### Structural and functional characterization of the Salmonella Typhimurium SehAB toxin–antitoxin system: insights into noncanonical toxin regulation
+**게재일**: 2026-12-18 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1338/9260223?rss=1)
 
-**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81151-x Solution-processed tandem quantum-dot light-emitting diodes combine high efficiency with poor durability. Pu et al. used transfer printing to improve charge generation, enabling efficient, stable and precisely patterned devices.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Antiphase boundary-engineered ferroelectric domain wall hopping and electronic transport
-**저자**: Haoze Zhang, Liqiang He, Liqiang Xu, Chao Li, Dong Wang, Feng Chen, Pankaj Sharma · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-81253-6)
-
-**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81253-6 Ferroelectric thin films promise ultralow-energy electronics and in-memory computing, but reliable polarization switching with low leakage currents remains challenging. Here, the authors show that extended crystal defects like antiphase boundaries mediate discrete domain wall pinning-depinning transitions and suppress conduction.
+**Abstract (EN)**: Abstract Salmonella enterica serovar Typhimurium uses toxin–antitoxin (TA) systems to support growth control and pathogenic fitness. SehAB is a type II TA module implicated in Salmonella survival during infection, but the structural basis of SehA regulation by SehB remains unclear. Here, we determined the crystal structures of the S . Typhimurium SehAB complex and a C-terminally truncated SehA–SehB complex. SehAB displays higher-order organization, with SehB forming a central scaffold and presenting a positively charged C-terminal surface that may contribute to DNA recognition. SehA adopts a RelE/HigB-like fold, whereas SehB binds primarily on the side opposite the putative catalytic region rather than directly occluding it. C-terminal truncation and α3–β1-loop substitutions increased fluorogenic RNA-cleavage signals in SehB-containing preparations. Together with the structural comparisons, these results support a role for a toxin-intrinsic α4/α3–β1-loop network in the inhibited SehB-bound state. In contrast, C-terminal α4 truncation alleviated the growth defect associated with loss of SehB in cells. These findings support a context-dependent contribution of the C-terminal region to SehA regulation.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Acoustic cavity engineering of coherent tunable terahertz emission in multiferroic BiFeO₃
-**저자**: Sylvain Massabeau, Amr Abdelsamie, Holger Grisk, Florian Godel, Filip Miljevic, Noela Rezi, Pascale Gemeiner, Karim Bouzehouane, Thomas Buttiens, Sukhdeep Dhillon, Thomas Maroutian, Elzbieta Gradauskaite, Jean-Marie George, Henri Jaffres, Daniel Schick, Brahim Dkhil, Stephane Fusil, Olena Gomonay, Jean-Yves Chauleau, Vincent Garcia, Romain Lebrun · **게재일**: 2026-12-18 · [원문 링크](https://www.nature.com/articles/s41467-026-81244-7)
+### Biosynthetic pathway of deoxyinosine DNA in host-specific Campylobacter phages
+**게재일**: 2026-12-18 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1378/9260222?rss=1)
 
-**Abstract (EN)**: Nature Communications, Published online: 18 December 2026; doi:10.1038/s41467-026-81244-7 Ultrafast vibrations can generate terahertz radiation by driving electric and magnetic oscillations. Here, the authors show that a thin platinum layer acts as an acoustic cavity, driving frequency-tunable terahertz emission near the electromagnon branch of multiferroic bismuth ferrite.
+**Abstract (EN)**: Abstract Certain Campylobacter phages contain DNA in which deoxyguanosine (dG) is completely replaced with deoxyinosine (dI), which forms two hydrogen bonds with deoxycytidine and represents a rare departure from the canonical Watson–Crick base pairing. However, dI-DNA’s biosynthetic mechanisms and biological implications remain incompletely understood. Multiple enzymes are identified and characterized here that support the depletion of canonical dGTP and biosynthesis of noncanonical dITP and dI-DNA in Campylobacter phage CP39. Noteworthy, DNA polymerase encoded by the phage was found to selectively incorporate dITP into DNA while retaining high genetic information fidelity and helicases that enable selective unwinding of dI-DNA. dI-DNA exhibits a low melting temperature, has a distinctive circular dichroism spectrum, requires low PCR annealing temperatures, and resists cleavage by restriction enzymes that recognize G-containing sequence but is susceptible to Cas9 and Cas12a nucleases. Genomic analyses indicate that AT-rich genomes of dI-DNA Campylobacter phages largely reflect adaptations to host codon usage, accompanied by additional AT enrichment. These findings reveal the biochemistry of phage dI-DNA synthesis and provide tools for producing dI-DNA with unique characteristics that have potential biotechnological applications.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Polaris: a versatile and efficient framework for chromatin loop annotation from bulk and single-cell contact maps
+**게재일**: 2026-12-18 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1381/9260219?rss=1)
+
+**Abstract (EN)**: Abstract Chromatin loops are fundamental units of the 3D genome that play essential roles in gene regulation, yet existing loop callers struggle to accurately annotate them from sparse or single-cell datasets. Most existing tools detect loops by examining localized, high-intensity interaction patterns centered within small contact-map windows, and therefore overlook broader kilo- to megabase-scale patterns that frequently co-occur with chromatin loops, including architectural stripes, domain boundaries, and other loops along the same contact-map axes. Here, we introduce Polaris, a chromatin loop caller designed to integrate local interaction patterns with broader axis-aligned chromosomal context. We demonstrate that Polaris effectively captures these broader structural patterns and shows strong performance across a wide range of sequencing depths, resolutions, cell types, species, and experimental assays. Polaris also recovers previously reported long-range interactions from data aggregated from as few as 25 cells. Using Polaris as a common loop caller across five H1-hESC chromatin conformation assays, we identified a shared core of loop anchors and complementary structural and transcription-associated interaction profiles. Together, Polaris provides an efficient and broadly applicable framework for consistent chromatin loop annotation across diverse 3D genome datasets.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### DDX6 regulates FUS condensate formation, size, and material properties
+**게재일**: 2026-12-18 · [원문 링크](https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1361/9260217?rss=1)
+
+**Abstract (EN)**: Abstract Biomolecular condensates are dynamic, membraneless organelles whose assembly and material properties are tightly regulated by multivalent interactions. The RNA-binding protein FUS is a well-characterized scaffold that undergoes liquid–liquid phase separation, yet the mechanisms that tune the size and material properties of FUS condensates remain poorly understood. Cellular screens suggest that the DEAD-box RNA helicase DDX6 influences FUS-associated stress granules, but its direct mechanistic role is difficult to isolate within the complex cellular milieu. Here, we used a reconstituted bipartite in vitro system to define the biophysical mechanisms by which DDX6 modulates FUS condensation. Using complementary single-molecule and mesoscale approaches, we found that DDX6 exhibits a concentration-dependent dual regulatory function. At sub-saturation FUS concentrations, DDX6 promotes nucleation of nano- to meso-scale FUS oligomers. Conversely, at concentrations driving phase separation, DDX6 potently limits growth of micron-scale FUS droplets by inhibiting coalescence and coarsening. Super-resolution imaging and fluorescence recovery assays reveal that DDX6 enhances FUS exchange across droplet interfaces while assembling into a stable, non-contiguous interfacial ring. This core-shell architecture reduces droplet surface tension, stabilizing their size. Together, these findings reveal a previously unrecognized surfactant-like mechanism by which a DEAD-box RNA helicase modulates the assembly, structural integrity, and material properties of biomolecular condensates.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
