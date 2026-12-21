@@ -1,25 +1,13 @@
-# 📚 일일 논문 다이제스트 — 2026-12-20 (KST)
+# 📚 일일 논문 다이제스트 — 2026-12-21 (KST)
 
-**수집 저널 수**: 4개 · **논문 수**: 12편
+**수집 저널 수**: 3개 · **논문 수**: 12편
 
 > 영문 초록은 RSS 원본입니다. Claude Code 에서 `/translate-digest` 로 한국어 요약을 채워 넣으세요.
 
 ## 목차
-- [Nature](#nature) (1편)
-- [Nature Methods](#nature-methods) (1편)
+- [Nature Methods](#nature-methods) (2편)
 - [Biological Psychiatry](#biological-psychiatry) (5편)
 - [Nature Communications](#nature-communications) (5편)
-
-## Nature
-
-### 100 Years of Attenborough: a festive song by Nature
-**저자**: Nick Petrić Howe, Maren Hunsberger, Catriona Clarke · **게재일**: 2026-12-19 · [원문 링크](https://www.nature.com/articles/d41586-026-04164-y)
-
-**Abstract (EN)**: Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
----
 
 ## Nature Methods
 
@@ -30,16 +18,16 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
+### Personalized genome references help identify hidden somatic structural variants
+**게재일**: 2026-12-20 · [원문 링크](https://www.nature.com/articles/s41592-026-03379-1)
+
+**Abstract (EN)**: Nature Methods, Published online: 20 December 2026; doi:10.1038/s41592-026-03379-1 Standard human reference genomes have underpinned cancer genomics, but differences between a reference and a person’s own genome can lead to misaligned sequencing reads and missed somatic variation. Using diploid donor-specific assemblies, we uncover somatic structural variants missed by the standard reference GRCh38 or the telomere-to-telomere reference CHM13.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
 ---
 
 ## Biological Psychiatry
-
-### Recent advances in imaging informed precision neuromodulation
-**저자**: Guanfu Wu, Caio Seguin, Xianwei Che, Bjorn Burgher, Leo Chen, Andrew Zalesky, Robin Cash · **게재일**: 2026-12-19 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01747-6/fulltext?rss=yes)
-
-**Abstract (EN)**: Brain imaging has begun to transform neuromodulation into a precision therapy for various psychiatric and neurological disorders. It has been instrumental not only in delineating circuitry underpinning psychiatric disorders, but also in revealing interindividual differences in network architecture and how these might contribute to interindividual variation in clinical outcomes. This research provides the framework to understand neurobiological mechanisms mediating disease and treatment response, and to translate this knowledge prospectively into better patient outcomes.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
 ### Guide for Authors
 **게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01696-3/fulltext?rss=yes)
@@ -69,42 +57,49 @@
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
+### In This Issue
+**게재일**: 2027-01-15 · [원문 링크](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01656-2/fulltext?rss=yes)
+
+**Abstract (EN)**: Volume 101, Number 2, January 15, 2027
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
 ---
 
 ## Nature Communications
 
-### Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology
-**저자**: Hao Wang, Yao-Qi Yan, Chao Huang, Shi-Tou Wu, Yue-Heng Yang, Lei Xu, Lie-Wen Xie, Jin-Hui Yang · **게재일**: 2026-12-20 · [원문 링크](https://www.nature.com/articles/s41467-026-81268-z)
+### Human adaptation to climate change drives increased pathogen spillover risk
+**저자**: Scott L. Nuismer, Waiguru Muriuki, Evan A. Eskew, Erin Clancey, Christopher H. Remien, Dismas Oketch, Dalmas Ochieng Omia, Ruth Njoroge, Samoel Khamadi, Isaac Ngere, John Gachochi, M. Kariuki Njenga, Eric M. Osoro · **게재일**: 2026-12-21 · [원문 링크](https://www.nature.com/articles/s41467-026-80482-z)
 
-**Abstract (EN)**: Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-81268-z In situ beta-decay dating is hindered by isobaric interferences, and no single reaction gas works across isotopic systems. Here, the authors show that nitrogen trifluoride efficiently separates parent–daughter isotopes for K–Ca, Rb–Sr, La–Ba/Ce and Lu–Hf dating, except Re–Os, simplifying workflows.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms
-**저자**: Haechan Park, Donghyung Shin, Hyegyeong Hwang, Kihyun Sim, Minji Kim, Yerin Kim, Jihyeon Jang, Jiwoo Kim, Juyeong Lee, Jinyeong Park, Sehyun Kim, Junmin Lee, Seunguk Yang, Kyoseung Sim · **게재일**: 2026-12-19 · [원문 링크](https://www.nature.com/articles/s41467-026-80566-w)
-
-**Abstract (EN)**: Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80566-w Soft pressure sensors are promising for interactive tactile systems, though conventional architectures pose challenges for sustainable electronics design. Here, the authors design a recyclable soft pressure sensor system using nonsolvent-induced phase separation to form a hollow dome-shaped dielectric layer, based solely on styrene-isoprene-styrene and silver flakes.
+**Abstract (EN)**: Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80482-z Human adaptation to climate change can have unexpected consequences for zoonotic disease risk. In Kenyan pastoralist communities, a shift from cattle to camels has increased livestock longevity and appears to have amplified pathogen spillover.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1
-**저자**: Alexander Kiepas, Emma S. Buxton, Wakako Endo, Kirsten E. Overdahl, Yan Wang, Andrew D. Doyle, Alan K. Jarmusch, Rei Sekiguchi, Kenneth M. Yamada · **게재일**: 2026-12-19 · [원문 링크](https://www.nature.com/articles/s41467-026-80752-w)
+### MACE-MDP: a general dipole and polarizability model for organic molecules and materials
+**저자**: Nils Gönnheimer, Karsten Reuter, Venkat Kapil, Johannes T. Margraf · **게재일**: 2026-12-20 · [원문 링크](https://www.nature.com/articles/s41467-026-80460-5)
 
-**Abstract (EN)**: Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80752-w Cell migration is an energy-intensive process regulated by physical cues. The authors find that physiological viscosity (5.5 cP) promotes migration by enhancing mitochondrial energetics through LAT1-dependent mTORC1 signaling.
-
-**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
-
-### Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning
-**저자**: Carlos Sanchez-Higueras, Shaoxun Liu, Melanie Weilert, Julia Zeitlinger, Harmen J. Bussemaker, James C-G Hombría, Richard S. Mann, Matthew C. Gibson · **게재일**: 2026-12-19 · [원문 링크](https://www.nature.com/articles/s41467-026-81005-6)
-
-**Abstract (EN)**: Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81005-6 Here they reveal shared DNA-binding preferences between sea anemone and bilaterian HOX proteins, supporting an ancient molecular framework for animal body-axis patterning.
+**Abstract (EN)**: Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80460-5 Accurate prediction of molecular electronic response properties remains computationally demanding. MACE-MDP enables fast and accurate prediction of dipole moments and polarizabilities of organic molecules for IR and Raman spectroscopy.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
-### Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity
-**저자**: Sapna Rawat, Debopam Sarkar, Priyotosh Das, Abhishake Mondal, Garima Jindal · **게재일**: 2026-12-19 · [원문 링크](https://www.nature.com/articles/s41467-026-80536-2)
+### Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage
+**저자**: Jiapei Huang, Yossef de los López de los Santos, Emmanuel Heilmann, Xukun Yuan, Asma S. Al-Amoodi, Jae Man Lee, Takahiro Kusakabe, Dalila Bensaddek, Maan Amad, Ashraf Al-Amoudi, Anastasios Grigoriadis, Ioanna Barla, Ahmed Sayed, Wolfgang Fischle, Jasmeen S. Merzaban, Andreas Naschberger · **게재일**: 2026-12-20 · [원문 링크](https://www.nature.com/articles/s41467-026-79585-4)
 
-**Abstract (EN)**: Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80536-2 Dirhodium(II) carboxylates are important catalysts, yet the origins of enantioselectivity in ligand-modified systems remain poorly understood. Here, the authors identify a chiral, orthometalated Rh(III) monomer formed through Rh–Rh bond cleavage as the catalytically active species, challenging established mechanistic assumptions.
+**Abstract (EN)**: Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-79585-4 The cryo-EM structure of silkworm vitellogenin reveals a sugar-coated biological nanocage that carries lipids to developing eggs. The attached sugars stabilize the cage, control its shape and help prevent cargo leakage.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### Catalytic Z -Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation
+**저자**: Yiwen Guan, Xinyu Tan, Haowen Shi, Shengjie Jiang, Gen Luo, Xin Xu · **게재일**: 2026-12-20 · [원문 링크](https://www.nature.com/articles/s41467-026-80847-4)
+
+**Abstract (EN)**: Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80847-4 The selective semi-hydrogenation of alkynes remains challenging owing to difficulties in controlling stereoselectivity and suppressing side reactions. Here, the authors report a scandium phosphinite catalyst enabling Z-selective alkene synthesis and stereodefined diene formation through a cooperative mechanism involving hydrogen activation and concerted hydride–proton transfer.
+
+**한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
+
+### AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale
+**저자**: Wen-jing Du, Chao Wang, Zi-gan Sha, Zhangkai J. Cheng, Liu Yang, Jun-mei Yang, Meng Zhang, Jun-biao Xue, Huan Qi, Ming-liang Ma, Chuan-sheng Hu, Yang Li, Shu-juan Guo, Luo-xing Cai, Zhi-jun Jie, Yu Guo, Rui Liu, Yu-qi Chen, Tao Zhang, Sheng-ce Tao · **게재일**: 2026-12-20 · [원문 링크](https://www.nature.com/articles/s41467-026-80748-6)
+
+**Abstract (EN)**: Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80748-6 Systems for screening allergic persons help to define allergen specificity. Here the authors present AllerMap a platform that isolates IgE and then screens the IgE against a phage displayed random peptide library and shows sequence patterns across allergic persons and proposes potential candidate antigens.
 
 **한국어 요약**: _대기 중 — `/translate-digest` 실행 시 채워집니다._
 
